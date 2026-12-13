@@ -140,6 +140,7 @@ def page(path, title, desc, body, *, image=None, jsonld=None, current=None, og_t
 <link rel="alternate" hreflang="zh-Hant" href="{url}?lang=zh">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <meta name="author" content="Hao Wei Tu">
+<meta name="business-profile-verification" content="3KDBFpk21xwpb1avEgjaJar7PWIoS1HRHU1-S8OYBDE">
 <meta name="theme-color" content="#f0efea">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="{og_type}">
