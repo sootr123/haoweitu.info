@@ -24,7 +24,7 @@
 <a class="skip" href="#main">跳到內容</a>
 <header class="hd">
   <a class="logo" href="/" aria-label="HTU. 杜浩瑋網站首頁">HTU.</a>
-  <nav aria-label="頁面導覽"><a href="#day">當天內容</a><a href="#works">學員作品</a><a href="#tutor">講師</a><a href="#faq">常見問題</a></nav>
+  <nav aria-label="頁面導覽"><a href="#works">學員作品</a><a href="#day">當天內容</a><a href="#tutor">講師</a><a href="#faq">常見問題</a></nav>
   <a class="btn small" href="#signup">報名</a>
 </header>
 
@@ -44,11 +44,14 @@
   </dl>
 </section>
 
-<div class="wall">
-  <figure><img src="img/work-21.webp" width="1148" height="636" alt="《亞細亞的孤兒》掛在圖書館石柱之間的黑白多語旗幟" fetchpriority="high"><figcaption>《亞細亞的孤兒》陳爾謙，2026</figcaption></figure>
-  <figure><img src="img/work-8.webp" width="1280" height="722" alt="《寶島一村》黃色紙袋與包子"><figcaption>《寶島一村》張維庭，2025</figcaption></figure>
-  <figure><img src="img/work-28.webp" width="964" height="644" alt="《蘋果的滋味》戶外看板，整齊排列的紅蘋果中有一顆是天空"><figcaption>《蘋果的滋味》Penny，2026</figcaption></figure>
-</div>
+<section class="show" id="works" aria-label="學員作品" aria-roledescription="幻燈片">
+  <div class="stage" id="stage"></div>
+  <div class="bar">
+    <p id="cap"></p>
+    <div class="ctl"><span class="count" id="num"></span><button type="button" id="play" aria-label="暫停播放">❚❚</button><button type="button" id="prev" aria-label="上一件作品">←</button><button type="button" id="next" aria-label="下一件作品">→</button></div>
+  </div>
+  <p class="note">學員在過去六週課程的練習。2026 年以台灣文學書籍為題，2024 與 2025 年以台灣舞台劇為題，與各劇團、出版社、圖書館及活動單位沒有合作關係。</p>
+</section>
 
 <section class="row" id="brief">
   <h2>這次的題目</h2>
@@ -82,12 +85,6 @@
   </div>
 </section>
 
-<section class="works" id="works" aria-label="學員作品">
-  <div class="works-head"><h2>學員作品</h2><p>過去六週課程的學員練習。2026 年以台灣文學書籍為題，2024 與 2025 年以台灣舞台劇為題。</p><div class="ctl" data-for="grid"><span class="count" aria-live="polite"></span><button type="button" aria-label="上一件作品">←</button><button type="button" aria-label="下一件作品">→</button></div></div>
-  <div class="track" id="grid" tabindex="0" role="group" aria-label="學員作品，可左右捲動"></div>
-  <p class="note">以上為教學練習，與各劇團、出版社、圖書館及活動單位沒有合作關係。</p>
-</section>
-
 <section class="row" id="tutor">
   <h2>講師</h2>
   <div class="body tutor">
@@ -110,14 +107,26 @@
   <h2>學員回饋</h2>
   <div class="body">
     <div class="track quotes" id="quotes" tabindex="0" role="group" aria-label="學員回饋，可左右捲動">
-      <blockquote><p>平常在設計系只會收到批評哈哈哈⋯.被老師鼓勵真的很開心！同學之間的鼓勵也好溫暖</p><footer>張同學，設計系大三學生</footer></blockquote>
-      <blockquote><p>感謝，雖然這樣密集又短暫的訓練只能做到一定的程度，但最後其實完整度真的算滿高了，因為有做到重複的設計更迭，前置的資料也扎實所以不太會「走偏」。</p><footer>王同學，獨立設計工作者</footer></blockquote>
-      <blockquote><p>很喜歡老師的上課氛圍，很專業的同時又很親切、老師給的意見很具體有趣，很會引導學生去思考</p><footer>蘇同學，品牌設計師</footer></blockquote>
-      <blockquote><p>已經好幾年沒有做這種side project，覺得得到老師的專業建議，和同學觀察的建議，對專業提升很有幫助</p><footer>陳同學，社群媒體設計師</footer></blockquote>
-      <blockquote><p>雖然時間很短但整體學習又很有脈絡且很多可以額外思考的點，讓視覺除了在對的方向之外還可再更加精準、以人為中心。</p><footer>何設計師，自由職業設計師</footer></blockquote>
-      <blockquote><p>老師真的是會給予很多情緒價值的鼓勵我們，還有許多建設性的回饋，覺得很溫暖</p><footer>劉設計師，資深平面設計師</footer></blockquote>
+      <blockquote><p>聽到老師講解「定義受眾」以及「概念標語與視覺風格的對接」時，我感受到了一種被理解。原來有這樣一套完整的系統，落實從「為什麼要做」到「做成什麼樣子」的過程，這堂課為我長久以來的困惑帶來了極大的啟發。</p><footer>王同學，2026</footer></blockquote>
+      <blockquote><p>很實用！解決了我做設計一直以來的不踏實感跟不自信。</p><footer>李同學，2026</footer></blockquote>
+      <blockquote><p>過去在設計上知道要做人物誌或發想關鍵字，但感覺只是為了做而做；聽完老師分析，更清晰知道過程之中的脈絡，以及每一個環節的應用與思考方式如何相互影響。</p><footer>蔡同學，2026</footer></blockquote>
+      <blockquote><p>老師的建議非常具體且可執行，可以從引導中獲得方向並修正作品。</p><footer>陳同學，2026</footer></blockquote>
+      <blockquote><p>你的 feedback 讓我更深入地理解設計背後的思考方式。也喜歡老師每次的課前分享。</p><footer>J. O.，2026</footer></blockquote>
+      <blockquote><p>平常在設計系只會收到批評，被老師鼓勵真的很開心！同學之間的鼓勵也好溫暖。</p><footer>匿名，2025</footer></blockquote>
+      <blockquote><p>因為是第一次上這類型的課程，覺得教學很有系統性，也讓自己更知道整個視覺設計的脈絡！</p><footer>林同學，2026</footer></blockquote>
+      <blockquote><p>雖然是密集又短暫的訓練，但最後完整度真的算滿高，因為有做到重複的設計更迭，前置的資料也扎實，所以不太會走偏。</p><footer>王同學，2025</footer></blockquote>
+      <blockquote><p>簡報說明容易理解又有趣，範例的使用也讓人更知道如何往下發展。老師很友善，也會很精確點出設計問題。</p><footer>呂同學，2026</footer></blockquote>
+      <blockquote><p>得到老師的專業建議和同學觀察的建議，對專業提升很有幫助。以在一般公司擔任 in-house 設計師的人來說，有社群可以討論專業很難得，經驗很珍貴。</p><footer>陳同學，2025</footer></blockquote>
+      <blockquote><p>課程內容很豐富！設計思考的過程原來可以這麼清楚有邏輯，有學到寶貴的知識，真的非常感謝老師！</p><footer>張同學，2025</footer></blockquote>
+      <blockquote><p>雖然時間很短，但整體學習很有脈絡，且有很多可以額外思考的點，讓視覺除了在對的方向之外還可再更加精準、以人為中心。</p><footer>蔡同學，2024</footer></blockquote>
+      <blockquote><p>上課的內容非常紮實，特別是在講述如何界定與同理問題上。</p><footer>韓同學，2026</footer></blockquote>
+      <blockquote><p>很喜歡老師的上課氛圍，很專業的同時又很親切。老師給的意見很具體有趣，很會引導學生去思考。</p><footer>張同學，2024</footer></blockquote>
+      <blockquote><p>老師提供的建議我覺得很有幫助，也相對比較易懂！雖然身為非設計師有點吃力，但因為有實作還是有所收穫。</p><footer>石同學，2026</footer></blockquote>
+      <blockquote><p>老師會給予很多鼓勵，還有許多建設性的回饋，覺得很溫暖。</p><footer>曾同學，2025</footer></blockquote>
+      <blockquote><p>覺得老師十分用心！很認真地看每一步同學們收集的資料，學習到很多！</p><footer>鄭同學，2025</footer></blockquote>
+      <blockquote><p>這次的工作坊不僅讓我學習到設計思考的方式，也從調查過程中體悟到珍惜當下的哲學意涵。</p><footer>陳同學，2024</footer></blockquote>
     </div>
-    <div class="qfoot"><p class="note">節錄自過去六週課程的學員回饋。</p><div class="ctl" data-for="quotes"><span class="count" aria-live="polite"></span><button type="button" aria-label="上一則回饋">←</button><button type="button" aria-label="下一則回饋">→</button></div></div>
+    <div class="qfoot"><p class="note">節錄自 2024 至 2026 年六週課程的學員問卷。2026 年課程後整體滿意度 4.7／5，導師回饋 4.8／5。</p><div class="ctl" data-for="quotes"><span class="count"></span><button type="button" aria-label="暫停播放">❚❚</button><button type="button" aria-label="上一則回饋">←</button><button type="button" aria-label="下一則回饋">→</button></div></div>
   </div>
 </section>
 
@@ -154,7 +163,8 @@
       <label class="f" for="software">設計軟體<select id="software" name="software" required><option value="">請選擇</option><option>熟悉</option><option>會基本操作</option><option>還不會</option></select></label>
     </div>
     <label class="f" for="msg">想問的事（選填）<textarea id="msg" name="message" rows="3"></textarea></label>
-    <label class="check"><input type="checkbox" name="terms" value="同意" required><span>我已閱讀<a href="#refund">退費方式</a>，並同意以 Google 表單收取以上資料，用來處理這次報名。</span></label>
+    <p class="note" id="use">備註：你在工作坊完成的作品，可能會收錄進工作坊資料庫，或作為墨爾本設計週的案例分享，並會標示作者姓名。</p>
+    <label class="check"><input type="checkbox" name="terms" value="同意" required><span>我已閱讀<a href="#refund">退費方式</a>與上方的作品使用備註，並同意以 Google 表單收取以上資料，用來處理這次報名。</span></label>
     <label class="check"><input type="checkbox" name="news" value="願意"><span>以後有新課程時通知我（選填）</span></label>
     <button class="btn" type="submit" id="send">報名<span aria-hidden="true">→</span></button>
     <p id="fail" role="alert" hidden>沒有送出去，請檢查網路後再按一次，或直接寄信到 <a href="mailto:haowei@haoweitu.info">haowei@haoweitu.info</a>。</p>
