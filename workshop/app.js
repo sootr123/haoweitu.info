@@ -9,7 +9,7 @@ const works=[
 [11,'寶島一村','丁逸',2024,'戶外看板',1280,721],[10,'莎姆雷特','蔡辰釣',2024,'海報',1280,722],[4,'暗戀桃花源','許又文',2024,'鑰匙圈',1280,722],[16,'人間條件','黃章綺',2024,'燈箱海報',1280,960]];
 const stage=$('stage'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 stage.innerHTML=works.map(([n,p,,,kind,w,h],i)=>`<img ${i?'data-':''}src="img/work-${n}.webp" width="${w}" height="${h}" alt="《${p}》${kind}">`).join('');
-const imgs=[...stage.children];let at=0,playing=!still,hold=false,seen=true,timer;
+const imgs=[...stage.children];let at=0,playing=!still,seen=true,timer;
 const load=i=>{const m=imgs[(i+imgs.length)%imgs.length];if(m.dataset.src){m.src=m.dataset.src;delete m.dataset.src}return m};
 const show=async i=>{
   at=(i+imgs.length)%imgs.length;const want=at,m=load(at);
@@ -18,11 +18,10 @@ const show=async i=>{
   const [,p,who,y]=works[at];$('cap').textContent=`《${p}》${who}，${y}`;$('num').textContent=`${at+1} / ${imgs.length}`;
   load(at+1);tick();
 };
-const tick=()=>{clearTimeout(timer);if(playing&&!hold&&seen&&!document.hidden)timer=setTimeout(()=>show(at+1),4000)};
+const tick=()=>{clearTimeout(timer);if(playing&&seen&&!document.hidden)timer=setTimeout(()=>show(at+1),4000)};
 const setPlay=v=>{playing=v;$('play').textContent=v?'❚❚':'▶';$('play').setAttribute('aria-label',v?'暫停播放':'自動播放');tick()};
 $('play').addEventListener('click',()=>setPlay(!playing));
 $('prev').addEventListener('click',()=>show(at-1));$('next').addEventListener('click',()=>show(at+1));
-stage.addEventListener('mouseenter',()=>{hold=true;tick()});stage.addEventListener('mouseleave',()=>{hold=false;tick()});
 let x0=null;stage.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
 stage.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(at+(d<0?1:-1))},{passive:true});
 document.addEventListener('visibilitychange',tick);
