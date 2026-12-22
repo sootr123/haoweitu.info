@@ -22,8 +22,8 @@
 <style>
 .lede,.big{text-wrap:balance}
 @media(min-width:801px){.facts{grid-template-columns:repeat(4,auto)}}
-.sent{gap:18px}.sent .btn{justify-self:start;min-width:220px}.sent li{border-top:1px solid var(--rule);padding:12px 0}.sent li:last-child{border-bottom:1px solid var(--rule)}
-@media(max-width:520px){.sent .btn{width:100%}}
+form .two{align-items:start}
+.hint{font-size:14px;font-weight:400;color:var(--ink2);line-height:1.6}
 </style>
 </head>
 <body>
@@ -68,7 +68,7 @@
   <div class="body">
     <table>
       <tbody>
-        <tr><th>1</th><td><b>來信</b>寄作品集、想問的問題，和方便的時段</td></tr>
+        <tr><th>1</th><td><b>填表</b>留下作品集連結、想問的問題，和方便的時段</td></tr>
         <tr><th>2</th><td><b>確認</b>我回信約時間，並附上付款方式，付款後保留時段</td></tr>
         <tr><th>3</th><td><b>諮詢</b>線上見面，一起看作品，直接討論</td></tr>
       </tbody>
@@ -107,9 +107,9 @@
 <section class="row" id="faq">
   <h2>常見問題</h2>
   <div class="body">
-    <details><summary>作品集還沒做完，可以預約嗎？</summary><p>可以。有幾件作品和一個大概的順序就能討論，PDF 或網站連結都可以。</p></details>
+    <details><summary>作品集還沒做完，可以預約嗎？</summary><p>可以。有幾件作品和一個大概的順序就能討論，網站、Behance、Figma 的連結都可以，PDF 請先放到 Google Drive 再貼連結。</p></details>
     <details><summary>和工作坊有什麼不同？</summary><p>諮詢是看你已經有的作品。工作坊是用一天的時間，從頭做一個新的視覺識別提案。想做新作品的話，可以看<a href="/workshop/">以人為本視覺設計工作坊</a>。</p></details>
-    <details><summary>怎麼付款？</summary><p>來信時不用付款。約好時間後，我會把付款方式寄給你，付款完成才算保留時段。</p></details>
+    <details><summary>怎麼付款？</summary><p>送出表單時不用付款。約好時間後，我會把付款方式寄給你，付款完成才算保留時段。</p></details>
   </div>
 </section>
 
@@ -117,20 +117,51 @@
   <div class="signup-head">
     <h2>預約</h2>
     <p class="price">NT$1,000</p>
+    <p>現在不會收費。約好時間後，付款方式會寄到你的 Email，付款完成才算保留時段。</p>
   </div>
-  <div class="sent">
-    <p>請寄信到 <a class="link" href="mailto:haowei@haoweitu.info?subject=%E4%BD%9C%E5%93%81%E9%9B%86%E8%AB%AE%E8%A9%A2%E9%A0%90%E7%B4%84">haowei@haoweitu.info</a>，主旨寫「作品集諮詢預約」，並附上：</p>
-    <ul>
-      <li>作品集的 PDF 或網站連結</li>
-      <li>最想問的一到兩個問題</li>
-      <li>你的目標，例如求職、申請學校或整理作品</li>
-      <li>兩三個方便的時段，請寫台灣時間</li>
-    </ul>
-    <a class="btn" href="mailto:haowei@haoweitu.info?subject=%E4%BD%9C%E5%93%81%E9%9B%86%E8%AB%AE%E8%A9%A2%E9%A0%90%E7%B4%84&amp;body=%E5%A7%93%E5%90%8D%EF%BC%9A%0D%0A%E4%BD%9C%E5%93%81%E9%9B%86%E9%80%A3%E7%B5%90%EF%BC%88%E6%88%96%E9%99%84%E4%B8%8A%20PDF%EF%BC%89%EF%BC%9A%0D%0A%E6%9C%80%E6%83%B3%E5%95%8F%E7%9A%84%E4%B8%80%E5%88%B0%E5%85%A9%E5%80%8B%E5%95%8F%E9%A1%8C%EF%BC%9A%0D%0A%E7%9B%AE%E6%A8%99%EF%BC%88%E6%B1%82%E8%81%B7%E3%80%81%E7%94%B3%E8%AB%8B%E5%AD%B8%E6%A0%A1%E6%88%96%E6%95%B4%E7%90%86%E4%BD%9C%E5%93%81%EF%BC%89%EF%BC%9A%0D%0A%E6%96%B9%E4%BE%BF%E7%9A%84%E6%99%82%E6%AE%B5%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89%EF%BC%9A%0D%0A">來信預約<span aria-hidden="true">→</span></a>
+  <form id="form">
+    <div class="two">
+      <label class="f" for="name">姓名<input id="name" name="name" autocomplete="name" required></label>
+      <label class="f" for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label class="f" for="link">作品集連結<input id="link" name="link" inputmode="url" autocapitalize="none" autocomplete="url" spellcheck="false" placeholder="https://" pattern="\s*\S+\.\S+\s*" title="請貼上作品集的網址" aria-describedby="linkHint" required><span class="hint" id="linkHint">網站、Behance、Figma 或 Google Drive 都可以。送出前請先確認權限已開成「知道連結的人都可以檢視」。</span></label>
+    <label class="f" for="question">最想問的一到兩個問題<textarea id="question" name="question" rows="4" required></textarea></label>
+    <div class="two">
+      <label class="f" for="goal">你的目標<select id="goal" name="goal" required><option value="">請選擇</option><option>求職或轉職</option><option>申請學校</option><option>整理作品集</option><option>其他</option></select></label>
+      <label class="f" for="time">方便的時段<input id="time" name="time" placeholder="例如週六下午、平日晚上" aria-describedby="timeHint" required><span class="hint" id="timeHint">請寫兩到三個，以台灣時間為準。</span></label>
+    </div>
+    <label class="check"><input type="checkbox" name="terms" value="同意" required><span>我同意以 Google 表單收取以上資料，用來處理這次預約。</span></label>
+    <button class="btn" type="submit" id="send">送出預約<span aria-hidden="true">→</span></button>
+    <p id="fail" role="alert" hidden>沒有送出去，請檢查網路後再按一次，或直接寄信到 <a href="mailto:haowei@haoweitu.info">haowei@haoweitu.info</a>。</p>
+  </form>
+  <div class="sent" id="sent" tabindex="-1" hidden>
+    <h3>預約資料已送出</h3>
+    <p>我看過之後，會寄信到 <b id="sentMail"></b> 和你約時間，並附上付款方式。付款完成才算保留時段。</p>
+    <p>請留意信箱和垃圾信件匣。有問題可以寄信到 <a href="mailto:haowei@haoweitu.info">haowei@haoweitu.info</a>。</p>
   </div>
 </section>
 </main>
 
 <footer class="ft"><span>© 2026 杜浩瑋 Hao Wei Tu</span><a href="/workshop/">工作坊</a><a href="mailto:haowei@haoweitu.info">haowei@haoweitu.info</a><a href="https://haoweitu.info/?lang=zh">haoweitu.info</a></footer>
+<script>
+{
+const $=id=>document.getElementById(id),form=$('form'),FORM='https://docs.google.com/forms/d/e/1FAIpQLSe2EkQcL29iWFvS8O6XtnUkKTrubILGGAemF1bHov9Cmjuprw/formResponse';
+const entry={name:1384086094,email:1968321686,link:1288283877,question:1953514519,goal:1874263681,time:1993333841};
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=new FormData(form),body=new URLSearchParams();
+  const link=d.get('link').trim();d.set('link',/^https?:\/\//i.test(link)?link:'https://'+link);
+  // 簡答題不收換行
+  for(const k in entry)body.set('entry.'+entry[k],d.get(k).trim().replace(/\s*\n+\s*/g,' / '));
+  $('send').disabled=true;$('fail').hidden=true;
+  try{
+    await fetch(FORM,{method:'POST',mode:'no-cors',body});
+    $('sentMail').textContent=d.get('email').trim();
+    form.hidden=true;$('sent').hidden=false;$('sent').focus({preventScroll:true});$('book').scrollIntoView();
+  }catch{$('fail').hidden=false}
+  $('send').disabled=false;
+});
+}
+</script>
 </body>
 </html>
