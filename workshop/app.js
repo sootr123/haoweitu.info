@@ -47,10 +47,12 @@ document.querySelectorAll('.ctl[data-for]').forEach(ctl=>{
 });
 
 const form=$('form'),FORM='https://docs.google.com/forms/d/e/1FAIpQLScbnjPjisnZFJ3kJ3aPEtpkm4p7Q-W0REwFfa21CWO4aybcLA/formResponse';
-const entry={session:1993333841,name:1384086094,email:1968321686,role:1874263681,software:1254974309,message:1953514519,news:570607661};
+const entry={session:1993333841,name:1384086094,email:1968321686,phone:1288283877,role:1874263681,software:1254974309,message:1953514519,news:570607661};
 form.addEventListener('submit',async e=>{
   e.preventDefault();
   const d=new FormData(form),body=new URLSearchParams();
+  // 加連字號，避免試算表把號碼當成數字、吃掉開頭的 0 或 +
+  const tel=(d.get('phone')||'').replace(/[^\d+]/g,'');d.set('phone',/^09\d{8}$/.test(tel)?tel.replace(/(\d{4})(\d{3})/,'$1-$2-'):tel.replace(/(\d{3})$/,'-$1'));
   for(const k in entry)body.set('entry.'+entry[k],(d.get(k)||(k==='news'?'不用':'')).trim());
   $('send').disabled=true;$('fail').hidden=true;
   try{

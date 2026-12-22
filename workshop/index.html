@@ -156,8 +156,9 @@
     </fieldset>
     <div class="two">
       <label class="f" for="name">姓名<input id="name" name="name" autocomplete="name" required></label>
-      <label class="f" for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label class="f" for="phone">手機<input id="phone" name="phone" type="tel" autocomplete="tel" pattern="\+?[0-9\s\(\)\-]{8,20}" title="請填手機號碼，海外號碼請加國碼，例如 +61" required></label>
     </div>
+    <label class="f" for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
     <div class="two">
       <label class="f" for="role">你的背景<select id="role" name="role" required><option value="">請選擇</option><option>設計系在學學生</option><option>應屆或近期畢業生</option><option>設計師（1–3 年）</option><option>設計師（3 年以上）</option><option>非設計科系</option></select></label>
       <label class="f" for="software">設計軟體<select id="software" name="software" required><option value="">請選擇</option><option>熟悉</option><option>會基本操作</option><option>還不會</option></select></label>
@@ -178,6 +179,6 @@
 </main>
 
 <footer class="ft"><span>© 2026 杜浩瑋 Hao Wei Tu</span><a href="mailto:haowei@haoweitu.info">haowei@haoweitu.info</a><a href="https://haoweitu.info/?lang=zh">haoweitu.info</a></footer>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
