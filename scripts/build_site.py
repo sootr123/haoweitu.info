@@ -232,39 +232,35 @@ def index_rows(with_i=False):
 
 # ── home ───────────────────────────────────────────────
 def home_features():
-    articles = C("press.json")["articles"]
-    windows = []
-    for article in articles:
-        key = "ca" if article["id"] == "communication-arts" else "swinburne"
-        screenshots = article.get("images") or [{"src": article["image"], "width": article["width"], "height": article["height"], "alt": f'{article["publisher"]} article — website preview'}]
-        shots = "".join(f'<img src="{esc(im["src"])}" width="{im["width"]}" height="{im["height"]}" loading="lazy" decoding="async" alt="{esc(im["alt"])}">' for im in screenshots)
-        content = (f'<a class="window-shots" href="{esc(article["url"])}" target="_blank" rel="noopener" aria-label="Read the original {esc(article["publisher"])} article">{shots}</a>'
-                   f'<div class="window-article-copy"><h3>{bi(article["title"])}</h3><p>{bi(article["description"])}</p>'
-                   f'<a href="{esc(article["url"])}" target="_blank" rel="noopener"><span class="en">Read the original ↗</span><span class="zh">閱讀原文 ↗</span></a></div>')
-        windows.append(desktop_window(key, article["publisher"], article["url"], content))
+    """Two articles and a talk, read one after another beside the fixed HTU. mark."""
+    stories = []
+    for article in C("press.json")["articles"]:
+        images = article.get("images") or [{"src": article["image"], "width": article["width"], "height": article["height"], "alt": f'{article["publisher"]} article — website preview'}]
+        columns = " ".join(f'{im["width"] / im["height"]:.4f}fr' for im in images)
+        shots = "".join(f'<img src="{esc(im["src"])}" width="{im["width"]}" height="{im["height"]}" loading="lazy" decoding="async" alt="{esc(im["alt"])}">' for im in images)
+        media = (f'<a class="story-shots" style="grid-template-columns:{columns}" href="{esc(article["url"])}" target="_blank" rel="noopener" '
+                 f'aria-label="Read the original {esc(article["publisher"])} article">{shots}</a>')
+        stories.append(home_story(len(stories) + 1, article["publisher"], article["url"], media, article["title"], article["description"],
+                                  {"en": "Read the original ↗", "zh": "閱讀原文 ↗"}))
     yt = re.search(r"embed/([\w-]+)", ABOUT["bio"].get("video") or "")
     if yt:
         vid = yt.group(1)
-        content = f'''<div class="youtube-mobile">
-<div class="youtube-masthead"><span class="youtube-symbol" aria-hidden="true">▶</span><b>YouTube</b></div>
-<div class="youtube-player"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" title="Generative AI as a human-centered visualisation tool — Hao Wei Tu, TEDxSwinburne University" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<div class="youtube-details"><span class="lbl">TEDxSwinburne University</span><h3>Generative AI as a human-centered visualisation tool</h3><p class="youtube-byline">Hao Wei Tu · TEDx Talks</p><p><span class="en">Images can help us discuss ideas we cannot yet see. A talk on generative AI, visual communication and the conversations an image can begin.</span><span class="zh">圖像能否幫助我們討論還看不見的概念？談生成式 AI、視覺溝通，以及一張圖像如何成為對話的起點。</span></p><a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener"><span class="en">Watch on YouTube ↗</span><span class="zh">在 YouTube 觀看 ↗</span></a></div></div>'''
-        windows.append(desktop_window("tedx", "TEDxSwinburne", f"https://www.youtube.com/watch?v={vid}", content))
-    script = ROOT / "assets/windows.js"
-    version = int(script.stat().st_mtime) if script.exists() else 0
-    return f'''<aside class="home-desktop" id="reading" aria-label="Articles and a talk">
-<nav class="window-dock" aria-label="Open a window"><button type="button" data-window-open="ca">Communication Arts</button><button type="button" data-window-open="swinburne">Swinburne</button><button type="button" data-window-open="tedx">TEDx / YouTube</button></nav>
-<div class="window-workspace" data-window-workspace>{"".join(windows)}</div>
-</aside><script src="/assets/windows.js?v={version}" defer></script>'''
+        title = "Generative AI as a human-centered visualisation tool"
+        media = (f'<div class="story-film"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" title="{title} — Hao Wei Tu, TEDxSwinburne University" '
+                 f'loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>')
+        stories.append(home_story(len(stories) + 1, "TEDxSwinburne", f"https://www.youtube.com/watch?v={vid}", media, {"en": title, "zh": title},
+                                  {"en": "Images can help us discuss ideas we cannot yet see. A talk on generative AI, visual communication and the conversations an image can begin.",
+                                   "zh": "圖像能否幫助我們討論還看不見的概念？談生成式 AI、視覺溝通，以及一張圖像如何成為對話的起點。"},
+                                  {"en": "Watch on YouTube ↗", "zh": "在 YouTube 觀看 ↗"}))
+    return f'<aside class="home-stories" id="reading" aria-label="Articles and a talk">{"".join(stories)}</aside>'
 
 
-def desktop_window(key, title, url, content):
+def home_story(number, source, url, media, title, text, action):
     domain = urlsplit(url).netloc.removeprefix("www.")
-    return f'''<article class="floating-window" data-window="{key}" aria-label="{esc(title)} window">
-<header class="window-titlebar" data-window-drag tabindex="0" role="group" aria-label="Move {esc(title)} window"><span class="window-title">{esc(title)}</span><div class="window-controls"><a data-window-external href="{esc(url)}" target="_blank" rel="noopener" aria-label="Open {esc(title)} in a new tab" title="Open original website">□</a><button type="button" data-window-close aria-label="Close {esc(title)} window" title="Close">×</button></div></header>
-<a class="window-address" href="{esc(url)}" target="_blank" rel="noopener"><span>{esc(domain)}</span><span aria-hidden="true">↗</span></a>
-<div class="window-content" tabindex="0" role="region" aria-label="{esc(title)} content">{content}</div>
-<button class="window-resize" data-window-resize aria-label="Resize {esc(title)} window" title="Drag to resize"></button>
+    return f'''<article class="home-story">
+<header class="home-story-head"><span class="num">{number}</span><span>{esc(source)}</span><a href="{esc(url)}" target="_blank" rel="noopener">{esc(domain)} ↗</a></header>
+{media}
+<div class="home-story-copy"><h2>{bi(title)}</h2><p>{bi(text)}</p><a href="{esc(url)}" target="_blank" rel="noopener">{bi(action)}</a></div>
 </article>'''
 
 
@@ -272,7 +268,7 @@ def home_logos():
     logos = []
     for logo in ABOUT["recognition_logos"]:
         logos.append(
-            f'<li><a href="{esc(logo["href"])}" target="_blank" rel="noopener" title="{esc(logo["alt"])}">'
+            f'<li><a{link_attrs(logo["href"])} title="{esc(logo["alt"])}">'
             f'<img src="{esc(logo["src"])}" alt="{esc(logo["alt"])}" width="{logo["width"]}" height="{logo["height"]}" '
             f'style="--logo-width:{logo["display_width"]}px" loading="lazy" decoding="async"></a></li>')
     return f'''<section class="home-logos" aria-labelledby="home-logos-heading">
@@ -282,20 +278,27 @@ def home_logos():
 </section>'''
 
 
+def link_attrs(href):
+    """Attributes for an outbound link; none when the original page no longer exists."""
+    return f' href="{esc(href)}" target="_blank" rel="noopener"' if href else ""
+
+
 def build_home():
     home = C("home.json")
     body = f"""
+<div class="home-split">
 <section class="hero" aria-label="HTU.">
 <div class="hero-top"><div class="hero-intro"><span class="lbl">{bi(home['intro']['eyebrow'])}</span><p class="lede">{bi(home['intro']['body'])}</p></div></div>
 <h1 class="mark" aria-label="HTU. — Hao Wei Tu 杜浩瑋"><span class="mark-type" aria-hidden="true">HTU<span class="mark-point"></span></span><span class="ground-lens" aria-hidden="true"></span></h1>
 <div class="hero-bar grid"><span class="lbl place-label"><span class="en">{PLACE} / Taipei</span><span class="zh">{PLACE}／台北</span></span><a class="hero-down" href="/work/"><span class="en">View selected work</span><span class="zh">瀏覽作品選輯</span><span aria-hidden="true">↗</span></a></div>
 </section>
+{home_features()}
+</div>
 {home_logos()}
 <section class="home-note grid" aria-label="About the practice">
 <p><span class="en">Identity, books, exhibitions and design research. From the construction of a letter to the way an image is read in space.</span><span class="zh">品牌識別、書籍、展覽與設計研究。從一個字母的結構，到圖像在空間中被觀看的方式。</span></p>
 <a href="/about/"><span class="en">About Hao Wei Tu<br>Biography, awards &amp; research ↗</span><span class="zh">關於杜浩瑋<br>簡歷、獎項與研究 ↗</span></a>
 </section>
-{home_features()}
 """
     ld = json.loads(json.dumps(PERSON))
     for node in ld.get("@graph", []):
@@ -308,8 +311,10 @@ def build_home():
 
 
 # ── work index ─────────────────────────────────────────
-def work_row(p):
-    """A short project introduction beside an authored group of previews."""
+def work_row(p, n):
+    """A short project introduction beside an authored group of previews.
+
+    Rows keep the fixed order of projects.json; n is the row's number in it."""
     plan = INDEX_LAYOUTS[p["id"]]
     panels = []
     for item in plan["items"]:
@@ -329,7 +334,7 @@ def work_row(p):
     tags_zh = "，".join(x for x in [p["discipline"]["zh"], year(p)] if x)
     return (f'<li class="w-row" id="{p["id"]}" data-filters="{" ".join(p["filters"])}"><a href="/work/{p["id"]}/">'
             f'<span class="w-text"><span class="w-title">{bi(short(p))}</span>'
-            f'<span class="w-tags mono">{bi({"en": tags, "zh": tags_zh})}</span>'
+            f'<span class="w-tags mono"><span class="w-index num">{n:02d}</span>{bi({"en": tags, "zh": tags_zh})}</span>'
             f'<span class="w-description">{bi(p["index_description"])}</span></span>'
             f'<span class="w-strip" data-count="{len(panels)}" style="--group-width:{plan["width"] * 100:g}%;--group-max:{plan.get("max_width",300)}px">{"".join(panels)}</span></a></li>')
 
@@ -339,7 +344,7 @@ def build_work():
     filt = [f'<button type="button" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="zh">全部</span></button>']
     filt += [f'<button type="button" data-filter="{k}" aria-pressed="false"><span class="en">{en}</span><span class="zh">{zh}</span></button>'
              for k, en, zh in sorted(FILTERS, key=lambda f: -counts[f[0]]) if counts[k]]
-    rows = "\n".join(work_row(p) for p in PROJECTS)
+    rows = "\n".join(work_row(p, n) for n, p in enumerate(PROJECTS, 1))
     body = f"""
 <div class="page">
 <header class="w-header"><h1 class="w-hd"><span class="en">Selected work</span><span class="zh">作品選輯</span></h1><p class="w-intro"><span class="en">Identity, editorial, exhibitions<br>and design research. 2017–now.</span><span class="zh">品牌識別、書籍、展覽與設計研究。<br>2017 至今。</span></p></header>
@@ -373,6 +378,17 @@ def case_image(p, file, lazy=True):
             f'<figcaption class="mono">{bi(im.get("caption", im["alt"]))}</figcaption></figure>')
 
 
+def case_item(p, key):
+    """One cell of a row: an image file, or "loop:<name>" for a silent video. Returns (html, ratio)."""
+    if not key.startswith("loop:"):
+        return case_image(p, key), ratio(p, key)
+    m = next(m for m in p["media"] if m.get("name") == key[5:])
+    tag, r = loop_tag(p, m)
+    if not tag:
+        raise SystemExit(f"{p['id']}: run build_media.py first, {key} has no video")
+    return f'<figure class="case-figure">{tag}<figcaption class="mono">{bi(m["title"])}</figcaption></figure>', r
+
+
 def case_sections(p, plan):
     result = []
     for n, section in enumerate(plan["sections"]):
@@ -380,12 +396,13 @@ def case_sections(p, plan):
         if "images" in section:
             media_class = f"case-media layout-{layout}"
             style = ""
+            cells = [case_item(p, key) for key in section["images"]]
             if section.get("equal_height"):
                 # Widths follow the originals' aspect ratios so their heights match.
-                columns = " ".join(f"minmax(0,{ratio(p, file):.8f}fr)" for file in section["images"])
+                columns = " ".join(f"minmax(0,{r:.8f}fr)" for _, r in cells)
                 media_class += " equal-height"
                 style = f' style="--case-columns:{columns}"'
-            visual = f'<div class="{media_class}"{style}>{"".join(case_image(p, file) for file in section["images"])}</div>'
+            visual = f'<div class="{media_class}"{style}>{"".join(html for html, _ in cells)}</div>'
         else:
             ids = section.get("media", [])
             entries = [m for key in ids for m in p.get("media", []) if key == m.get("name", m.get("id"))]
@@ -397,13 +414,17 @@ def case_sections(p, plan):
                     tag, r = loop_tag(p, m)
                     if tag:
                         cards.append(f'<figure class="case-figure">{tag}<figcaption class="mono">{bi(m["title"])}</figcaption></figure>')
-                columns = "four" if len(cards) == 4 else "pair" if len(cards) == 2 else "wide"
+                columns = {4: "four", 3: "three", 2: "pair"}.get(len(cards), "wide")
                 visual = f'<div class="case-media layout-{columns}">{"".join(cards)}</div>' if cards else ""
         if not visual:
             continue
         text = f'<p>{bi(section["text"])}</p>' if section.get("text") else ""
         heading = f'<h2 id="section-{n}">{bi(section["heading"])}</h2>' if section.get("heading") else ""
-        result.append(f'<section class="case-section"><div class="case-copy">{heading}{text}</div>{visual}</section>')
+        if heading or text:
+            result.append(f'<section class="case-section"><div class="case-copy">{heading}{text}</div>{visual}</section>')
+        else:
+            # A row without its own copy continues the row above.
+            result.append(f'<section class="case-section is-continued">{visual}</section>')
     return "\n".join(result)
 
 
@@ -495,47 +516,44 @@ def about_asset(src, size="full"):
     return ABOUT_IMAGES.get(src, {}).get(size) or "/" + quote(src)
 
 
-def peek_attribute(gallery):
-    return f' data-peek="{esc(about_asset(gallery[0]["src"], "preview"))}"' if gallery else ""
+def zoom_picture(src, alt, position=""):
+    """A picture that opens larger on the page; without JavaScript it opens the file."""
+    size = ABOUT_IMAGES.get(src, {})
+    dims = f' width="{size["w"]}" height="{size["h"]}"' if size else ""
+    rule = "object-fit:contain" if position == "whole" else f"object-position:{position}"
+    style = f' style="{esc(rule)}"' if position else ""
+    full = esc(about_asset(src))
+    return f'<a class="ab-zoom" href="{full}" data-zoom target="_blank" rel="noopener"><img src="{full}"{dims} alt="{esc(alt)}"{style} loading="lazy" decoding="async"></a>'
 
 
-def gallery_html(gallery):
-    if not gallery:
-        return ""
-    pics = "".join(f'<a href="{esc(about_asset(g["src"]))}" target="_blank" rel="noopener"><img src="{esc(about_asset(g["src"]))}" alt="{esc(g["alt"])}" loading="lazy"></a>' for g in gallery)
-    return f'<div class="row-pics">{pics}</div>'
+def hover_photo(r, name=""):
+    """Moving the mouse over a record shows its photograph, or the project it was given for."""
+    gallery = r.get("gallery") or r.get("photo", {}).get("gallery")
+    if gallery:
+        return f' data-peek="{esc(about_asset(gallery[0]["src"], "preview"))}"'
+    projects = ABOUT["editorial"]["hover_projects"]
+    pid = r.get("hover") or projects.get(r.get("href")) or projects.get(name)
+    p = next((p for p in PROJECTS if p["id"] == pid), None)
+    return f' data-peek="{img_url(pid, cover(p)["file"], 800)}"' if p else ""
 
 
 def row_html(r):
-    title = strip_tags(r["title"]["en"]), strip_tags(r["title"]["zh"])
-    t = bi({"en": title[0], "zh": title[1]})
-    main = f'<a href="{esc(r["href"])}" rel="noopener" target="_blank">{t}</a>' if r.get("href") else t
+    """One line of a record list, with its sub-entries in view."""
+    def link(text, rec):
+        if rec.get("href"):
+            return f'<a href="{esc(rec["href"])}" rel="noopener" target="_blank">{text}</a>'
+        if rec.get("gallery"):  # no page to visit, so the name opens the photograph; this also serves touch screens
+            g = rec["gallery"][0]
+            return f'<a href="{esc(about_asset(g["src"]))}" data-zoom data-alt="{esc(g["alt"])}" target="_blank" rel="noopener">{text}</a>'
+        return text
+    main = link(bi({lang: strip_tags(r["title"][lang]) for lang in ("en", "zh")}), r)
     sub = f'<span class="row-sub">{bi(r["sub"], raw=True)}</span>' if r.get("sub") else ""
-    res = esc(r.get("result") or "")
-    more = ""
-    if r.get("items"):
-        lis = []
-        for it in r["items"]:
-            nm = {"en": strip_tags(it["name"]["en"]), "zh": strip_tags(it["name"]["zh"])}
-            nm_html = bi(nm)
-            if it.get("href"):
-                nm_html = f'<a href="{esc(it["href"])}" rel="noopener" target="_blank">{nm_html}</a>'
-            fields = f'<span class="num mute">{esc(it["year"])}</span><span>{nm_html}</span><span>{bi(it["result"], raw=True)}</span>'
-            if it.get("gallery"):
-                lis.append(f'<li class="row-subitem"><details><summary class="row-subitem-line"{peek_attribute(it["gallery"])}>{fields}<span class="row-tog" aria-hidden="true"></span></summary>{gallery_html(it["gallery"])}</details></li>')
-            else:
-                lis.append(f'<li>{fields}</li>')
-        more += f'<ul>{"".join(lis)}</ul>'
-    if r.get("gallery"):
-        more += gallery_html(r["gallery"])
-    if more:
-        # titles that are links stay clickable inside the summary
-        preview_gallery = r.get("gallery") or next((it["gallery"] for it in r.get("items", []) if it.get("gallery")), [])
-        return (f'<li class="row"><details><summary class="row-line"{peek_attribute(preview_gallery)}><span class="row-yr num">{esc(r["year"])}</span>'
-                f'<span class="row-main"><b>{main}</b>{sub}</span><span class="row-res">{res}</span><span class="row-tog" aria-hidden="true"></span></summary>'
-                f'<div class="row-more">{more}</div></details></li>')
-    return (f'<li class="row"><div class="row-line"><span class="row-yr num">{esc(r["year"])}</span>'
-            f'<span class="row-main"><b>{main}</b>{sub}</span><span class="row-res">{res}</span><span></span></div></li>')
+    items = "".join(
+        f'<li{hover_photo(it, strip_tags(it["name"]["en"]))}><span class="num mute">{esc(it["year"])}</span><span>{link(bi({lang: strip_tags(it["name"][lang]) for lang in ("en", "zh")}), it)}</span>'
+        f'<span>{bi(it["result"], raw=True)}</span></li>' for it in r.get("items") or [])
+    more = f'<ul class="row-more">{items}</ul>' if items else ""
+    return (f'<li class="row"><div class="row-line"{hover_photo(r)}><span class="row-yr num">{esc(r["year"])}</span>'
+            f'<span class="row-main"><b>{main}</b>{sub}</span><span class="row-res">{esc(r.get("result") or "")}</span></div>{more}</li>')
 
 
 def press_row(r):
@@ -557,36 +575,44 @@ def build_about():
              f'style="background-image:url(\'https://i.ytimg.com/vi/{vid}/hqdefault.jpg\')">'
              f'<span class="ab-play">▶ <span class="en">Watch the talk</span><span class="zh">觀看演講</span></span></button></div>') if vid else ""
 
-    def section_heading(en, zh, note=""):
-        return f'<header class="ab-section-heading"><h2>{bi({"en": en, "zh": zh})}</h2>{note}</header>'
+    def heading(key, en, zh):
+        return f'<h2 class="ab-heading" id="{key}-h">{bi({"en": en, "zh": zh})}</h2>'
 
-    def disclosure(en, zh, body, cls=""):
-        return (f'<details class="ab-disclosure {cls}"><summary>{bi({"en": en, "zh": zh})}'
-                f'<span class="ab-plus" aria-hidden="true"></span></summary><div class="ab-disclosure-body">{body}</div></details>')
+    def preview(key, en, zh, body):
+        """A long list that shows its first part and fades; one button opens the rest. Without JavaScript it is all open."""
+        return (f'<div class="ab-preview" data-preview><div class="ab-preview-body" id="{key}-all">{body}</div>'
+                f'<button type="button" class="ab-preview-button" aria-expanded="false" aria-controls="{key}-all"><span class="when-closed">{bi({"en": en, "zh": zh})}</span>'
+                f'<span class="when-open">{bi({"en": "Show less", "zh": "收合"})}</span><span aria-hidden="true">↓</span></button></div>')
 
-    def record(r):
-        href = r.get("href") or next((it.get("href") for it in r.get("items", []) if it.get("href")), None)
+    crops = ed["image_positions"]
+
+    def card(r):
+        """A record led by its photograph. Two photographs share the card side by side."""
+        gallery = r["gallery"]
         title = bi({lang: strip_tags(r["title"][lang]) for lang in ("en", "zh")})
-        title = f'<a href="{esc(href)}" target="_blank" rel="noopener">{title}<span aria-hidden="true"> ↗</span></a>' if href else title
-        fields = (f'<span class="num mute">{esc(r["year"])}</span>'
-                  f'<span>{title}<span class="ab-record-result">{esc(r.get("result", ""))}</span></span>')
-        if r.get("gallery"):
-            return (f'<li class="ab-record"><details><summary class="ab-record-line"{peek_attribute(r["gallery"])}>{fields}'
-                    f'<span class="row-tog" aria-hidden="true"></span></summary>{gallery_html(r["gallery"])}</details></li>')
-        return f'<li class="ab-record"><div class="ab-record-line">{fields}</div></li>'
+        if r.get("href"):
+            title = f'<a href="{esc(r["href"])}" target="_blank" rel="noopener">{title}<span aria-hidden="true">&nbsp;↗</span></a>'
+        sub = f'<p>{bi(r["sub"], raw=True)}</p>' if r.get("sub") else ""
+        pair = len(gallery) > 1
+        columns = " ".join(f'{ABOUT_IMAGES[g["src"]]["w"] / ABOUT_IMAGES[g["src"]]["h"]:.4f}fr' for g in gallery)
+        pics = "".join(zoom_picture(g["src"], g["alt"], "" if pair else crops.get(g["src"], "")) for g in gallery)
+        return (f'<li class="ab-card{" is-pair" if pair else ""}"><div class="ab-card-pics"{f" style={chr(34)}grid-template-columns:{columns}{chr(34)}" if pair else ""}>{pics}</div>'
+                f'<div class="ab-card-meta"><span class="num">{esc(r["year"])}</span><span>{esc(strip_tags(r.get("result") or ""))}</span></div><h3>{title}</h3>{sub}</li>')
 
     selected = [ABOUT["recognition"][r["group"]]["rows"][r["row"]] for r in ed["selected_recognition"]]
+    award_cards = "".join(card(r) for r in selected if r.get("gallery"))
+    award_rows = "".join(row_html(r) for r in selected if not r.get("gallery"))
+    groups = ABOUT["recognition"][2:4]
     archive = "".join(f'<div class="ab-archive-group"><h3>{bi(g["title"], raw=True)}</h3>'
-                      f'<ul class="rows">{"".join(row_html(r) for r in g["rows"])}</ul></div>'
-                      for g in ABOUT["recognition"][2:4])
-    awards_more = disclosure("Awards & exhibition archive", "更多獎項與展覽", archive)
+                      f'<ul class="rows">{"".join(row_html(r) for r in g["rows"])}</ul></div>' for g in groups)
+    awards_more = preview("awards", "Show all awards & exhibitions, 2018–2025", "顯示 2018–2025 全部獎項與展覽", archive)
     service = [r for r in ABOUT["recognition"][4]["rows"] if r.get("result") != "Finalist"]
-    service_rows = '<ul class="rows">' + "".join(row_html(r) for r in service[:3]) + '</ul>'
-    service_more = disclosure("Earlier teaching, talks & research", "更多教學、演講與研究經歷", '<ul class="rows">' + "".join(row_html(r) for r in service[3:]) + '</ul>')
+    service_cards = "".join(card(r) for r in service if r.get("gallery"))
+    service_rows = "".join(row_html(r) for r in service if not r.get("gallery"))
     all_bio = f'<p>{bi(b["lede"], raw=True)}</p>' + "".join(f'<p>{bi(p, raw=True)}</p>' for p in b["paragraphs"])
-    bio_more = disclosure("Full biography", "完整簡歷", all_bio, "ab-full-bio")
+    bio_more = f'<div class="ab-full-bio"><h2 class="lbl mute">{bi({"en": "Biography", "zh": "簡歷"})}</h2>{all_bio}</div>'
 
-    client_links = {"Downtown Grocer": "downtown-grocer", "Fishmonger": "fishmonger", "HNZ Constructions": "hnz-constructions"}
+    client_links = {"Rainbow Town": "rainbow-town", "Attakai": "attakai", "Downtown Grocer": "downtown-grocer", "Fishmonger": "fishmonger", "HNZ Constructions": "hnz-constructions"}
     clients = []
     for c in ABOUT["clients"]:
         name = strip_tags(c["name"])
@@ -596,54 +622,81 @@ def build_about():
     features = []
     for i in ed["selected_press"]:
         r = ABOUT["press"][i]
-        feature_gallery = disclosure("View images", "查看圖片", gallery_html(r.get("gallery"))) if r.get("gallery") else ""
-        features.append(f'<article><a class="ab-press-link" href="{esc(r["href"])}" target="_blank" rel="noopener"{peek_attribute(r.get("gallery"))}>'
-                        f'<span class="ab-press-meta">{bi(r["pub"])} <span class="num">{esc(r["year"])}</span></span>'
-                        f'<span class="ab-press-title">{bi(r["title"], raw=True)}</span><span class="ab-out" aria-hidden="true">↗</span></a>{feature_gallery}</article>')
-    press_more = disclosure("More interviews & coverage", "更多專訪與報導", '<ul class="rows">' + "".join(press_row(r) for i, r in enumerate(ABOUT["press"]) if i not in ed["selected_press"]) + '</ul>')
+        g = r["gallery"][0]
+        features.append(f'<li class="ab-card"><a class="ab-card-link" href="{esc(r["href"])}" target="_blank" rel="noopener">'
+                        f'<span class="ab-card-pics"><img src="{esc(about_asset(g["src"]))}" alt="{esc(g["alt"])}" style="object-position:{esc(crops.get(g["src"], "50% 0"))}" loading="lazy" decoding="async"></span>'
+                        f'<span class="ab-card-meta"><span class="num">{esc(r["year"])}</span><span>{bi(r["pub"])}</span></span>'
+                        f'<h3>{bi(r["title"], raw=True)}<span aria-hidden="true">&nbsp;↗</span></h3></a></li>')
+    printed = ed["print_feature"]
+    cover, spread = printed["images"]
+
+    def print_page(im):
+        return (f'<a class="ab-zoom" href="{esc(im["src"])}" data-zoom target="_blank" rel="noopener"><img src="{esc(im["src"])}" width="{im["width"]}" height="{im["height"]}" '
+                f'alt="{esc(im["alt"])}" loading="lazy" decoding="async"></a>')
+    print_feature = (f'<article class="ab-print">{print_page(spread)}<div class="ab-print-foot">{print_page(cover)}'
+                     f'<div><h3>{bi(printed["title"])}</h3><p>{bi(printed["detail"])}</p>'
+                     f'<a class="ab-text-link" href="{esc(printed["href"])}" target="_blank" rel="noopener">{bi({"en": "Read online ↗", "zh": "線上閱讀 ↗"})}</a></div></div></article>')
+    press_rows = "".join(press_row(r) for i, r in enumerate(ABOUT["press"]) if i not in ed["selected_press"] + ed["listed_press"])
+    press_listed = "".join(press_row(ABOUT["press"][i]) for i in ed["listed_press"])
+    press_more = preview("coverage", "Show all interviews & coverage", "顯示全部專訪與報導", f'<ul class="rows">{press_rows}</ul>')
     links = "".join(f'<a href="{esc(l["href"])}" rel="noopener" target="_blank">{esc(l["label"])} <span aria-hidden="true">↗</span></a>'
                     for l in ABOUT["links"] if not l["href"].startswith("mailto:"))
+    sections = [("profile", "Profile", "簡介"), ("talk", "TEDx talk", "TEDx 演講"), ("press", "In print & online", "專訪與報導"), ("recognition", "Selected recognition", "獲獎選錄"),
+                ("exchange", "Teaching & exchange", "教學與交流"), ("clients", "Selected clients", "合作品牌"), ("elsewhere", "Elsewhere", "其他平台")]
+    names = {key: (en, zh) for key, en, zh in sections}
+    index = "".join(f'<a href="#{key}">{bi({"en": en, "zh": zh})}</a>' for key, en, zh in sections)
 
     body = f"""
-<div class="page ab-editorial">
-<nav class="ab-page-nav" aria-label="About sections"><span class="lbl">About / 關於</span><div>
-<a href="#profile">{bi({"en":"Profile", "zh":"簡介"})}</a><a href="#practice">{bi({"en":"Practice", "zh":"實務"})}</a><a href="#recognition">{bi({"en":"Recognition", "zh":"獲獎"})}</a><a href="#press">{bi({"en":"Press", "zh":"報導"})}</a>
-</div></nav>
-<section class="ab-profile grid" id="profile" aria-labelledby="profile-name">
-<aside class="ab-profile-aside"><figure><img src="{esc(about_asset('me.jpg'))}" alt="Portrait of Hao Wei Tu" width="1306" height="1306" fetchpriority="high"><figcaption><span>{PLACE} ↔ Taipei</span><a href="mailto:{EMAIL}">{EMAIL} ↗</a></figcaption></figure></aside>
-<div class="ab-profile-copy"><h1 id="profile-name">Hao Wei Tu <span lang="zh-Hant">杜浩瑋</span></h1>
+<div class="ab-split">
+<div class="ab-side">
+<h1>Hao Wei Tu <span lang="zh-Hant">杜浩瑋</span></h1>
+<img class="ab-portrait-main" src="/assets/about/portrait-tedx-2000.webp" srcset="/assets/about/portrait-tedx-1000.webp 1000w, /assets/about/portrait-tedx-2000.webp 2000w" sizes="(min-width: 901px) 72vw, 100vw" alt="Hao Wei Tu speaking at TEDxSwinburne" width="2000" height="1333" fetchpriority="high">
+<div class="ab-side-foot"><nav class="ab-index" aria-label="About sections">{index}</nav>
+<p class="ab-contact"><span>{PLACE} ↔ Taipei</span><a href="mailto:{EMAIL}">{EMAIL} ↗</a></p></div>
+</div>
+<div class="ab-main">
+<section class="ab-section" id="profile" aria-label="Profile">
 <p class="ab-intro">{bi(ed["intro"])}</p>
 <div class="ab-practice-copy"><div><h2 class="lbl mute">{bi({"en":"Design practice", "zh":"設計實務"})}</h2><p>{bi(ed["practice"])}</p></div><div><h2 class="lbl mute">{bi({"en":"Research", "zh":"研究"})}</h2><p>{bi(ed["research"])}</p></div></div>
 {bio_more}
+</section>
+
+<section class="ab-section" id="talk" aria-labelledby="talk-h">
+{heading("talk", *names["talk"])}
+<div class="ab-talk">{video}<div class="ab-card-meta"><span class="num">2025</span><span>TEDxSwinburne</span></div><h3>Generative AI as a human-centered visualisation tool</h3><p>{bi(ed["talk"])}</p><a class="ab-text-link" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">YouTube ↗</a></div>
+</section>
+
+<section class="ab-section" id="press" aria-labelledby="press-h">
+{heading("press", *names["press"])}
+{print_feature}
+<ul class="ab-cards is-square">{"".join(features)}</ul>
+<ul class="rows">{press_listed}</ul>
+{press_more}
+</section>
+
+<section class="ab-section" id="recognition" aria-labelledby="recognition-h">
+{heading("recognition", *names["recognition"])}
+<ul class="ab-cards">{award_cards}</ul>
+<ul class="rows">{award_rows}</ul>
+{awards_more}
+</section>
+
+<section class="ab-section" id="exchange" aria-labelledby="exchange-h">
+{heading("exchange", *names["exchange"])}
+<ul class="ab-cards">{service_cards}</ul>
+<ul class="rows">{service_rows}</ul>
+</section>
+
+<section class="ab-section" id="clients" aria-labelledby="clients-h">
+{heading("clients", *names["clients"])}
+<p class="ab-credit">D&amp;D Creative · {PLACE} · 2022–{bi({"en":"present", "zh":"至今"})}</p><ul class="ab-client-list">{"".join(clients)}</ul>
+</section>
+
+<section class="ab-section" id="elsewhere" aria-labelledby="elsewhere-h">
+{heading("elsewhere", *names["elsewhere"])}
+<div class="ab-link-list">{links}</div>
+</section>
 </div>
-</section>
-
-<section class="ab-section grid" id="practice" aria-labelledby="practice-h">
-<header class="ab-section-heading"><h2 id="practice-h">{bi({"en":"In practice", "zh":"設計與對話"})}</h2><p class="mute">{bi({"en":"From the studio to the conversation.","zh":"從工作室到交流現場。"})}</p></header>
-<div class="ab-section-content">
-<div class="ab-talk">{video}<div class="ab-talk-copy"><p class="lbl mute">TEDxSwinburne · 2025</p><h3>Generative AI as a human-centered visualisation tool</h3><p>{bi(ed["talk"])}</p><a class="ab-text-link" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">YouTube ↗</a></div></div>
-<div class="ab-client-section"><h3>{bi({"en":"Selected clients", "zh":"合作品牌"})}</h3><p class="ab-credit">D&amp;D Creative · {PLACE} · 2022–{bi({"en":"present", "zh":"至今"})}</p><ul class="ab-client-list">{"".join(clients)}</ul></div>
-</div></section>
-
-<section class="ab-section grid" id="recognition" aria-labelledby="rec-h">
-<header class="ab-section-heading"><h2 id="rec-h">{bi({"en":"Selected recognition", "zh":"獲獎選錄"})}</h2><p class="mute">{bi({"en":"Design awards & exhibitions", "zh":"設計獎項與展覽"})}</p></header>
-<div class="ab-section-content"><ul class="ab-records">{"".join(record(r) for r in selected)}</ul>{awards_more}</div>
-</section>
-
-<section class="ab-section grid" id="exchange">
-{section_heading("Teaching & exchange", "教學與交流")}
-<div class="ab-section-content">{service_rows}{service_more}</div>
-</section>
-
-<section class="ab-section grid" id="press" aria-labelledby="press-h">
-<header class="ab-section-heading"><h2 id="press-h">{bi({"en":"In print & online", "zh":"專訪與報導"})}</h2><p class="mute">{bi({"en":"On the work and the thinking behind it.", "zh":"關於作品，以及作品背後的想法。"})}</p></header>
-<div class="ab-section-content"><div class="ab-press-features">{"".join(features)}</div>{press_more}</div>
-</section>
-
-<section class="ab-section ab-elsewhere grid">
-{section_heading("Elsewhere", "其他平台")}
-<div class="ab-section-content ab-link-list">{links}</div>
-</section>
 </div>
 """
     write("about/index.html", page(

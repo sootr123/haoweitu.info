@@ -5,15 +5,15 @@
       "items": [
         {
           "kind": "image",
-          "file": "pdf-01"
+          "file": "box"
         },
         {
           "kind": "image",
-          "file": "pdf-02"
+          "file": "ruler"
         },
         {
           "kind": "image",
-          "file": "pdf-04"
+          "file": "helmet"
         }
       ]
     },
@@ -52,7 +52,7 @@
         },
         {
           "kind": "image",
-          "file": "pdf-03"
+          "file": "sign"
         }
       ]
     },
@@ -190,11 +190,11 @@
       "items": [
         {
           "kind": "image",
-          "file": "01"
+          "file": "checkout"
         },
         {
           "kind": "image",
-          "file": "06"
+          "file": "blade-sign"
         }
       ]
     },
@@ -217,6 +217,53 @@
         {
           "kind": "image",
           "file": "poster-main"
+        }
+      ]
+    },
+    "rainbow-town": {
+      "width": 0.88,
+      "items": [
+        {
+          "kind": "image",
+          "file": "facade"
+        },
+        {
+          "kind": "loop",
+          "name": "tower-clip"
+        },
+        {
+          "kind": "image",
+          "file": "sign"
+        }
+      ]
+    },
+    "attakai": {
+      "width": 1.0,
+      "items": [
+        {
+          "kind": "image",
+          "file": "01"
+        },
+        {
+          "kind": "loop",
+          "name": "matcha"
+        },
+        {
+          "kind": "image",
+          "file": "07"
+        }
+      ]
+    },
+    "ty-accounting": {
+      "width": 0.78,
+      "items": [
+        {
+          "kind": "loop",
+          "name": "multiply"
+        },
+        {
+          "kind": "image",
+          "file": "calculator"
         }
       ]
     }

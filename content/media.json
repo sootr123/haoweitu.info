@@ -1,90 +1,90 @@
 {
- "dad-exhibition-2021": {
-  "case-film": {
-   "w": 1280,
-   "h": 720,
-   "duration": 95.38,
-   "bytes": 11840892,
-   "poster_at": 26.5,
+ "hnz-constructions": {
+  "logo-motion": {
+   "w": 1200,
+   "h": 676,
+   "duration": 15.0,
+   "bytes": 106506,
+   "poster_at": 1.0,
    "source": {
-    "path": "Por/YG23/D&AD_English_small.mp4",
-    "bytes": 116961760,
-    "mtime_ns": 1757643001311744928,
-    "sha256": "891feb6548af3b70fedec2b261eca56f3db396efeeb3eee087884c5e5cdc84f9"
+    "path": "~/Documents/D&AD/HNZ Logo Motion - D&AD Submission 1920x1080 15s.mp4",
+    "bytes": 1000568,
+    "mtime_ns": 1797374033342662041,
+    "sha256": "557d947fdea0eed41dbf30aae3f90e8dd3de3c6c581c2f9bfea8dfd6eda52a85"
    },
    "trim": {
     "start": 0.0,
     "duration": null
-   }
-  },
-  "case-preview": {
-   "w": 1200,
-   "h": 676,
-   "duration": 10.0,
-   "bytes": 1179639,
-   "poster_at": 2.5,
-   "source": {
-    "path": "Por/YG23/D&AD_English_small.mp4",
-    "bytes": 116961760,
-    "mtime_ns": 1757643001311744928,
-    "sha256": "891feb6548af3b70fedec2b261eca56f3db396efeeb3eee087884c5e5cdc84f9"
-   },
-   "trim": {
-    "start": 24.0,
-    "duration": 10
    }
   }
  },
- "endoaware": {
-  "bus": {
-   "w": 1200,
-   "h": 676,
-   "duration": 1.17,
-   "bytes": 136202,
+ "rainbow-town": {
+  "slide-clip": {
+   "w": 960,
+   "h": 1200,
+   "duration": 6.77,
+   "bytes": 3695082,
    "poster_at": 1.0,
    "source": {
-    "path": "~/Documents/EMER/AGDA2025 \u6a94\u6848\u593e/Links/Bus_anim_shot_05.gif",
-    "bytes": 9156608,
-    "mtime_ns": 1680581010172108506,
-    "sha256": "fc5b8f44872a9c7f03d9f42bb8d5a986437d81a3cf3dc4ac7f25216c39e2881a"
+    "path": "Por/RainbowTown/video/slide-portrait.mp4",
+    "bytes": 13752129,
+    "mtime_ns": 1798768410540155861,
+    "sha256": "30bbb45f6b9224c9fbda7f5927761aa36322ac14473d46caadb5d7725b701c60"
    },
    "trim": {
     "start": 0.0,
     "duration": null
    }
   },
-  "case-film": {
-   "w": 1280,
-   "h": 720,
-   "duration": 218.99,
-   "bytes": 29464245,
-   "poster_at": 213.6,
+  "tower-clip": {
+   "w": 960,
+   "h": 1200,
+   "duration": 7.83,
+   "bytes": 1536361,
+   "poster_at": 1.0,
    "source": {
-    "path": "~/Documents/GLOBAL/Video/FINAL VIDEO/FINAL 0509 folder/FINAL 2024 (converted) copy_AME/2024/EndoAware2024subtitle.mp4",
-    "bytes": 388475307,
-    "mtime_ns": 1704971358048844037,
-    "sha256": "e43a74e5de8c69414ddee2a812091e7a7ab21ef068ce5fe2f19360dd6f3b54e9"
+    "path": "Por/RainbowTown/video/tower-portrait.mp4",
+    "bytes": 9898893,
+    "mtime_ns": 1798767041819416258,
+    "sha256": "a3cb83cf6a77a73dcfcfbab96626106093c7a7cf5cc0d0b5a81270635c56bb82"
    },
    "trim": {
     "start": 0.0,
     "duration": null
    }
   },
-  "line-preview": {
-   "w": 1200,
-   "h": 676,
-   "duration": 13.97,
-   "bytes": 1236153,
-   "poster_at": 7.5,
+  "character-clip": {
+   "w": 960,
+   "h": 1200,
+   "duration": 4.37,
+   "bytes": 1036653,
+   "poster_at": 1.0,
    "source": {
-    "path": "~/Documents/GLOBAL/Video/FINAL VIDEO/FINAL 0509 folder/FINAL 2024 (converted) copy_AME/2024/EndoAware2024subtitle.mp4",
-    "bytes": 388475307,
-    "mtime_ns": 1704971358048844037,
-    "sha256": "e43a74e5de8c69414ddee2a812091e7a7ab21ef068ce5fe2f19360dd6f3b54e9"
+    "path": "Por/RainbowTown/video/character-portrait.mp4",
+    "bytes": 6495013,
+    "mtime_ns": 1798768408996658376,
+    "sha256": "93eeb5f0aebd20729536d0f19de9be7cfabed94a60fad6732bc2e7515b80a7f2"
    },
    "trim": {
-    "start": 205.0,
-    "duration": 14
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "counter-clip": {
+   "w": 960,
+   "h": 1200,
+   "duration": 1.53,
+   "bytes": 491700,
+   "poster_at": 1.0,
+   "source": {
+    "path": "Por/RainbowTown/video/counter-portrait.mp4",
+    "bytes": 2643617,
+    "mtime_ns": 1798768406689868046,
+    "sha256": "156edd386221c6ac31f2812838561e4978d7e9481166bd45442235f2da90f948"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
    }
   }
  },
@@ -175,18 +175,107 @@
    }
   }
  },
- "islanders-summer-homework": {
+ "attakai": {
+  "foam": {
+   "w": 676,
+   "h": 1200,
+   "duration": 2.03,
+   "bytes": 145993,
+   "poster_at": 1.0,
+   "source": {
+    "path": "Por/Attakai/video/foam.mp4",
+    "bytes": 5570575,
+    "mtime_ns": 1798766815197072679,
+    "sha256": "c2952b552a73eb31c4414ad573f559f71f06fedcf798966697fdba66148260ff"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "pour": {
+   "w": 676,
+   "h": 1200,
+   "duration": 2.03,
+   "bytes": 304286,
+   "poster_at": 1.0,
+   "source": {
+    "path": "Por/Attakai/video/pour.mp4",
+    "bytes": 5546180,
+    "mtime_ns": 1798766815202197687,
+    "sha256": "8fe0d4f9a17bd2929f30ab0b9bfacad37e13d13a8cd80e1feacb889cd1ae72ff"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "matcha": {
+   "w": 848,
+   "h": 1060,
+   "duration": 2.03,
+   "bytes": 239084,
+   "poster_at": 1.0,
+   "source": {
+    "path": "Por/Attakai/video/matcha.mp4",
+    "bytes": 1302518,
+    "mtime_ns": 1798766815920324305,
+    "sha256": "3db95c8b19239415f2c99f23807adf4aa8515f415c13c9e3484813ee7fb0c12e"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  }
+ },
+ "ty-accounting": {
+  "brand-motion": {
+   "w": 1280,
+   "h": 720,
+   "duration": 18.7,
+   "bytes": 2035744,
+   "poster_at": 3.0,
+   "source": {
+    "path": "~/Documents/T.Y/TY_Accounting_brand_motion-9.mp4",
+    "bytes": 32688846,
+    "mtime_ns": 1794997684786711086,
+    "sha256": "35498a3cfe5cfcfa339dda40ee48ed9a2e65656bb6c552d4d085b10205b25263"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "multiply": {
+   "w": 1200,
+   "h": 676,
+   "duration": 8.0,
+   "bytes": 577461,
+   "poster_at": 1.0,
+   "source": {
+    "path": "~/Documents/T.Y/TY_Accounting_brand_motion-9.mp4",
+    "bytes": 32688846,
+    "mtime_ns": 1794997684786711086,
+    "sha256": "35498a3cfe5cfcfa339dda40ee48ed9a2e65656bb6c552d4d085b10205b25263"
+   },
+   "trim": {
+    "start": 1.0,
+    "duration": 8
+   }
+  }
+ },
+ "dad-exhibition-2021": {
   "case-film": {
    "w": 1280,
    "h": 720,
-   "duration": 116.16,
-   "bytes": 24514644,
-   "poster_at": 89.4,
+   "duration": 95.38,
+   "bytes": 11840892,
+   "poster_at": 26.5,
    "source": {
-    "path": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
-    "bytes": 91597049,
-    "mtime_ns": 1643543227000000000,
-    "sha256": "8c7cab1caa6a5985220fd9aad444747d10c7ce46e1bfd3f9d549b86c86d04aa1"
+    "path": "Por/YG23/D&AD_English_small.mp4",
+    "bytes": 116961760,
+    "mtime_ns": 1757643001311744928,
+    "sha256": "891feb6548af3b70fedec2b261eca56f3db396efeeb3eee087884c5e5cdc84f9"
    },
    "trim": {
     "start": 0.0,
@@ -196,18 +285,107 @@
   "case-preview": {
    "w": 1200,
    "h": 676,
-   "duration": 9.97,
-   "bytes": 1682587,
+   "duration": 10.0,
+   "bytes": 1179639,
    "poster_at": 2.5,
    "source": {
-    "path": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
-    "bytes": 91597049,
-    "mtime_ns": 1643543227000000000,
-    "sha256": "8c7cab1caa6a5985220fd9aad444747d10c7ce46e1bfd3f9d549b86c86d04aa1"
+    "path": "Por/YG23/D&AD_English_small.mp4",
+    "bytes": 116961760,
+    "mtime_ns": 1757643001311744928,
+    "sha256": "891feb6548af3b70fedec2b261eca56f3db396efeeb3eee087884c5e5cdc84f9"
    },
    "trim": {
-    "start": 84.0,
+    "start": 24.0,
     "duration": 10
+   }
+  }
+ },
+ "taiwan-tech-design-week": {
+  "knock-knock": {
+   "w": 1200,
+   "h": 456,
+   "duration": 5.03,
+   "bytes": 544082,
+   "poster_at": 1.0,
+   "source": {
+    "path": "~/Documents/YG23/11.gif",
+    "bytes": 14715997,
+    "mtime_ns": 1757660607597447292,
+    "sha256": "fc8017fc626e3a28df1920e76f1cb7310672d31fffc4ecfbd80e15dbe06b82e8"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "portfolio-reviews": {
+   "w": 1200,
+   "h": 468,
+   "duration": 3.17,
+   "bytes": 901284,
+   "poster_at": 1.0,
+   "source": {
+    "path": "Por/YG23/12.gif",
+    "bytes": 42339610,
+    "mtime_ns": 1757660571530760288,
+    "sha256": "d8ae4a29055d18f7f422534157d111111e3611b69e2942ccbeabb6ac4592d1c6"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  }
+ },
+ "endoaware": {
+  "bus": {
+   "w": 1200,
+   "h": 676,
+   "duration": 1.17,
+   "bytes": 136202,
+   "poster_at": 1.0,
+   "source": {
+    "path": "~/Documents/EMER/AGDA2025 \u6a94\u6848\u593e/Links/Bus_anim_shot_05.gif",
+    "bytes": 9156608,
+    "mtime_ns": 1680581010172108506,
+    "sha256": "fc5b8f44872a9c7f03d9f42bb8d5a986437d81a3cf3dc4ac7f25216c39e2881a"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "case-film": {
+   "w": 1280,
+   "h": 720,
+   "duration": 218.99,
+   "bytes": 29464245,
+   "poster_at": 213.6,
+   "source": {
+    "path": "~/Documents/GLOBAL/Video/FINAL VIDEO/FINAL 0509 folder/FINAL 2024 (converted) copy_AME/2024/EndoAware2024subtitle.mp4",
+    "bytes": 388475307,
+    "mtime_ns": 1704971358048844037,
+    "sha256": "e43a74e5de8c69414ddee2a812091e7a7ab21ef068ce5fe2f19360dd6f3b54e9"
+   },
+   "trim": {
+    "start": 0.0,
+    "duration": null
+   }
+  },
+  "line-preview": {
+   "w": 1200,
+   "h": 676,
+   "duration": 13.97,
+   "bytes": 1236153,
+   "poster_at": 7.5,
+   "source": {
+    "path": "~/Documents/GLOBAL/Video/FINAL VIDEO/FINAL 0509 folder/FINAL 2024 (converted) copy_AME/2024/EndoAware2024subtitle.mp4",
+    "bytes": 388475307,
+    "mtime_ns": 1704971358048844037,
+    "sha256": "e43a74e5de8c69414ddee2a812091e7a7ab21ef068ce5fe2f19360dd6f3b54e9"
+   },
+   "trim": {
+    "start": 205.0,
+    "duration": 14
    }
   }
  },
@@ -247,39 +425,39 @@
    }
   }
  },
- "taiwan-tech-design-week": {
-  "knock-knock": {
-   "w": 1200,
-   "h": 456,
-   "duration": 5.03,
-   "bytes": 544082,
-   "poster_at": 1.0,
+ "islanders-summer-homework": {
+  "case-film": {
+   "w": 1280,
+   "h": 720,
+   "duration": 116.16,
+   "bytes": 24514644,
+   "poster_at": 89.4,
    "source": {
-    "path": "~/Documents/YG23/11.gif",
-    "bytes": 14715997,
-    "mtime_ns": 1757660607597447292,
-    "sha256": "fc8017fc626e3a28df1920e76f1cb7310672d31fffc4ecfbd80e15dbe06b82e8"
+    "path": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
+    "bytes": 91597049,
+    "mtime_ns": 1643543227000000000,
+    "sha256": "8c7cab1caa6a5985220fd9aad444747d10c7ce46e1bfd3f9d549b86c86d04aa1"
    },
    "trim": {
     "start": 0.0,
     "duration": null
    }
   },
-  "portfolio-reviews": {
+  "case-preview": {
    "w": 1200,
-   "h": 468,
-   "duration": 3.17,
-   "bytes": 901284,
-   "poster_at": 1.0,
+   "h": 676,
+   "duration": 9.97,
+   "bytes": 1682587,
+   "poster_at": 2.5,
    "source": {
-    "path": "Por/YG23/12.gif",
-    "bytes": 42339610,
-    "mtime_ns": 1757660571530760288,
-    "sha256": "d8ae4a29055d18f7f422534157d111111e3611b69e2942ccbeabb6ac4592d1c6"
+    "path": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
+    "bytes": 91597049,
+    "mtime_ns": 1643543227000000000,
+    "sha256": "8c7cab1caa6a5985220fd9aad444747d10c7ce46e1bfd3f9d549b86c86d04aa1"
    },
    "trim": {
-    "start": 0.0,
-    "duration": null
+    "start": 84.0,
+    "duration": 10
    }
   }
  }

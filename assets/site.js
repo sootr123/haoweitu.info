@@ -125,20 +125,54 @@
     syncReading();
   }
 
+  /* ── about: the index follows the reader, pictures open larger ── */
+  const abIndex = $$(".ab-index a");
+  if (abIndex.length) {
+    const parts = abIndex.map((a) => $(a.getAttribute("href")));
+    const mark = () => {
+      const atEnd = scrollY + innerHeight >= root.scrollHeight - 4;
+      let now = 0;
+      parts.forEach((p, n) => { if (p.getBoundingClientRect().top < innerHeight * .4) now = n; });
+      if (atEnd) now = parts.length - 1;
+      abIndex.forEach((a, n) => { if (n === now) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    };
+    addEventListener("scroll", mark, { passive: true });
+    addEventListener("resize", mark);
+    mark();
+  }
+  $$("[data-preview]").forEach((el) => {
+    const button = $(".ab-preview-button", el);
+    const open = (on) => { el.classList.toggle("is-open", on); button.setAttribute("aria-expanded", String(on)); };
+    button.addEventListener("click", () => {
+      const on = !el.classList.contains("is-open");
+      open(on);
+      if (!on) scrollTo({ top: el.getBoundingClientRect().top + scrollY - 100, behavior: "instant" });
+    });
+    /* A link reached by keyboard is never left behind the fade. */
+    $(".ab-preview-body", el).addEventListener("focusin", (e) => { if (e.target.matches(":focus-visible")) open(true); });
+  });
+  const zooms = $$("a[data-zoom]");
+  if (zooms.length && "HTMLDialogElement" in window) {
+    const box = document.createElement("dialog");
+    box.className = "lightbox";
+    box.innerHTML = '<img alt=""><button type="button"><span class="en">Close ×</span><span class="zh">關閉 ×</span></button>';
+    document.body.append(box);
+    box.addEventListener("click", () => box.close());
+    zooms.forEach((a) => a.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      const big = $("img", box);
+      big.src = a.href;
+      big.alt = a.dataset.alt || $("img", a)?.alt || "";
+      box.showModal();
+    }));
+  }
+
   /* ── work page: filters ───────────────────────────── */
   const wl = $(".w-list");
   if (wl) {
+    /* Rows keep the fixed, numbered order of content/projects.json. */
     const rows = $$(".w-row", wl);
-    const shuffle = () => {
-      const order = [...rows];
-      for (let i = order.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [order[i], order[j]] = [order[j], order[i]];
-      }
-      order.forEach((r) => wl.append(r));
-    };
-    shuffle();
-    addEventListener("pageshow", (e) => { if (e.persisted) shuffle(); });
     const buttons = $$("[data-filter]");
     const allowed = new Set(buttons.map((b) => b.dataset.filter));
     const filter = (value) => {

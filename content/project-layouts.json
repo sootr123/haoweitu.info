@@ -2,7 +2,7 @@
   "projects": {
     "hnz-constructions": {
       "lead": {
-        "image": "pdf-01",
+        "image": "box",
         "width": "wide"
       },
       "sections": [
@@ -15,12 +15,26 @@
             "en": "The strokes of H, N and Z share a geometric framework. Rotation and reflection allow the same form to move between a single symbol and a complete wordmark.",
             "zh": "H、N、Z 的筆畫共用一個幾何骨架。透過旋轉與鏡射，同一個形體可以組成獨立符號，也可以排列成完整字標。"
           },
-          "layout": "pair",
-          "equal_height": true,
+          "layout": "wide",
           "images": [
-            "pdf-02",
-            "pdf-03"
+            "loop:logo-motion"
           ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "monogram",
+            "pattern"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "beams",
+            "worker"
+          ],
+          "equal_height": true
         },
         {
           "heading": {
@@ -31,11 +45,26 @@
             "en": "The mark keeps a clear outline on a helmet, then expands into cropped shapes and repeated lettering for signage and tape. These applications connect the identity to the tools and surfaces of construction.",
             "zh": "標誌在安全帽上保留清楚的輪廓，也能放大、局部取用，或重複排列成指標與膠帶。識別因此直接進入工程現場的工具與物件。"
           },
+          "layout": "wide",
+          "images": [
+            "elevator-tape"
+          ]
+        },
+        {
           "layout": "pair",
           "images": [
-            "pdf-04",
-            "pdf-05"
-          ]
+            "cards",
+            "ruler"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "helmet",
+            "scaffold"
+          ],
+          "equal_height": true
         }
       ]
     },
@@ -115,9 +144,18 @@
           },
           "layout": "pair",
           "images": [
-            "pdf-02",
-            "pdf-03"
-          ]
+            "sign",
+            "hall"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "store",
+            "jar"
+          ],
+          "equal_height": true
         },
         {
           "heading": {
@@ -128,11 +166,26 @@
             "en": "On an apron, the wordmark works on its own. On the menu, modular lines drawn from fish, water and rice add a second layer to the identity without competing with the lettering.",
             "zh": "圍裙上只留下字標；菜單則加入取自魚、水與米的模組線條。輔助圖紋提供另一層細節，同時讓文字保持清楚。"
           },
+          "layout": "wide",
+          "images": [
+            "pouch"
+          ]
+        },
+        {
           "layout": "pair",
           "images": [
-            "pdf-04",
-            "pdf-05"
-          ]
+            "card",
+            "menu-book"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "apron",
+            "menu"
+          ],
+          "equal_height": true
         }
       ]
     },
@@ -535,24 +588,71 @@
     },
     "downtown-grocer": {
       "lead": {
-        "image": "01",
+        "image": "checkout",
         "width": "wide"
       },
       "sections": [
+        {
+          "heading": {
+            "en": "The illustration",
+            "zh": "插畫"
+          },
+          "text": {
+            "en": "The whole store, drawn as one isometric world: shoppers, staff, robots, a cat and a cow share the aisles. It was planned on an isometric grid so each part can stand alone or join the rest.",
+            "zh": "把整間店畫成一個等角透視的小世界：客人、店員、機器人、貓和乳牛一起逛走道。草稿畫在等角網格上，每個區塊可以單獨使用，也可以接成一整幅。"
+          },
+          "layout": "wide",
+          "images": [
+            "illustration"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "sketch",
+            "module-white"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "tote",
+            "pins"
+          ],
+          "equal_height": true
+        },
         {
           "heading": {
             "en": "From the street to the shop floor",
             "zh": "從街道到店內"
           },
           "text": {
-            "en": "The smiling square mascot and geometric lettering make the supermarket recognisable from the street. The same electric blue continues across staff aprons and shopping baskets, connecting the shopfront to the everyday experience inside.",
-            "zh": "微笑的方形角色與幾何字標，讓超市從街上就容易辨認。相同的電光藍延伸到員工圍裙與購物籃，串連店面招牌和店內的日常使用。"
+            "en": "The smiling square mascot and geometric lettering make the supermarket recognisable from the street, day and night. The same electric blue continues inside on murals, glass and shopping baskets.",
+            "zh": "微笑的方形角色與幾何字標，讓超市不論日夜都能從街上辨認。相同的電光藍延伸到店內的壁畫、玻璃與購物籃。"
           },
           "layout": "pair",
           "images": [
-            "06",
-            "04"
-          ]
+            "night-sign",
+            "blade-sign"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "mural",
+            "basket"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "mascot",
+            "hours"
+          ],
+          "equal_height": true
         }
       ]
     },
@@ -611,6 +711,262 @@
           "images": [
             "02"
           ]
+        }
+      ]
+    },
+    "rainbow-town": {
+      "lead": {
+        "image": "facade",
+        "width": "wide"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "A character to play with",
+            "zh": "可以一起玩的角色"
+          },
+          "text": {
+            "en": "The red character turns up on play structures, signs and inflatables, so children meet the brand as part of the game.",
+            "zh": "紅色角色出現在遊具、招牌與充氣設施上，讓孩子在遊戲中自然認識品牌。"
+          },
+          "layout": "pair",
+          "images": [
+            "loop:slide-clip",
+            "loop:tower-clip"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "wide",
+          "images": [
+            "slide-tower"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "loop:character-clip",
+            "loop:counter-clip"
+          ],
+          "equal_height": true
+        },
+        {
+          "heading": {
+            "en": "At building scale",
+            "zh": "建築尺度的識別"
+          },
+          "text": {
+            "en": "The wordmark and stripe work at building scale, from the lettering on the façade to full-height window graphics.",
+            "zh": "字標與色帶以建築尺度展開，從外牆的立體字一路延伸到整排櫥窗。"
+          },
+          "layout": "wide",
+          "images": [
+            "facade-sky"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "windows",
+            "facade-blue"
+          ],
+          "equal_height": true
+        },
+        {
+          "heading": {
+            "en": "Across the venue",
+            "zh": "延伸到場館各處"
+          },
+          "text": {
+            "en": "Signs, uniforms, inflatables and the sister sports venue share the same lettering and bright colours.",
+            "zh": "招牌、制服、充氣設施與姊妹運動場館，都使用同樣的字體與明亮色彩。"
+          },
+          "layout": "pair",
+          "images": [
+            "sign",
+            "uniform"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "arch",
+            "badminton"
+          ],
+          "equal_height": true
+        }
+      ]
+    },
+    "attakai": {
+      "lead": {
+        "image": "01",
+        "width": "wide"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "A story about warmth",
+            "zh": "關於溫暖的故事"
+          },
+          "text": {
+            "en": "Atta and Kai are drawn by hand, so the mark feels as homely as the food. The Japanese word あったかい sits beside the rounded lettering.",
+            "zh": "Atta 與 Kai 以手繪呈現，讓標誌和食物一樣有家的感覺；日文「あったかい」放在圓潤的字體旁。"
+          },
+          "layout": "wide",
+          "images": [
+            "02"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "loop:foam",
+            "loop:pour"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "matcha-cream",
+            "table"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "wide",
+          "images": [
+            "05"
+          ]
+        },
+        {
+          "heading": {
+            "en": "The story travels with every order",
+            "zh": "故事跟著每份外帶出門"
+          },
+          "text": {
+            "en": "Enlarged penguin illustrations wrap the bags and boxes, turning each takeaway into a small piece of the brand story.",
+            "zh": "放大的企鵝插畫包覆紙袋與餐盒，讓每一份外帶都帶走一段品牌故事。"
+          },
+          "layout": "pair",
+          "images": [
+            "loop:matcha",
+            "09"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "wide",
+          "images": [
+            "07"
+          ]
+        },
+        {
+          "layout": "four",
+          "images": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "10",
+            "11"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "wide",
+          "images": [
+            "12"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "13",
+            "14"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "wide",
+          "images": [
+            "19"
+          ]
+        }
+      ]
+    },
+    "ty-accounting": {
+      "lead": {
+        "image": "logo",
+        "width": "wide"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Add, multiply",
+            "zh": "相加，倍增"
+          },
+          "text": {
+            "en": "In motion, the two symbols repeat and multiply across the frame, turning the idea of added value into a rhythm.",
+            "zh": "在動態影像中，兩個符號在畫面裡重複、倍增，把「增加價值」變成一種節奏。"
+          },
+          "layout": "film",
+          "media": [
+            "brand-motion"
+          ]
+        },
+        {
+          "heading": {
+            "en": "From keypad to front door",
+            "zh": "從按鍵到大門"
+          },
+          "text": {
+            "en": "The plus and times keys of a calculator become a natural home for the mark, which also extends to signage and printed matter.",
+            "zh": "計算機上的加號與乘號鍵，成為標誌最自然的位置；同一套語言也延伸到招牌與印刷品。"
+          },
+          "layout": "wide",
+          "images": [
+            "calculator"
+          ]
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "pins",
+            "business-card"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "stationery",
+            "folder"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "letterhead",
+            "wallet"
+          ],
+          "equal_height": true
+        },
+        {
+          "layout": "pair",
+          "images": [
+            "billboard",
+            "wall"
+          ],
+          "equal_height": true
         }
       ]
     }

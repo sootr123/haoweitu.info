@@ -20,7 +20,7 @@
         "zh": "HNZ Constructions，與 D&D Creative 合作"
       },
       "year": null,
-      "cover": "pdf-01",
+      "cover": "box",
       "summary": {
         "en": "One engineered symbol that reads as H, N or Z.",
         "zh": "一個符號，旋轉、鏡射後分別讀作 H、N、Z。"
@@ -62,6 +62,118 @@
         }
       ],
       "images": [
+        {
+          "file": "box",
+          "source": "Por/HNZ/web/box.jpg",
+          "alt": "HNZ presentation box resting on a construction ladder",
+          "caption": {
+            "en": "HNZ presentation box on a construction ladder",
+            "zh": "放在施工梯上的 HNZ 展示盒"
+          }
+        },
+        {
+          "file": "beams",
+          "source": "Por/HNZ/web/beams.jpg",
+          "alt": "The three HNZ letters stacked vertically over steel beams",
+          "caption": {
+            "en": "H, N and Z stacked over steel beams",
+            "zh": "疊在鋼梁上的 H、N、Z"
+          }
+        },
+        {
+          "file": "worker",
+          "source": "Por/HNZ/web/worker.jpg",
+          "alt": "The HNZ symbol over a construction worker",
+          "caption": {
+            "en": "The HNZ symbol",
+            "zh": "HNZ 標誌"
+          }
+        },
+        {
+          "file": "elevator-tape",
+          "source": "Por/HNZ/web/elevator-tape.jpg",
+          "alt": "Stacked HNZ boxes in an elevator beside HNZ tape on concrete",
+          "caption": {
+            "en": "Cropped letters on boxes, repeated letters on tape",
+            "zh": "紙箱上的局部字形與膠帶上的重複字樣"
+          }
+        },
+        {
+          "file": "cards",
+          "source": "Por/HNZ/web/cards.jpg",
+          "alt": "Monochrome HNZ business cards on metal framing",
+          "caption": {
+            "en": "Business cards on metal framing",
+            "zh": "金屬骨架上的名片"
+          }
+        },
+        {
+          "file": "ruler",
+          "source": "Por/HNZ/web/ruler.jpg",
+          "alt": "HNZ lettering on a folding ruler tucked into a pocket",
+          "caption": {
+            "en": "HNZ lettering on a pocket ruler",
+            "zh": "口袋尺上的 HNZ 字樣"
+          }
+        },
+        {
+          "file": "helmet",
+          "source": "Por/HNZ/web/helmet.jpg",
+          "alt": "The HNZ symbol on a construction helmet",
+          "caption": {
+            "en": "The symbol on a construction helmet",
+            "zh": "工程安全帽上的標誌"
+          }
+        },
+        {
+          "file": "scaffold",
+          "source": "Por/HNZ/web/scaffold.jpg",
+          "alt": "A large HNZ banner stretched across scaffolding",
+          "caption": {
+            "en": "A banner across the scaffolding",
+            "zh": "鷹架上的大型布幔"
+          }
+        },
+        {
+          "file": "monogram",
+          "source": "Por/HNZ/web/monogram.jpg",
+          "alt": "Three circles holding H, N and Z",
+          "caption": {
+            "en": "The three letters as round marks",
+            "zh": "圓形中的三個字母"
+          }
+        },
+        {
+          "file": "pattern",
+          "source": "Por/HNZ/web/pattern.jpg",
+          "alt": "A repeating pattern of H, N and Z in black, grey and white",
+          "caption": {
+            "en": "The pattern built from the letters",
+            "zh": "由字母組成的圖紋"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "03",
+          "alt": "HNZ graphic system on a sign and construction tape",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ03.tif"
+        },
+        {
+          "file": "04",
+          "alt": "Monochrome HNZ business cards on metal framing",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ04.tif"
+        },
+        {
+          "file": "05",
+          "alt": "HNZ symbol over a construction worker",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ05.tif"
+        },
+        {
+          "file": "09",
+          "source": "~/Documents/YG23/HNZ8.jpg",
+          "alt": "HNZ symbol printed on a takeaway bowl"
+        },
         {
           "file": "pdf-01",
           "alt": "HNZ presentation box resting on a construction ladder",
@@ -153,33 +265,1316 @@
           }
         }
       ],
-      "archived_images": [
-        {
-          "file": "03",
-          "alt": "HNZ graphic system on a sign and construction tape",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ03.tif"
-        },
-        {
-          "file": "04",
-          "alt": "Monochrome HNZ business cards on metal framing",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ04.tif"
-        },
-        {
-          "file": "05",
-          "alt": "HNZ symbol over a construction worker",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_HNZ Constructions_Client Work/HNZ05.tif"
-        },
-        {
-          "file": "09",
-          "source": "~/Documents/YG23/HNZ8.jpg",
-          "alt": "HNZ symbol printed on a takeaway bowl"
-        }
-      ],
       "selected_pdf": true,
       "index_description": {
         "en": "For a commercial fitout company, the letters H, N and Z share one geometric structure, echoing steel beams and construction joints. Rotation and reflection turn it into a flexible identity that carries from rulers and workwear to helmets, signage and site tape.",
         "zh": "為商業空間工程公司建立識別，從 H、N、Z 的共同筆畫找出幾何骨架，呼應鋼梁與結構接點。透過旋轉、鏡射與重複排列，同一個形體從尺與工作服延伸到安全帽、現場指標及膠帶，連結品牌與施工日常。"
+      },
+      "media": [
+        {
+          "kind": "loop",
+          "name": "logo-motion",
+          "source": "~/Documents/D&AD/HNZ Logo Motion - D&AD Submission 1920x1080 15s.mp4",
+          "title": {
+            "en": "One form turns from H to N to Z",
+            "zh": "同一個形體，從 H 轉成 N，再轉成 Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rainbow-town",
+      "accent": "#e5173f",
+      "title": {
+        "en": "Rainbow Town",
+        "zh": "Rainbow Town"
+      },
+      "discipline": {
+        "en": "Brand identity",
+        "zh": "品牌識別"
+      },
+      "filters": [
+        "identity",
+        "digital"
+      ],
+      "client": {
+        "en": "Rainbow Town, with D&D Creative",
+        "zh": "Rainbow Town，與 D&D Creative 合作"
+      },
+      "year": null,
+      "cover": "facade",
+      "summary": {
+        "en": "A rounded script and a wide-eyed red character, carried from the façade to the ball pit.",
+        "zh": "圓潤的手寫字標和一個大眼睛的紅色角色，從外牆一路延伸到球池。"
+      },
+      "index_description": {
+        "en": "A rebrand and new website for an indoor playground in Braeside, Naarm (Melbourne, Australia). A rounded script wordmark, a rainbow stripe and a wide-eyed red character carry one cheerful voice from the façade and window graphics to play structures, staff tees, signage and the membership card.",
+        "zh": "為 Naarm (Melbourne, Australia) Braeside 的室內遊樂場重新設計品牌與官網。圓潤的手寫字標、彩虹色帶與大眼睛的紅色角色，讓同一個歡樂的語氣從外牆、櫥窗延伸到遊具、員工上衣、指標與會員卡。"
+      },
+      "description": {
+        "en": [
+          "Rainbow Town is an indoor playground in Braeside, in the south-east of Naarm (Melbourne, Australia), with climbing towers, slides, trampolines, a ball pit and sports courts under one roof. The rebrand needed to feel joyful to children while staying clear and dependable for the parents who book parties, buy memberships and find their way around a large building.",
+          "The identity is built from a few simple parts: a rounded, upward-leaning script wordmark, a rainbow stripe and a red character with large eyes. Each part can work on its own, so the system scales from a ten-metre façade and full-height window graphics down to a receipt header or a lanyard tag.",
+          "Inside, the character appears on the play structures and screens, while the stripe and wordmark tie together staff uniforms, wayfinding and the Rainbow Club membership card. The same tone continues across the new website, where families book sessions and parties."
+        ],
+        "zh": [
+          "Rainbow Town 是位於 Naarm (Melbourne, Australia) 東南 Braeside 的室內遊樂場，攀爬塔、溜滑梯、彈跳床、球池與運動場都在同一屋簷下。新品牌要讓孩子覺得好玩，也要讓訂派對、辦會員、在大空間裡找路的家長覺得清楚可靠。",
+          "識別由幾個簡單的元素組成：圓潤、向上傾斜的手寫字標、彩虹色帶，以及一個大眼睛的紅色角色。每個元素都能單獨使用，讓系統從十公尺寬的外牆與整面櫥窗，縮小到收據抬頭或識別證掛繩都能成立。",
+          "在館內，角色出現在遊具與螢幕上；色帶與字標串起員工制服、指標系統與 Rainbow Club 會員卡。同樣的語氣也延續到新的官網，讓家庭在線上預約入場與派對。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designer: Hao Wei Tu",
+          "zh": "設計：杜浩瑋"
+        },
+        {
+          "en": "Design Firm: D&D Creative",
+          "zh": "設計公司：D&D Creative"
+        },
+        {
+          "en": "Client: Rainbow Town",
+          "zh": "客戶：Rainbow Town"
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "facade",
+          "source": "Por/RainbowTown/web/facade.jpg",
+          "alt": "The Rainbow Town wordmark along the top of the building",
+          "caption": {
+            "en": "The wordmark across the façade",
+            "zh": "外牆上的 Rainbow Town 字標"
+          }
+        },
+        {
+          "file": "facade-sky",
+          "source": "Por/RainbowTown/web/facade-sky.jpg",
+          "alt": "The red Rainbow Town lettering seen from below against the sky",
+          "caption": {
+            "en": "Dimensional lettering from below",
+            "zh": "由下往上看的立體字"
+          }
+        },
+        {
+          "file": "facade-blue",
+          "source": "Por/RainbowTown/web/facade-blue.jpg",
+          "alt": "The building from the car park with blue window graphics",
+          "caption": {
+            "en": "The car park side, with blue window graphics",
+            "zh": "停車場側與藍色櫥窗圖像"
+          }
+        },
+        {
+          "file": "sign",
+          "source": "Por/RainbowTown/web/sign.jpg",
+          "alt": "An illuminated dimensional Rainbow Town sign on a dark wall",
+          "caption": {
+            "en": "The dimensional sign",
+            "zh": "立體發光招牌"
+          }
+        },
+        {
+          "file": "windows",
+          "source": "Por/RainbowTown/web/windows.jpg",
+          "alt": "Red and pink window graphics running along the building",
+          "caption": {
+            "en": "Window graphics along the building",
+            "zh": "沿著建築延伸的櫥窗圖像"
+          }
+        },
+        {
+          "file": "badminton",
+          "source": "Por/RainbowTown/web/badminton.jpg",
+          "alt": "A green Rainbow Badminton and Pickleball sign outdoors",
+          "caption": {
+            "en": "A sister venue in its own colours",
+            "zh": "姊妹場館的專屬配色"
+          }
+        },
+        {
+          "file": "arch",
+          "source": "Por/RainbowTown/web/arch.jpg",
+          "alt": "An inflatable rainbow arch beside the red character",
+          "caption": {
+            "en": "An inflatable rainbow arch",
+            "zh": "充氣彩虹拱門"
+          }
+        },
+        {
+          "file": "uniform",
+          "source": "Por/RainbowTown/web/uniform.jpg",
+          "alt": "A red staff T-shirt with the Rainbow Town wordmark",
+          "caption": {
+            "en": "Staff uniform",
+            "zh": "員工制服"
+          }
+        },
+        {
+          "file": "slide-tower",
+          "source": "Por/RainbowTown/web/slide-tower.jpg",
+          "alt": "The full play tower with slides and the character sign under purple light",
+          "caption": {
+            "en": "The play tower, with the character at its centre",
+            "zh": "以角色招牌為中心的遊戲塔"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "loop",
+          "name": "slide-clip",
+          "source": "Por/RainbowTown/video/slide-portrait.mp4",
+          "title": {
+            "en": "Down the tube slide",
+            "zh": "從滑梯管道一路滑下"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "tower-clip",
+          "source": "Por/RainbowTown/video/tower-portrait.mp4",
+          "title": {
+            "en": "The ring around the play tower",
+            "zh": "遊戲塔上的環形標語"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "character-clip",
+          "source": "Por/RainbowTown/video/character-portrait.mp4",
+          "title": {
+            "en": "The character sign on the tower",
+            "zh": "遊戲塔上的角色招牌"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "counter-clip",
+          "source": "Por/RainbowTown/video/counter-portrait.mp4",
+          "title": {
+            "en": "The party counter",
+            "zh": "派對櫃台"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fishmonger",
+      "accent": "#b5713f",
+      "title": {
+        "en": "Fishmonger",
+        "zh": "Fishmonger"
+      },
+      "discipline": {
+        "en": "Brand identity",
+        "zh": "品牌識別"
+      },
+      "filters": [
+        "identity"
+      ],
+      "client": {
+        "en": "Fishmonger, with D&D Creative",
+        "zh": "Fishmonger，與 D&D Creative 合作"
+      },
+      "year": null,
+      "cover": "pdf-01",
+      "summary": {
+        "en": "A high-waisted wordmark shaped like the profile of a fish.",
+        "zh": "修長、高腰的字標，像一條魚的側影。"
+      },
+      "description": {
+        "en": [
+          "Fishmonger is a premium seafood purveyor and dining destination at Chadstone Shopping Centre in Naarm (Melbourne, Australia). The identity needed to communicate refinement and quality while remaining appropriate to the intimate, timber-framed and dark-toned interior. The logotype also had to maintain a strong presence across a ten-metre shopfront while remaining legible in smaller digital and printed applications.",
+          "At the centre of the identity is a bespoke wordmark with elongated, high-waisted letterforms that subtly evoke the streamlined profile of a fish. The upward movement of the characters introduces elegance and fluidity while retaining enough visual weight to communicate permanence and quality.",
+          "A secondary graphic system abstracts three elements central to the brand — fish, water and rice — into modular motifs. Radiating arcs reference fish scales, waveforms suggest moving water, and compact oval forms evoke grains of rice.",
+          "These elements can operate subtly through embossing and tone-on-tone applications or expand into bold patterns across packaging, uniforms and environmental graphics, allowing the identity to remain coherent while adapting to different scales and contexts."
+        ],
+        "zh": [
+          "Fishmonger 是一家高端海鮮鋪與餐廳，位於 Naarm (Melbourne, Australia) 的 Chadstone 購物中心。品牌識別必須傳達精緻與品質，也要契合店內私密、木質框架與深色調的空間；字標既要撐得起十公尺寬的店面，也要在小尺寸的數位與印刷物上保持清晰。",
+          "識別的核心是一組專門設計的字標：修長、高腰的字形，隱約呼應魚身流線的側影。字母向上的動勢帶來優雅與流動感，同時保留足夠的份量，傳達穩重與品質。",
+          "輔助圖形系統把品牌的三個核心元素——魚、水、米——抽象化為模組圖紋：放射狀的弧線取自魚鱗，波形暗示流動的水，緊湊的橢圓則像一粒粒米。",
+          "這些元素可以低調地以壓印、同色系方式出現，也可以放大成醒目的圖紋，延伸到包裝、制服與空間圖像，讓識別在不同尺度與情境中保持一致。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Design Director: Hao Wei Tu",
+          "zh": "設計總監：杜浩瑋"
+        },
+        {
+          "en": "Design Firm: Hao Wei Tu & D&D Creative",
+          "zh": "設計公司：杜浩瑋 & D&D Creative"
+        },
+        {
+          "en": "Client: Fishmonger",
+          "zh": "客戶：Fishmonger"
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "pdf-01",
+          "alt": "A chef holding a whole fish beside the vertical Fishmonger sign",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 8,
+            "bbox": [
+              56.693,
+              56.694,
+              768.189,
+              559.69
+            ]
+          },
+          "caption": {
+            "en": "A chef with a whole fish beside the vertical sign",
+            "zh": "廚師手持鮮魚，站在直式招牌旁"
+          }
+        },
+        {
+          "file": "sign",
+          "source": "Por/Fishmonger/web/sign.jpg",
+          "alt": "The illuminated Fishmonger sign under a timber ceiling",
+          "caption": {
+            "en": "The illuminated sign",
+            "zh": "發光招牌"
+          }
+        },
+        {
+          "file": "hall",
+          "source": "Por/Fishmonger/web/hall.jpg",
+          "alt": "The Fishmonger counters and sign seen across the market hall",
+          "caption": {
+            "en": "The store from the market hall",
+            "zh": "從市場大廳看向店面"
+          }
+        },
+        {
+          "file": "store",
+          "source": "Por/Fishmonger/web/store.jpg",
+          "alt": "The vertical Fishmonger sign above the seafood counter",
+          "caption": {
+            "en": "The vertical sign above the counter",
+            "zh": "海鮮櫃台上方的直式招牌"
+          }
+        },
+        {
+          "file": "jar",
+          "source": "Por/Fishmonger/web/jar.jpg",
+          "alt": "A hand holding a Fishmonger jar with a dark green label",
+          "caption": {
+            "en": "A jar with the dark green label",
+            "zh": "深綠標籤的玻璃罐"
+          }
+        },
+        {
+          "file": "card",
+          "source": "Por/Fishmonger/web/card.jpg",
+          "alt": "The Fishmonger wordmark on a dark green card",
+          "caption": {
+            "en": "The wordmark on a dark green card",
+            "zh": "深綠色卡片上的字標"
+          }
+        },
+        {
+          "file": "menu-book",
+          "source": "Por/Fishmonger/web/menu-book.jpg",
+          "alt": "A person holding up an open dark green Fishmonger menu book",
+          "caption": {
+            "en": "The menu book",
+            "zh": "菜單本"
+          }
+        },
+        {
+          "file": "pouch",
+          "source": "Por/Fishmonger/web/pouch.jpg",
+          "alt": "A dark Fishmonger pouch beside hands seasoning a salmon fillet",
+          "caption": {
+            "en": "A takeaway pouch and the food it serves",
+            "zh": "外帶紙袋與它所盛裝的食材"
+          }
+        },
+        {
+          "file": "apron",
+          "source": "Por/Fishmonger/web/apron.jpg",
+          "alt": "The Fishmonger identity on a dark apron",
+          "caption": {
+            "en": "The identity on an apron",
+            "zh": "圍裙上的識別"
+          }
+        },
+        {
+          "file": "menu",
+          "source": "Por/Fishmonger/web/menu.jpg",
+          "alt": "The Fishmonger menu with a modular wave pattern",
+          "caption": {
+            "en": "A menu with the modular wave pattern",
+            "zh": "運用模組化波紋的菜單"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "02",
+          "alt": "Fishmonger illuminated signage and takeaway packaging",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger2.tif"
+        },
+        {
+          "file": "04",
+          "alt": "Fishmonger menus presented in the restaurant",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger4.tif"
+        },
+        {
+          "file": "06",
+          "alt": "Fishmonger bag and seafood photography",
+          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger6.tif"
+        },
+        {
+          "file": "pdf-02",
+          "alt": "The Fishmonger wordmark on a dark green card",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 8,
+            "bbox": [
+              788.032,
+              345.827,
+              1133.858,
+              560.675
+            ]
+          },
+          "caption": {
+            "en": "The Fishmonger wordmark on a dark green card",
+            "zh": "深綠色卡片上的 Fishmonger 字標"
+          }
+        },
+        {
+          "file": "pdf-03",
+          "alt": "The illuminated Fishmonger storefront sign",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 8,
+            "bbox": [
+              56.693,
+              575.433,
+              402.52,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "The illuminated storefront sign",
+            "zh": "店面的發光招牌"
+          }
+        },
+        {
+          "file": "pdf-04",
+          "alt": "The Fishmonger identity on a dark apron",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 8,
+            "bbox": [
+              422.362,
+              575.433,
+              768.189,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "The Fishmonger identity on an apron",
+            "zh": "圍裙上的 Fishmonger 識別"
+          }
+        },
+        {
+          "file": "pdf-05",
+          "alt": "The Fishmonger menu with a modular wave pattern",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 8,
+            "bbox": [
+              788.032,
+              575.433,
+              1133.858,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "A menu with the modular wave pattern",
+            "zh": "運用模組化波紋的菜單"
+          }
+        }
+      ],
+      "selected_pdf": true,
+      "index_description": {
+        "en": "For a seafood shop and restaurant at Chadstone in Naarm (Melbourne, Australia), a custom wordmark draws on the long, streamlined profile of a fish. Its proportions work across the illuminated shopfront and small printed pieces, supported by patterns abstracted from fish scales, water and rice.",
+        "zh": "為 Naarm (Melbourne, Australia) Chadstone 購物中心內的海鮮鋪與餐廳設計識別，以魚身的流線發展出修長、高腰的專屬字標。相同的比例貫穿店面發光招牌與小型印刷物，並將魚鱗、水與米轉化為輔助圖紋，延伸到菜單、包裝與制服。"
       }
+    },
+    {
+      "id": "downtown-grocer",
+      "accent": "#1f3bff",
+      "title": {
+        "en": "Downtown Grocer",
+        "zh": "好鄰居 Downtown Grocer"
+      },
+      "discipline": {
+        "en": "Brand identity",
+        "zh": "品牌識別"
+      },
+      "filters": [
+        "identity"
+      ],
+      "client": {
+        "en": "Downtown Grocer, with D&D Creative",
+        "zh": "Downtown Grocer，與 D&D Creative 合作"
+      },
+      "year": null,
+      "cover": "checkout",
+      "summary": {
+        "en": "A smiling square mascot, and a store drawn in isometric that redraws itself for every festival.",
+        "zh": "一個微笑的方形吉祥物，和一座會隨節慶重新畫過的等角商店。"
+      },
+      "description": {
+        "en": [
+          "Downtown Grocer is a vibrant Asian supermarket at the heart of Chinatown in Naarm (Melbourne, Australia), where bright market energy meets modern convenience. The client wanted a bold, friendly identity: a smiling, square-bodied mascot paired with a clean, geometric wordmark that echoes traditional East Asian shop signs.",
+          "An electric-blue palette with neon-green accents evokes fresh produce under market lights. Central to the system is a modular isometric illustration of the store interior — aisles of rice sacks, fruit carts and friendly staff — that can be redrawn for seasonal events and tiled together into a large panorama on walls, packaging or digital screens.",
+          "This flexible approach keeps every festive promotion, from Lunar New Year to the Mid-Autumn Festival, cohesive and engaging."
+        ],
+        "zh": [
+          "好鄰居 Downtown Grocer 是一家亞洲超市，位於 Naarm (Melbourne, Australia) 的唐人街中心，把市場的熱鬧和現代的便利放在一起。客戶想要一套大膽又親切的識別：一個微笑的方形吉祥物，搭配乾淨的幾何字標，呼應東亞傳統店招。",
+          "電光藍配上螢光綠，像市場燈光下的新鮮蔬果。系統的核心是一幅模組化的等角插畫，畫出店內的米袋、水果推車與熱情的店員；插畫可以隨活動重新繪製，也能拼成巨大的全景圖，用在牆面、包裝或數位螢幕上。",
+          "這種彈性讓從農曆新年到中秋節的每一檔促銷，都保持一致又吸睛。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designers: Hao Wei Tu, Dawei Ding (D&D Creative)",
+          "zh": "設計：杜浩瑋、Dawei Ding（D&D Creative）"
+        },
+        {
+          "en": "Client: Downtown Grocer",
+          "zh": "客戶：Downtown Grocer"
+        }
+      ],
+      "recognition": [
+        {
+          "year": "2025",
+          "en": "Taiwan International Graphic Design Awards — Winner",
+          "zh": "台灣國際平面設計獎 — 得獎",
+          "href": "https://www.tigda.org.tw/Post/182676"
+        }
+      ],
+      "images": [
+        {
+          "file": "checkout",
+          "source": "Por/DowntownGrocer/web/checkout.jpg",
+          "alt": "Checkout counter in front of a blue isometric mural of the store",
+          "caption": {
+            "en": "The checkout counter and blue isometric store mural",
+            "zh": "收銀台與描繪店面的藍色等角透視壁畫"
+          }
+        },
+        {
+          "file": "illustration",
+          "source": "Por/DowntownGrocer/web/illustration.png",
+          "alt": "The full isometric illustration of the supermarket in blue, white and green",
+          "caption": {
+            "en": "The full illustration",
+            "zh": "完整插畫"
+          }
+        },
+        {
+          "file": "sketch",
+          "source": "Por/DowntownGrocer/web/sketch.jpg",
+          "alt": "A pencil sketch of the store drawn on an isometric grid",
+          "caption": {
+            "en": "The sketch on an isometric grid",
+            "zh": "等角網格上的草稿"
+          }
+        },
+        {
+          "file": "module-white",
+          "source": "Por/DowntownGrocer/web/module-white.jpg",
+          "alt": "The checkout part of the illustration on white",
+          "caption": {
+            "en": "The checkout and egg stand",
+            "zh": "收銀台與雞蛋區"
+          }
+        },
+        {
+          "file": "mural",
+          "source": "Por/DowntownGrocer/web/mural.jpg",
+          "alt": "The illustration as a wall mural beside the refrigerators",
+          "caption": {
+            "en": "The illustration as a wall mural",
+            "zh": "成為牆面壁畫的插畫"
+          }
+        },
+        {
+          "file": "tote",
+          "source": "Por/DowntownGrocer/web/tote.jpg",
+          "alt": "A cotton tote bag printed with the illustration",
+          "caption": {
+            "en": "A printed tote bag",
+            "zh": "印上插畫的帆布袋"
+          }
+        },
+        {
+          "file": "pins",
+          "source": "Por/DowntownGrocer/web/pins.jpg",
+          "alt": "Mascot enamel pins on a white bucket hat",
+          "caption": {
+            "en": "Enamel pins on a bucket hat",
+            "zh": "漁夫帽上的琺瑯徽章"
+          }
+        },
+        {
+          "file": "mascot",
+          "source": "Por/DowntownGrocer/web/mascot.jpg",
+          "alt": "The smiling square mascot with the wordmark on blue and on green",
+          "caption": {
+            "en": "The mascot carries the wordmark",
+            "zh": "帶著字標的方形角色"
+          }
+        },
+        {
+          "file": "blade-sign",
+          "source": "Por/DowntownGrocer/web/blade-sign.jpg",
+          "alt": "Blade sign with the smiling square mascot",
+          "caption": {
+            "en": "A blade sign with the smiling square mascot",
+            "zh": "側式招牌上的方形笑臉角色"
+          }
+        },
+        {
+          "file": "hours",
+          "source": "Por/DowntownGrocer/web/hours.jpg",
+          "alt": "Trading hours on the glass door",
+          "caption": {
+            "en": "Trading hours on the glass",
+            "zh": "玻璃上的營業時間"
+          }
+        },
+        {
+          "file": "night-sign",
+          "source": "Por/DowntownGrocer/web/night-sign.jpg",
+          "alt": "The round Downtown Grocer sign lit up at night",
+          "caption": {
+            "en": "The sign at night",
+            "zh": "夜晚亮起的招牌"
+          }
+        },
+        {
+          "file": "basket",
+          "source": "Por/DowntownGrocer/web/basket.jpg",
+          "alt": "A blue rolling basket parked in a corner of the store",
+          "caption": {
+            "en": "The rolling basket",
+            "zh": "停在角落的拖輪購物籃"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "05",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-05.jpg",
+          "alt": "Isometric mural wall beside the refrigerators"
+        },
+        {
+          "file": "07",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-10.jpg",
+          "alt": "Mascot enamel pins on a white bucket hat against neon green"
+        },
+        {
+          "file": "08",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-12.jpg",
+          "alt": "Trading hours on the glass door"
+        },
+        {
+          "file": "10",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-11.jpg",
+          "alt": "Branded tape across the store’s glass entrance"
+        },
+        {
+          "file": "11",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-08.jpg",
+          "alt": "Blue shopping trolley basket on the store floor"
+        },
+        {
+          "file": "12",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-02.jpg",
+          "alt": "The mascot logo on electric blue and neon green"
+        },
+        {
+          "file": "03",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-06.jpg",
+          "alt": "Illuminated round Downtown Grocer sign at night",
+          "caption": {
+            "en": "The illuminated round sign at night",
+            "zh": "夜晚發光的圓形招牌"
+          }
+        },
+        {
+          "file": "09",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-13.jpg",
+          "alt": "Gift box wrapped in the blue illustration",
+          "caption": {
+            "en": "A gift box wrapped in the blue illustration",
+            "zh": "包覆藍色插畫的禮盒"
+          }
+        },
+        {
+          "file": "01",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-04.jpg",
+          "alt": "Checkout counter in front of a blue isometric mural of the store",
+          "caption": {
+            "en": "The checkout counter and blue isometric store mural",
+            "zh": "收銀台與描繪店面的藍色等角透視壁畫"
+          }
+        },
+        {
+          "file": "04",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-07.jpg",
+          "alt": "A staff member in a blue apron holding a branded shopping basket",
+          "caption": {
+            "en": "A staff apron and branded shopping basket",
+            "zh": "員工圍裙與品牌購物籃"
+          }
+        },
+        {
+          "file": "06",
+          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-09.jpg",
+          "alt": "Blade sign with the smiling square mascot",
+          "caption": {
+            "en": "A blade sign with the smiling square mascot",
+            "zh": "側式招牌上的方形笑臉角色"
+          }
+        }
+      ],
+      "selected_pdf": false,
+      "index_description": {
+        "en": "A smiling square mascot welcomes shoppers to an Asian supermarket in Chinatown, Naarm (Melbourne, Australia). Electric blue, neon green and an isometric drawing of the shop connect the sign, checkout and packaging, with modular illustrations that can be rearranged for seasonal celebrations and promotions.",
+        "zh": "為 Naarm (Melbourne, Australia) 唐人街的亞洲超市設計微笑的方形角色，以電光藍與螢光綠建立鮮明識別。店內的米袋、推車與店員被畫成模組化等角插畫，串連招牌、收銀台與包裝，也能隨節慶重新組合，讓日常商店延伸出不同場景。"
+      }
+    },
+    {
+      "id": "dad-exhibition-2023",
+      "accent": "#7d7d7d",
+      "title": {
+        "en": "D&AD Exhibition in Taiwan 2023",
+        "zh": "D&AD 設計展在台灣 2023"
+      },
+      "discipline": {
+        "en": "Exhibition key visual",
+        "zh": "展覽主視覺"
+      },
+      "filters": [
+        "exhibition",
+        "poster"
+      ],
+      "client": {
+        "en": "Taiwan Tech",
+        "zh": "國立臺灣科技大學"
+      },
+      "year": 2023,
+      "cover": "pdf-01",
+      "summary": {
+        "en": "Insight, angle, vision, ceiling: the pencil, seen from somewhere else.",
+        "zh": "洞見、角度、視野、邊界：換個位置看那支鉛筆。"
+      },
+      "description": {
+        "en": [
+          "The key visual for the D&AD International Tour Exhibition in Taipei takes the pencil — one of D&AD’s most recognisable objects — as a starting point for exploring how designers observe work from different perspectives.",
+          "The campaign uses a series of black-and-white images and typographic interventions to investigate ideas of insight, angle, vision and boundaries. Each composition encourages viewers to reconsider what initially appears familiar and to recognise how a shift in perspective can reveal new visual possibilities.",
+          "Across posters, printed matter and exhibition applications, the system combines optical transformation, typography and controlled monochrome imagery to frame design as an act of observation, questioning and continuous creative exploration."
+        ],
+        "zh": [
+          "D&AD 國際巡迴展台北站的主視覺，以 D&AD 最具代表性的物件——鉛筆——為起點，探討設計師如何從不同角度觀看作品。",
+          "宣傳以一系列黑白影像與字體介入，探問洞見、角度、視野與邊界。每一張構圖都邀請觀眾重新看待原本熟悉的事物，發現視角一轉，就會出現新的視覺可能。",
+          "從海報、印刷品到展場應用，系統結合光學變形、字體與精準控制的黑白影像，把設計定義為一種觀察、提問與持續探索的行動。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designers: Ken Tsai Lee, Hao Wei Tu",
+          "zh": "設計：李根在、杜浩瑋"
+        },
+        {
+          "en": "Client: Taiwan Tech",
+          "zh": "客戶：國立臺灣科技大學"
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "pdf-01",
+          "alt": "Insight, Angle, Vision and Ceiling posters with a visitor walking past",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 5,
+            "bbox": [
+              56.693,
+              56.694,
+              1133.858,
+              559.69
+            ]
+          },
+          "caption": {
+            "en": "Insight, Angle, Vision and Ceiling in the exhibition",
+            "zh": "展場中的 Insight、Angle、Vision 與 Ceiling 海報"
+          }
+        },
+        {
+          "file": "pdf-02",
+          "alt": "D&AD 2023 printed matter and poster details",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 5,
+            "bbox": [
+              56.693,
+              575.433,
+              402.52,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "Printed matter and poster details",
+            "zh": "展覽印刷品與海報細節"
+          }
+        },
+        {
+          "file": "pdf-03",
+          "alt": "A visitor holding an eye graphic within the exhibition",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 5,
+            "bbox": [
+              422.362,
+              575.433,
+              768.189,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "A visitor holding an eye graphic in the exhibition",
+            "zh": "觀眾在展場中手持眼睛圖像"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "film",
+          "name": "case-film",
+          "source": "~/Documents/YG23/2023 D&AD 介紹影片Final_5.mp4",
+          "poster_at": 24,
+          "title": {
+            "en": "Case film",
+            "zh": "介紹影片"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "poster-insight",
+          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_stair_7.mp4",
+          "title": {
+            "en": "Motion poster: Elevate Insight",
+            "zh": "動態海報：Elevate Insight"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "poster-ceiling",
+          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_glass3.mp4",
+          "title": {
+            "en": "Motion poster: Broken Ceiling",
+            "zh": "動態海報：Broken Ceiling"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "poster-angle",
+          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_eyes1.mp4",
+          "title": {
+            "en": "Motion poster: Diverse Angle",
+            "zh": "動態海報：Diverse Angle"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "poster-vision",
+          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_big eye_7.mp4",
+          "title": {
+            "en": "Motion poster: Curious Vision",
+            "zh": "動態海報：Curious Vision"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "02",
+          "source": "Por/_web/dad-exhibition-2023/02.png",
+          "alt": "Printed matter and stickers from the D&AD 2023 exhibition identity"
+        },
+        {
+          "file": "03",
+          "source": "Por/_web/dad-exhibition-2023/03.png",
+          "alt": "A visitor holding a cut-out card in front of an exhibition wall with a large eye image"
+        },
+        {
+          "file": "04",
+          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5-03.jpg",
+          "alt": "Poster: Elevate Insight, a black spiral staircase seen from below"
+        },
+        {
+          "file": "05",
+          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5-04.jpg",
+          "alt": "Poster: Broken Ceiling, shattered glass around a pencil"
+        },
+        {
+          "file": "06",
+          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5_工作區域 1.jpg",
+          "alt": "Poster: Diverse Angle, scattered googly eyes"
+        },
+        {
+          "file": "07",
+          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5_工作區域 1 複本.jpg",
+          "alt": "Poster: Curious Vision, a large eye with long lashes"
+        },
+        {
+          "file": "09",
+          "source": "~/Documents/YG23/D23/D&AD23-05.jpg",
+          "alt": "Visitors at the exhibition opening under the Curious Vision banner"
+        },
+        {
+          "file": "10",
+          "source": "~/Documents/YG23/D23/D&AD23-02.jpg",
+          "alt": "Exhibition entrance seen through glass doors"
+        },
+        {
+          "file": "11",
+          "source": "~/Documents/YG23/D23/D&AD23-08.jpg",
+          "alt": "Printed programme with a grid of typographic statements"
+        }
+      ],
+      "selected_pdf": true,
+      "index_media": "poster-insight",
+      "index_description": {
+        "en": "The D&AD pencil returns as an exercise in looking from different angles. Four monochrome compositions explore insight, perspective, vision and boundaries through optical transformations and typography, with motion extending the idea across posters and into the Taipei exhibition’s printed matter and objects.",
+        "zh": "以 D&AD 鉛筆為起點，為台北巡迴展設計一系列關於觀看的練習。四組黑白構圖透過光學變形、文字與動態，探討洞見、角度、視野及邊界，並延伸至展覽印刷物與觀眾可拿起的物件，讓熟悉圖像在不同視角下改變。"
+      }
+    },
+    {
+      "id": "attakai",
+      "accent": "#e2382b",
+      "title": {
+        "en": "Attakai",
+        "zh": "Attakai"
+      },
+      "discipline": {
+        "en": "Brand identity",
+        "zh": "品牌識別"
+      },
+      "filters": [
+        "identity",
+        "packaging"
+      ],
+      "client": {
+        "en": "Attakai, with D&D Creative",
+        "zh": "Attakai，與 D&D Creative 合作"
+      },
+      "year": "2024",
+      "cover": "01",
+      "summary": {
+        "en": "Two penguins who left the ice for a warm sandwich shop.",
+        "zh": "兩隻離開冰原、來到墨爾本開三明治店的企鵝。"
+      },
+      "index_description": {
+        "en": "An identity for a Japanese sandwich and matcha café in Naarm (Melbourne, Australia). The name means “warm” in Japanese, so the brand tells the story of two penguins, Atta and Kai, who swam north to find warmth. A hand-drawn parent-and-child mark in earthy red and beige carries from the street sign to bags, cups and boxes.",
+        "zh": "為 Naarm (Melbourne, Australia) 的日式三明治與抹茶咖啡店建立識別。店名在日文裡是「溫暖」，品牌因此說了一個故事：兩隻企鵝 Atta 和 Kai 游向北方尋找溫暖。手繪的親子企鵝標誌以土紅與米色呈現，從街邊招牌延伸到紙袋、杯子與餐盒。"
+      },
+      "description": {
+        "en": [
+          "Attakai is a Japanese sandwich and matcha café in Naarm (Melbourne, Australia). Its name, あったかい, means “warm” in Japanese, and the identity grows from that word.",
+          "The brand story follows two penguins, a parent called Atta and a child called Kai, who disliked the snow and ice of Antarctica and swam north until they reached a sunny beach in Melbourne. There they opened a sandwich shop to share the warmth they had found.",
+          "The primary mark is a hand-drawn illustration of the two penguins, paired with rounded lettering and the Japanese word. Earthy red and soft beige evoke warmth and comfort; the red version sits on light grounds and the beige version on dark ones. Larger illustrations of the penguins wrap bags, cups, sandwich boxes and tins, so a takeaway order carries the story out of the shop."
+        ],
+        "zh": [
+          "Attakai 是位於 Naarm (Melbourne, Australia) 的日式三明治與抹茶咖啡店。店名「あったかい」在日文裡是「溫暖」，整套識別就從這個詞出發。",
+          "品牌故事講兩隻企鵝：父母 Atta 和孩子 Kai 不喜歡南極的冰雪，一路游向北方，抵達墨爾本陽光明媚的海灘，在那裡開了一家三明治店，把旅途中找到的溫暖分享給每位客人。",
+          "主標誌是兩隻企鵝的手繪插畫，搭配圓潤的字體與日文店名。土紅與柔和米色帶出溫暖與安心感：紅色版本用在淺色底，米色版本用在深色底。放大的企鵝插畫包覆紙袋、杯子、三明治盒與茶罐，讓外帶的每一份餐點都把故事帶出店外。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designer: Hao Wei Tu",
+          "zh": "設計：杜浩瑋"
+        },
+        {
+          "en": "Design Firm: D&D Creative",
+          "zh": "設計公司：D&D Creative"
+        },
+        {
+          "en": "Client: Attakai",
+          "zh": "客戶：Attakai"
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "01",
+          "source": "Por/Attakai/web/01.jpg",
+          "alt": "A red Attakai blade sign with the penguin mark outside the café",
+          "caption": {
+            "en": "The blade sign on the street",
+            "zh": "街邊的側掛招牌"
+          }
+        },
+        {
+          "file": "02",
+          "source": "Por/Attakai/web/02.jpg",
+          "alt": "The Attakai wordmark on the shopfront glass",
+          "caption": {
+            "en": "The wordmark on the shopfront",
+            "zh": "店面玻璃上的字標"
+          }
+        },
+        {
+          "file": "05",
+          "source": "Por/Attakai/web/05.jpg",
+          "alt": "The café counter carved from stone beneath the Attakai sign",
+          "caption": {
+            "en": "The stone counter",
+            "zh": "石造吧台"
+          }
+        },
+        {
+          "file": "07",
+          "source": "Por/Attakai/web/07.jpg",
+          "alt": "A kraft paper bag printed with the large penguin illustration",
+          "caption": {
+            "en": "Takeaway bag",
+            "zh": "外帶紙袋"
+          }
+        },
+        {
+          "file": "s1",
+          "source": "Por/Attakai/web/s1.jpg",
+          "alt": "Baristas working behind the bar",
+          "caption": {
+            "en": "Behind the bar",
+            "zh": "吧台後方"
+          }
+        },
+        {
+          "file": "s2",
+          "source": "Por/Attakai/web/s2.jpg",
+          "alt": "Customers seated by a large window",
+          "caption": {
+            "en": "By the window",
+            "zh": "窗邊座位"
+          }
+        },
+        {
+          "file": "s3",
+          "source": "Por/Attakai/web/s3.jpg",
+          "alt": "The long café interior with stools along the wall",
+          "caption": {
+            "en": "The long room",
+            "zh": "狹長的店內空間"
+          }
+        },
+        {
+          "file": "s4",
+          "source": "Por/Attakai/web/s4.jpg",
+          "alt": "A sandwich on a small timber stool",
+          "caption": {
+            "en": "A seat for a sandwich",
+            "zh": "三明治的專屬座位"
+          }
+        },
+        {
+          "file": "09",
+          "source": "Por/Attakai/web/09.jpg",
+          "alt": "Bag, gift box, cup and cakes arranged on a timber table",
+          "caption": {
+            "en": "The packaging family",
+            "zh": "整套包裝"
+          }
+        },
+        {
+          "file": "10",
+          "source": "Por/Attakai/web/10.jpg",
+          "alt": "The Attakai wordmark on the lid of a tin",
+          "caption": {
+            "en": "A tin lid",
+            "zh": "茶罐蓋"
+          }
+        },
+        {
+          "file": "11",
+          "source": "Por/Attakai/web/11.jpg",
+          "alt": "Stacked green Seiran matcha tins",
+          "caption": {
+            "en": "Seiran matcha tins",
+            "zh": "青嵐抹茶罐"
+          }
+        },
+        {
+          "file": "12",
+          "source": "Por/Attakai/web/12.jpg",
+          "alt": "A barista in a white Attakai uniform pouring milk into a branded cup",
+          "caption": {
+            "en": "Uniform and cup",
+            "zh": "制服與杯子"
+          }
+        },
+        {
+          "file": "13",
+          "source": "Por/Attakai/web/13.jpg",
+          "alt": "A takeaway cup showing the Attakai wordmark",
+          "caption": {
+            "en": "The wordmark side",
+            "zh": "字標面"
+          }
+        },
+        {
+          "file": "14",
+          "source": "Por/Attakai/web/14.jpg",
+          "alt": "The same takeaway cup showing the large penguin",
+          "caption": {
+            "en": "The penguin side",
+            "zh": "企鵝面"
+          }
+        },
+        {
+          "file": "19",
+          "source": "Por/Attakai/web/19.jpg",
+          "alt": "Faceted ceramic cups with a small red penguin",
+          "caption": {
+            "en": "Faceted ceramic cups with a small red penguin",
+            "zh": "印有紅色小企鵝的切面陶杯"
+          }
+        },
+        {
+          "file": "matcha-cream",
+          "source": "Por/Attakai/web/matcha-cream.jpg",
+          "alt": "Matcha drinks topped with green cream in penguin cups",
+          "caption": {
+            "en": "Matcha drinks in penguin cups",
+            "zh": "企鵝杯裡的抹茶飲品"
+          }
+        },
+        {
+          "file": "table",
+          "source": "Por/Attakai/web/table.jpg",
+          "alt": "Sandwiches in printed paper with iced matcha on a timber table",
+          "caption": {
+            "en": "Sandwiches wrapped in printed paper",
+            "zh": "印花紙包裹的三明治"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "loop",
+          "name": "foam",
+          "source": "Por/Attakai/video/foam.mp4",
+          "title": {
+            "en": "Finishing the foam",
+            "zh": "打上奶泡"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "pour",
+          "source": "Por/Attakai/video/pour.mp4",
+          "title": {
+            "en": "The pour",
+            "zh": "倒入的瞬間"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "matcha",
+          "source": "Por/Attakai/video/matcha.mp4",
+          "title": {
+            "en": "Iced matcha on the street",
+            "zh": "街邊的冰抹茶"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ty-accounting",
+      "accent": "#0f566d",
+      "title": {
+        "en": "T.Y. Accounting",
+        "zh": "T.Y. Accounting"
+      },
+      "discipline": {
+        "en": "Brand identity & motion",
+        "zh": "品牌識別與動態"
+      },
+      "filters": [
+        "identity",
+        "digital"
+      ],
+      "client": {
+        "en": "T.Y. Accounting, with D&D Creative",
+        "zh": "T.Y. Accounting，與 D&D Creative 合作"
+      },
+      "year": "2026",
+      "cover": "logo",
+      "summary": {
+        "en": "A plus and a times sign that also read as T and Y.",
+        "zh": "一個加號和一個乘號，同時也是 T 和 Y。"
+      },
+      "index_description": {
+        "en": "An identity for an accounting firm in Box Hill, Naarm (Melbourne, Australia). The mark combines the symbols for addition and multiplication, read together as the initials T and Y, to stand for growth. Deep teal and bright cyan carry the mark through animation, stationery, signage and a calculator keypad.",
+        "zh": "為 Naarm (Melbourne, Australia) Box Hill 的會計事務所建立識別。標誌結合加號與乘號，合起來讀作縮寫 T 與 Y，象徵成長與倍增。深青色與亮青色帶著標誌延伸到動態影像、文具、招牌與計算機按鍵。"
+      },
+      "description": {
+        "en": [
+          "T.Y. Accounting is an accounting firm in Box Hill, Naarm (Melbourne, Australia). The new identity needed to express clarity, structure and progress for a firm with a positive, growth-focused outlook.",
+          "The mark draws on the visual language of mathematics. A plus sign and a times sign stand for increase and multiplied value, and they are built so that they also read as the initials T and Y. A small cyan triangle on each symbol adds a sense of forward movement.",
+          "Deep teal gives the brand trust and stability, while bright cyan adds energy. A clean geometric typeface matches the construction of the mark. In motion, the symbols repeat and multiply across the frame to the line “Adding value”, and the same system extends to business cards, letterhead, signage and a branded calculator."
+        ],
+        "zh": [
+          "T.Y. Accounting 是位於 Naarm (Melbourne, Australia) Box Hill 的會計事務所。新識別要為一家積極、重視成長的事務所，傳達清晰、結構與進步。",
+          "標誌取材自數學符號：加號與乘號代表增加與倍增的價值，同時被設計成能讀作縮寫 T 與 Y。每個符號上的一小塊青色三角，帶出向前的動勢。",
+          "深青色給品牌信任與穩定，亮青色加入活力；乾淨的幾何字體呼應標誌的結構。在動態影像裡，符號在畫面中重複、倍增，帶出「Adding value」這句話；同一套系統延伸到名片、信紙、招牌與品牌計算機。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designer: Hao Wei Tu",
+          "zh": "設計：杜浩瑋"
+        },
+        {
+          "en": "Design Firm: D&D Creative",
+          "zh": "設計公司：D&D Creative"
+        },
+        {
+          "en": "Client: T.Y. Accounting",
+          "zh": "客戶：T.Y. Accounting"
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "logo",
+          "source": "Por/TY/web/logo.png",
+          "alt": "The T.Y. Accounting mark in white and cyan above the wordmark on deep blue",
+          "caption": {
+            "en": "The mark: a plus and a times sign, read as T and Y",
+            "zh": "標誌：加號與乘號，讀作 T 與 Y"
+          }
+        },
+        {
+          "file": "calculator",
+          "source": "Por/TY/web/calculator.jpg",
+          "alt": "A calculator showing T.Y Accounting, with plus and times keys in the brand colours",
+          "caption": {
+            "en": "A branded calculator",
+            "zh": "品牌計算機"
+          }
+        },
+        {
+          "file": "pins",
+          "source": "Por/TY/web/pins.jpg",
+          "alt": "Pin badges with the plus and times symbols",
+          "caption": {
+            "en": "Pin badges",
+            "zh": "徽章"
+          }
+        },
+        {
+          "file": "business-card",
+          "source": "Por/TY/web/business-card.jpg",
+          "alt": "A dark business card with a large embossed T",
+          "caption": {
+            "en": "Business card",
+            "zh": "名片"
+          }
+        },
+        {
+          "file": "stationery",
+          "source": "Por/TY/web/stationery.jpg",
+          "alt": "Envelopes and a cyan pen on black",
+          "caption": {
+            "en": "Envelopes",
+            "zh": "信封"
+          }
+        },
+        {
+          "file": "folder",
+          "source": "Por/TY/web/folder.jpg",
+          "alt": "A die-cut presentation folder beside a letterhead and pen",
+          "caption": {
+            "en": "A folder with the mark cut out",
+            "zh": "標誌鏤空的資料夾"
+          }
+        },
+        {
+          "file": "letterhead",
+          "source": "Por/TY/web/letterhead.jpg",
+          "alt": "The full stationery set laid out on a dark surface",
+          "caption": {
+            "en": "The stationery set",
+            "zh": "整套文具"
+          }
+        },
+        {
+          "file": "billboard",
+          "source": "Por/TY/web/billboard.jpg",
+          "alt": "A long T.Y. Accounting sign on a concrete wall",
+          "caption": {
+            "en": "Street sign",
+            "zh": "街邊招牌"
+          }
+        },
+        {
+          "file": "wall",
+          "source": "Por/TY/web/wall.jpg",
+          "alt": "Dimensional T.Y. Accounting lettering on a concrete interior wall",
+          "caption": {
+            "en": "Office sign",
+            "zh": "辦公室招牌"
+          }
+        },
+        {
+          "file": "wallet",
+          "source": "Por/TY/web/wallet.jpg",
+          "alt": "A wallet woven in a pattern drawn from the triangles of the mark",
+          "caption": {
+            "en": "A pattern taken from the triangle",
+            "zh": "取自三角形的圖紋"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "film",
+          "name": "brand-motion",
+          "source": "~/Documents/T.Y/TY_Accounting_brand_motion-9.mp4",
+          "poster_at": 3,
+          "title": {
+            "en": "Brand motion",
+            "zh": "品牌動態"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "multiply",
+          "source": "~/Documents/T.Y/TY_Accounting_brand_motion-9.mp4",
+          "start": 1,
+          "duration": 8,
+          "placement": "index-and-case",
+          "title": {
+            "en": "The symbols multiply across the frame",
+            "zh": "符號在畫面中倍增"
+          }
+        }
+      ]
     },
     {
       "id": "dad-exhibition-2021",
@@ -389,200 +1784,88 @@
       }
     },
     {
-      "id": "a-crack-in-everything",
-      "accent": "#a7adb4",
+      "id": "taiwan-tech-design-week",
+      "accent": "#d4292b",
       "title": {
-        "en": "A Crack in Everything",
-        "zh": "萬物之隙"
+        "en": "Taiwan Tech Design Week",
+        "zh": "臺科大設計週"
       },
       "discipline": {
-        "en": "Book cover",
-        "zh": "書籍封面"
-      },
-      "filters": [
-        "book"
-      ],
-      "client": {
-        "en": "Faces Publishing",
-        "zh": "Faces Publishing"
-      },
-      "year": null,
-      "cover": "pdf-01",
-      "summary": {
-        "en": "A black hole that pulls image and type towards its centre.",
-        "zh": "一個把圖像與文字都吸向中心的黑洞。"
-      },
-      "description": {
-        "en": [
-          "A Crack in Everything is a book cover design inspired by the paradox of the black hole: a boundary into which matter can fall but from which nothing can escape. Swirling linework visualises gravitational pull and the bending of space–time, while the composition appears to draw both image and typography towards a central void. The visual system turns an invisible astronomical force into a graphic experience of movement, distortion and depth.",
-          "The cover reflects the book’s theme, How Black Holes Came in from the Cold and Took Cosmic Centre Stage, by presenting the black hole not simply as an illustrated object but as a force that actively structures the page itself."
-        ],
-        "zh": [
-          "《萬物之隙》的封面設計，來自黑洞的悖論：一個物質可以落入、卻沒有任何東西能逃脫的邊界。旋轉的線條呈現引力的拉扯與時空的彎曲，整個構圖彷彿把圖像與文字一起吸向中央的空洞，讓一股看不見的天文力量，成為一種關於運動、扭曲與深度的視覺經驗。",
-          "封面呼應本書主題——黑洞如何從冷門題目走到宇宙舞台的中心——黑洞不只是被描繪的物件，而是一股主動決定版面結構的力量。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Designer: Hao Wei Tu",
-          "zh": "設計：杜浩瑋"
-        },
-        {
-          "en": "Editor: Ka Hung Wong",
-          "zh": "編輯：Ka Hung Wong"
-        },
-        {
-          "en": "Client: Faces Publishing LTD.",
-          "zh": "客戶：Faces Publishing LTD."
-        }
-      ],
-      "recognition": [],
-      "images": [
-        {
-          "file": "pdf-01",
-          "alt": "A Crack in Everything standing open, with its dark-to-light photographic background",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 12,
-            "bbox": [
-              56.693,
-              56.693,
-              768.189,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "The open book against a dark-to-light background",
-            "zh": "展開的書籍與深淺漸層背景"
-          }
-        },
-        {
-          "file": "pdf-02",
-          "alt": "Close-up of the book’s black-hole linework and typography",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 12,
-            "bbox": [
-              788.032,
-              56.693,
-              1133.858,
-              545.615
-            ]
-          },
-          "caption": {
-            "en": "Black-hole linework and typography in detail",
-            "zh": "黑洞線條與文字編排的細節"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "03",
-          "alt": "Angled detail of the black and silver cover"
-        }
-      ],
-      "selected_pdf": true,
-      "index_description": {
-        "en": "A book about black holes becomes a study in gravitational pull on the page. Fine, swirling lines draw the eye towards a central void, while stretched typography joins the same movement, giving an invisible astronomical force a visible role in the cover’s composition.",
-        "zh": "這本探討黑洞的書，把引力轉化為封面的構圖方式。細密的旋轉線條向中央空洞聚攏，延展的書名也被帶入同一股動勢；圖像與文字一起呈現拉扯、扭曲與深度，讓看不見的天文力量有了可以閱讀的形狀。"
-      }
-    },
-    {
-      "id": "fishmonger",
-      "accent": "#b5713f",
-      "title": {
-        "en": "Fishmonger",
-        "zh": "Fishmonger"
-      },
-      "discipline": {
-        "en": "Brand identity",
-        "zh": "品牌識別"
+        "en": "Event identity",
+        "zh": "活動識別"
       },
       "filters": [
         "identity"
       ],
       "client": {
-        "en": "Fishmonger, with D&D Creative",
-        "zh": "Fishmonger，與 D&D Creative 合作"
+        "en": "Taiwan Tech Design Week",
+        "zh": "臺科大設計週"
       },
-      "year": null,
+      "year": 2019,
       "cover": "pdf-01",
       "summary": {
-        "en": "A high-waisted wordmark shaped like the profile of a fish.",
-        "zh": "修長、高腰的字標，像一條魚的側影。"
+        "en": "Knock knock: a door, a strike, and the colour of the sound it makes.",
+        "zh": "叩叩：一扇門、一次敲擊，和那個聲音的顏色。"
       },
       "description": {
         "en": [
-          "Fishmonger is a premium seafood purveyor and dining destination at Chadstone Shopping Centre in Naarm (Melbourne, Australia). The identity needed to communicate refinement and quality while remaining appropriate to the intimate, timber-framed and dark-toned interior. The logotype also had to maintain a strong presence across a ten-metre shopfront while remaining legible in smaller digital and printed applications.",
-          "At the centre of the identity is a bespoke wordmark with elongated, high-waisted letterforms that subtly evoke the streamlined profile of a fish. The upward movement of the characters introduces elegance and fluidity while retaining enough visual weight to communicate permanence and quality.",
-          "A secondary graphic system abstracts three elements central to the brand — fish, water and rice — into modular motifs. Radiating arcs reference fish scales, waveforms suggest moving water, and compact oval forms evoke grains of rice.",
-          "These elements can operate subtly through embossing and tone-on-tone applications or expand into bold patterns across packaging, uniforms and environmental graphics, allowing the identity to remain coherent while adapting to different scales and contexts."
+          "Taiwan Tech Design Week is an inter-school design carnival encompassing exhibitions, workshops, performances, forums, talks and portfolio reviews. The identity uses the door as a metaphor for uncertainty, possibility and the desire to discover what exists on the other side. “Knock knock” becomes the central verbal and visual device: we try, touch and knock, then wait for a response.",
+          "A geometric door form establishes the basic structure of the system, while a white polygon marks the point at which the door is struck. Radiating shapes and bold fields of colour visualise the sound and energy produced by the knock.",
+          "Because Design Week encompasses many different activities, the identity was designed to be systematic yet flexible. The same core elements can be reorganised into varied compositions across invitations, badges, exhibition graphics, Behance Reviews and workshop materials while maintaining a consistent visual language."
         ],
         "zh": [
-          "Fishmonger 是一家高端海鮮鋪與餐廳，位於 Naarm (Melbourne, Australia) 的 Chadstone 購物中心。品牌識別必須傳達精緻與品質，也要契合店內私密、木質框架與深色調的空間；字標既要撐得起十公尺寬的店面，也要在小尺寸的數位與印刷物上保持清晰。",
-          "識別的核心是一組專門設計的字標：修長、高腰的字形，隱約呼應魚身流線的側影。字母向上的動勢帶來優雅與流動感，同時保留足夠的份量，傳達穩重與品質。",
-          "輔助圖形系統把品牌的三個核心元素——魚、水、米——抽象化為模組圖紋：放射狀的弧線取自魚鱗，波形暗示流動的水，緊湊的橢圓則像一粒粒米。",
-          "這些元素可以低調地以壓印、同色系方式出現，也可以放大成醒目的圖紋，延伸到包裝、制服與空間圖像，讓識別在不同尺度與情境中保持一致。"
+          "臺科大設計週是一場跨校的設計嘉年華，包含展覽、工作坊、表演、論壇、講座與作品集評論。識別以「門」比喻未知、可能性，以及想知道門後有什麼的渴望。「叩叩」成為核心的語言與視覺手法：我們嘗試、觸碰、敲門，然後等待回應。",
+          "幾何化的門構成系統的基本結構，白色多邊形標示門被敲響的位置；放射狀的形體與大面積的色塊，則把敲門時發出的聲音與能量視覺化。",
+          "設計週的活動類型很多，因此識別必須有系統又有彈性。同一組核心元素可以重新組合，應用在邀請卡、識別證、展覽圖像、Behance Reviews 與工作坊物料上，並維持一致的視覺語言。"
         ]
       },
       "credits": [
         {
-          "en": "Design Director: Hao Wei Tu",
-          "zh": "設計總監：杜浩瑋"
+          "en": "Art / Creative Director: Hao Wei Tu",
+          "zh": "藝術／創意總監：杜浩瑋"
         },
         {
-          "en": "Design Firm: Hao Wei Tu & D&D Creative",
-          "zh": "設計公司：杜浩瑋 & D&D Creative"
+          "en": "Designers: Taiwan Tech Design Week Design Team",
+          "zh": "設計：臺科大設計週設計團隊"
         },
         {
-          "en": "Client: Fishmonger",
-          "zh": "客戶：Fishmonger"
+          "en": "Client: Taiwan Tech Design Week",
+          "zh": "客戶：臺科大設計週"
         }
       ],
-      "recognition": [],
+      "recognition": [
+        {
+          "year": "2021",
+          "en": "Taiwan International Graphic Design Awards — Distinction",
+          "zh": "台灣國際平面設計獎 — 優選",
+          "href": "https://www.tigda.org.tw/Post/180991"
+        }
+      ],
       "images": [
         {
           "file": "pdf-01",
-          "alt": "A chef holding a whole fish beside the vertical Fishmonger sign",
+          "alt": "Taiwan Tech Design Week invitations, badges and printed matter in bright geometric colours",
           "source_pdf": {
             "path": "Por/HTU Portfolio.pdf",
-            "page": 8,
+            "page": 13,
             "bbox": [
               56.693,
               56.694,
-              768.189,
+              1133.858,
               559.69
             ]
           },
           "caption": {
-            "en": "A chef with a whole fish beside the vertical sign",
-            "zh": "廚師手持鮮魚，站在直式招牌旁"
+            "en": "Invitations, badges and printed matter in geometric colours",
+            "zh": "幾何色塊構成的邀請函、識別證與印刷品"
           }
         },
         {
           "file": "pdf-02",
-          "alt": "The Fishmonger wordmark on a dark green card",
+          "alt": "Three hanging badges with faceted door-shaped designs",
           "source_pdf": {
             "path": "Por/HTU Portfolio.pdf",
-            "page": 8,
-            "bbox": [
-              788.032,
-              345.827,
-              1133.858,
-              560.675
-            ]
-          },
-          "caption": {
-            "en": "The Fishmonger wordmark on a dark green card",
-            "zh": "深綠色卡片上的 Fishmonger 字標"
-          }
-        },
-        {
-          "file": "pdf-03",
-          "alt": "The illuminated Fishmonger storefront sign",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 8,
+            "page": 13,
             "bbox": [
               56.693,
               575.433,
@@ -591,16 +1874,16 @@
             ]
           },
           "caption": {
-            "en": "The illuminated storefront sign",
-            "zh": "店面的發光招牌"
+            "en": "Three hanging badges with faceted door forms",
+            "zh": "三張以幾何門形構成的吊掛識別證"
           }
         },
         {
-          "file": "pdf-04",
-          "alt": "The Fishmonger identity on a dark apron",
+          "file": "pdf-03",
+          "alt": "Behance Portfolio Reviews trophies",
           "source_pdf": {
             "path": "Por/HTU Portfolio.pdf",
-            "page": 8,
+            "page": 13,
             "bbox": [
               422.362,
               575.433,
@@ -609,50 +1892,67 @@
             ]
           },
           "caption": {
-            "en": "The Fishmonger identity on an apron",
-            "zh": "圍裙上的 Fishmonger 識別"
+            "en": "Behance Portfolio Reviews trophies",
+            "zh": "Behance 作品集評圖活動獎座"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "youtube",
+          "id": "_anuvW75kpk",
+          "title": {
+            "en": "Design Week film",
+            "zh": "設計週影片"
           }
         },
         {
-          "file": "pdf-05",
-          "alt": "The Fishmonger menu with a modular wave pattern",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 8,
-            "bbox": [
-              788.032,
-              575.433,
-              1133.858,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "A menu with the modular wave pattern",
-            "zh": "運用模組化波紋的菜單"
+          "kind": "loop",
+          "name": "knock-knock",
+          "source": "~/Documents/YG23/11.gif",
+          "title": {
+            "en": "Animated banner: Knock Knock",
+            "zh": "動態橫幅：敲敲"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "portfolio-reviews",
+          "source": "Por/YG23/12.gif",
+          "poster_at": 1,
+          "title": {
+            "en": "Animated banner: Portfolio Reviews",
+            "zh": "動態橫幅：作品集評閱"
           }
         }
       ],
       "archived_images": [
         {
-          "file": "02",
-          "alt": "Fishmonger illuminated signage and takeaway packaging",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger2.tif"
+          "file": "03",
+          "source": "Por/_web/taiwan-tech-design-week/03.png",
+          "alt": "Crystal Behance Reviews trophies on a black surface"
         },
         {
           "file": "04",
-          "alt": "Fishmonger menus presented in the restaurant",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger4.tif"
+          "source": "~/Documents/YG23/7.jpg",
+          "alt": "Behance Portfolio Reviews cards in faceted colours"
         },
         {
           "file": "06",
-          "alt": "Fishmonger bag and seafood photography",
-          "source": "Por/CAFILES/JF27_FRESH_Hao Wei Tu/JF27_FRESH_Hao Wei Tu_Client Work/JF27_FRESH_Fishmonger_Client Work/Fishmonger6.tif"
+          "source": "Por/英文作品集2024檔案夾/Links/DESIGN WEEK A3 -03.jpg",
+          "alt": "Design workshop poster in red, orange and blue"
+        },
+        {
+          "file": "07",
+          "source": "Por/英文作品集2024檔案夾/Links/DESIGN WEEK A3 -06.jpg",
+          "alt": "Design workshop poster in purple and green"
         }
       ],
       "selected_pdf": true,
+      "index_media": "knock-knock",
       "index_description": {
-        "en": "For a seafood shop and restaurant at Chadstone in Naarm (Melbourne, Australia), a custom wordmark draws on the long, streamlined profile of a fish. Its proportions work across the illuminated shopfront and small printed pieces, supported by patterns abstracted from fish scales, water and rice.",
-        "zh": "為 Naarm (Melbourne, Australia) Chadstone 購物中心內的海鮮鋪與餐廳設計識別，以魚身的流線發展出修長、高腰的專屬字標。相同的比例貫穿店面發光招牌與小型印刷物，並將魚鱗、水與米轉化為輔助圖紋，延伸到菜單、包裝與制服。"
+        "en": "A knock on a door becomes the identity for a design week of exhibitions, talks and workshops. Geometric door shapes, a white point of contact and radiating colour turn sound into graphics, recombined across invitations, badges, animations and portfolio review materials.",
+        "zh": "為結合展覽、講座與工作坊的臺科大設計週，把敲門的動作轉化為識別。幾何化的門、白色敲擊點與向外展開的色塊，將聲音畫成圖形，再重新組合於邀請卡、識別證、動畫與作品集評閱物件，串起不同活動。"
       }
     },
     {
@@ -964,430 +2264,6 @@
       }
     },
     {
-      "id": "dad-exhibition-2023",
-      "accent": "#7d7d7d",
-      "title": {
-        "en": "D&AD Exhibition in Taiwan 2023",
-        "zh": "D&AD 設計展在台灣 2023"
-      },
-      "discipline": {
-        "en": "Exhibition key visual",
-        "zh": "展覽主視覺"
-      },
-      "filters": [
-        "exhibition",
-        "poster"
-      ],
-      "client": {
-        "en": "Taiwan Tech",
-        "zh": "國立臺灣科技大學"
-      },
-      "year": 2023,
-      "cover": "pdf-01",
-      "summary": {
-        "en": "Insight, angle, vision, ceiling: the pencil, seen from somewhere else.",
-        "zh": "洞見、角度、視野、邊界：換個位置看那支鉛筆。"
-      },
-      "description": {
-        "en": [
-          "The key visual for the D&AD International Tour Exhibition in Taipei takes the pencil — one of D&AD’s most recognisable objects — as a starting point for exploring how designers observe work from different perspectives.",
-          "The campaign uses a series of black-and-white images and typographic interventions to investigate ideas of insight, angle, vision and boundaries. Each composition encourages viewers to reconsider what initially appears familiar and to recognise how a shift in perspective can reveal new visual possibilities.",
-          "Across posters, printed matter and exhibition applications, the system combines optical transformation, typography and controlled monochrome imagery to frame design as an act of observation, questioning and continuous creative exploration."
-        ],
-        "zh": [
-          "D&AD 國際巡迴展台北站的主視覺，以 D&AD 最具代表性的物件——鉛筆——為起點，探討設計師如何從不同角度觀看作品。",
-          "宣傳以一系列黑白影像與字體介入，探問洞見、角度、視野與邊界。每一張構圖都邀請觀眾重新看待原本熟悉的事物，發現視角一轉，就會出現新的視覺可能。",
-          "從海報、印刷品到展場應用，系統結合光學變形、字體與精準控制的黑白影像，把設計定義為一種觀察、提問與持續探索的行動。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Designers: Ken Tsai Lee, Hao Wei Tu",
-          "zh": "設計：李根在、杜浩瑋"
-        },
-        {
-          "en": "Client: Taiwan Tech",
-          "zh": "客戶：國立臺灣科技大學"
-        }
-      ],
-      "recognition": [],
-      "images": [
-        {
-          "file": "pdf-01",
-          "alt": "Insight, Angle, Vision and Ceiling posters with a visitor walking past",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 5,
-            "bbox": [
-              56.693,
-              56.694,
-              1133.858,
-              559.69
-            ]
-          },
-          "caption": {
-            "en": "Insight, Angle, Vision and Ceiling in the exhibition",
-            "zh": "展場中的 Insight、Angle、Vision 與 Ceiling 海報"
-          }
-        },
-        {
-          "file": "pdf-02",
-          "alt": "D&AD 2023 printed matter and poster details",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 5,
-            "bbox": [
-              56.693,
-              575.433,
-              402.52,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "Printed matter and poster details",
-            "zh": "展覽印刷品與海報細節"
-          }
-        },
-        {
-          "file": "pdf-03",
-          "alt": "A visitor holding an eye graphic within the exhibition",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 5,
-            "bbox": [
-              422.362,
-              575.433,
-              768.189,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "A visitor holding an eye graphic in the exhibition",
-            "zh": "觀眾在展場中手持眼睛圖像"
-          }
-        }
-      ],
-      "media": [
-        {
-          "kind": "film",
-          "name": "case-film",
-          "source": "~/Documents/YG23/2023 D&AD 介紹影片Final_5.mp4",
-          "poster_at": 24,
-          "title": {
-            "en": "Case film",
-            "zh": "介紹影片"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "poster-insight",
-          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_stair_7.mp4",
-          "title": {
-            "en": "Motion poster: Elevate Insight",
-            "zh": "動態海報：Elevate Insight"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "poster-ceiling",
-          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_glass3.mp4",
-          "title": {
-            "en": "Motion poster: Broken Ceiling",
-            "zh": "動態海報：Broken Ceiling"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "poster-angle",
-          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_eyes1.mp4",
-          "title": {
-            "en": "Motion poster: Diverse Angle",
-            "zh": "動態海報：Diverse Angle"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "poster-vision",
-          "source": "~/Documents/YG23/drive-download-20250913T040001Z-1-001/POSTER_big eye_7.mp4",
-          "title": {
-            "en": "Motion poster: Curious Vision",
-            "zh": "動態海報：Curious Vision"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "02",
-          "source": "Por/_web/dad-exhibition-2023/02.png",
-          "alt": "Printed matter and stickers from the D&AD 2023 exhibition identity"
-        },
-        {
-          "file": "03",
-          "source": "Por/_web/dad-exhibition-2023/03.png",
-          "alt": "A visitor holding a cut-out card in front of an exhibition wall with a large eye image"
-        },
-        {
-          "file": "04",
-          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5-03.jpg",
-          "alt": "Poster: Elevate Insight, a black spiral staircase seen from below"
-        },
-        {
-          "file": "05",
-          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5-04.jpg",
-          "alt": "Poster: Broken Ceiling, shattered glass around a pencil"
-        },
-        {
-          "file": "06",
-          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5_工作區域 1.jpg",
-          "alt": "Poster: Diverse Angle, scattered googly eyes"
-        },
-        {
-          "file": "07",
-          "source": "~/Documents/YG23/POSTER FINAL-LINKed-CS5_工作區域 1 複本.jpg",
-          "alt": "Poster: Curious Vision, a large eye with long lashes"
-        },
-        {
-          "file": "09",
-          "source": "~/Documents/YG23/D23/D&AD23-05.jpg",
-          "alt": "Visitors at the exhibition opening under the Curious Vision banner"
-        },
-        {
-          "file": "10",
-          "source": "~/Documents/YG23/D23/D&AD23-02.jpg",
-          "alt": "Exhibition entrance seen through glass doors"
-        },
-        {
-          "file": "11",
-          "source": "~/Documents/YG23/D23/D&AD23-08.jpg",
-          "alt": "Printed programme with a grid of typographic statements"
-        }
-      ],
-      "selected_pdf": true,
-      "index_media": "poster-insight",
-      "index_description": {
-        "en": "The D&AD pencil returns as an exercise in looking from different angles. Four monochrome compositions explore insight, perspective, vision and boundaries through optical transformations and typography, with motion extending the idea across posters and into the Taipei exhibition’s printed matter and objects.",
-        "zh": "以 D&AD 鉛筆為起點，為台北巡迴展設計一系列關於觀看的練習。四組黑白構圖透過光學變形、文字與動態，探討洞見、角度、視野及邊界，並延伸至展覽印刷物與觀眾可拿起的物件，讓熟悉圖像在不同視角下改變。"
-      }
-    },
-    {
-      "id": "islanders-summer-homework",
-      "accent": "#3f9cc9",
-      "title": {
-        "en": "Islander’s Summer Homework",
-        "zh": "島民的暑假作業"
-      },
-      "discipline": {
-        "en": "Learning toolkit",
-        "zh": "教育工具包"
-      },
-      "filters": [
-        "object"
-      ],
-      "client": {
-        "en": "Taiwan Tech, with NTU Geology",
-        "zh": "國立臺灣科技大學，與臺大地質系合作"
-      },
-      "year": 2020,
-      "cover": "toolkit-clean",
-      "summary": {
-        "en": "A holiday homework kit for reading Taiwan’s coastline through its sand.",
-        "zh": "一份暑假作業，教你從沙子讀懂台灣的海岸。"
-      },
-      "description": {
-        "en": [
-          "Islander’s Summer Homework reframes the familiar idea of school holiday homework as an invitation to explore coastline. The project began with research into sands collected from different coastal areas, conducted in collaboration with National Taiwan University’s geology department.",
-          "Sand varies in colour and texture according to its geological composition and environmental conditions; for example, darker sands may contain materials associated with shale, mudstone or basalt, while oxidation and other external factors can further alter their appearance.",
-          "We translated this research into a swatch-based system and exploratory travel toolkit. A map, handbook, colour chips, glass tubes, postcards and a message-in-a-bottle component guide users to visit coastal locations, observe their environments and collect sand themselves.",
-          "Rather than presenting coastline only as information, the project turns travel, material collection and sand painting into a self-directed way of learning about the island’s geography and environment."
-        ],
-        "zh": [
-          "《島民的暑假作業》把大家熟悉的暑假作業，變成一份探索海岸線的邀請。計畫從研究各地海岸採集的沙開始，並與國立臺灣大學地質系合作。",
-          "沙的顏色與質地會隨地質組成與環境條件而不同：例如顏色較深的沙，可能含有頁岩、泥岩或玄武岩相關的成分；氧化等外在因素也會進一步改變它的樣貌。",
-          "我們把研究轉化為一套色票系統與探索旅行工具包。地圖、手冊、色卡、玻璃管、明信片與瓶中信，引導使用者親自走訪海岸、觀察環境、採集沙子。",
-          "海岸不只被當成資訊呈現；旅行、採集材料與沙畫，成為一種自主認識這座島嶼地理與環境的方法。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Designers: Hao Wei Tu, Jia Rong Liu",
-          "zh": "設計：杜浩瑋、Jia Rong Liu"
-        },
-        {
-          "en": "Supervisor: Szu Wei Cheng",
-          "zh": "指導：Szu Wei Cheng"
-        },
-        {
-          "en": "Client: Taiwan Tech",
-          "zh": "客戶：國立臺灣科技大學"
-        }
-      ],
-      "recognition": [
-        {
-          "year": "2022",
-          "en": "Red Dot Design Award — Design Concept",
-          "zh": "德國紅點設計概念獎",
-          "href": "https://www.red-dot.org/project/islanders-summer-homework-60227"
-        },
-        {
-          "year": "2020",
-          "en": "Communication Arts Design Annual — Excellence Award",
-          "zh": "美國《Communication Arts》設計年鑑 — 優秀獎",
-          "href": "https://www.commarts.com/project/33229/islander-s-summer-homework"
-        },
-        {
-          "year": "2020",
-          "en": "Golden Pin Concept Design Award — Winner",
-          "zh": "金點概念設計獎",
-          "href": "https://www2.goldenpin.org.tw/project/%E5%B3%B6%E6%B0%91%E7%9A%84%E6%9A%91%E5%81%87%E4%BD%9C%E6%A5%AD-2/"
-        }
-      ],
-      "images": [
-        {
-          "file": "toolkit-clean",
-          "source": "Por/UserSelections/islanders-summer-homework/toolkit-clean.png",
-          "alt": "The Islander’s Summer Homework toolkit with its open box, sand samples, postcards and fieldwork objects",
-          "caption": {
-            "en": "The complete toolkit, ready for a summer by the coast",
-            "zh": "展開完整工具組，準備走訪夏日海岸"
-          }
-        },
-        {
-          "file": "pdf-02",
-          "alt": "Applying coloured sand to a postcard",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 6,
-            "bbox": [
-              788.032,
-              338.587,
-              1133.859,
-              559.69
-            ]
-          },
-          "caption": {
-            "en": "Making a sand-art postcard",
-            "zh": "以砂土製作明信片"
-          }
-        },
-        {
-          "file": "pdf-03",
-          "alt": "Coastline map with sand samples and paper landmarks",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 6,
-            "bbox": [
-              56.693,
-              575.433,
-              402.52,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "A coastline map with sand samples and paper landmarks",
-            "zh": "海岸地圖、沙樣與地標紙模型"
-          }
-        },
-        {
-          "file": "pdf-04",
-          "alt": "A grid of illustrated coastal postcards",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 6,
-            "bbox": [
-              422.362,
-              575.433,
-              768.189,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "Illustrated coastal postcards",
-            "zh": "描繪海岸風景的明信片"
-          }
-        },
-        {
-          "file": "pdf-05",
-          "alt": "A postcard held against the sea and sand",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 6,
-            "bbox": [
-              788.032,
-              575.433,
-              1133.858,
-              785.197
-            ]
-          },
-          "caption": {
-            "en": "A postcard against the sea and sand",
-            "zh": "以沙灘與海面襯托的明信片"
-          }
-        }
-      ],
-      "media": [
-        {
-          "kind": "film",
-          "name": "case-film",
-          "source": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
-          "watch_url": "https://youtu.be/kfifYRk4itg",
-          "poster_at": 89.4,
-          "title": {
-            "en": "Project film",
-            "zh": "作品影片"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "case-preview",
-          "source": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
-          "start": 84,
-          "duration": 10,
-          "placement": "index",
-          "poster_at": 2.5,
-          "title": {
-            "en": "Project preview",
-            "zh": "作品動態預覽"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "02",
-          "source": "Por/_web/islanders-summer-homework/02.png",
-          "alt": "Hands peeling a sand-colour sticker from a postcard"
-        },
-        {
-          "file": "06",
-          "source": "Por/英文作品集2024檔案夾/Links/3O4A3477.png",
-          "alt": "Visitors exploring the Islander’s Summer Homework exhibition"
-        },
-        {
-          "file": "pdf-01",
-          "alt": "The Islander’s Summer Homework toolkit arranged with its open box",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 6,
-            "bbox": [
-              56.693,
-              56.694,
-              768.189,
-              559.69
-            ]
-          },
-          "caption": {
-            "en": "The toolkit and its open box",
-            "zh": "工具組與展開的盒裝"
-          }
-        }
-      ],
-      "selected_pdf": true,
-      "index_media": "case-preview",
-      "index_description": {
-        "en": "Coastal sand research becomes a summer homework kit for exploring Taiwan. Maps, sample tubes, colour swatches and postcards turn differences in sand colour and texture into things to collect, compare and make with, linking a journey along the coast to learning through observation.",
-        "zh": "從台灣各地海岸沙樣的研究出發，把暑假作業重新設計成一組旅行與觀察工具。地圖、採集管、色票與明信片，將沙的顏色與質地差異轉化為可採集、比較及製作沙畫的材料，讓海岸地理成為親手探索的內容。"
-      }
-    },
-    {
       "id": "projection-method",
       "accent": "#9a9a9a",
       "title": {
@@ -1592,6 +2468,400 @@
       }
     },
     {
+      "id": "islanders-summer-homework",
+      "accent": "#3f9cc9",
+      "title": {
+        "en": "Islander’s Summer Homework",
+        "zh": "島民的暑假作業"
+      },
+      "discipline": {
+        "en": "Learning toolkit",
+        "zh": "教育工具包"
+      },
+      "filters": [
+        "object"
+      ],
+      "client": {
+        "en": "Taiwan Tech, with NTU Geology",
+        "zh": "國立臺灣科技大學，與臺大地質系合作"
+      },
+      "year": 2020,
+      "cover": "toolkit-clean",
+      "summary": {
+        "en": "A holiday homework kit for reading Taiwan’s coastline through its sand.",
+        "zh": "一份暑假作業，教你從沙子讀懂台灣的海岸。"
+      },
+      "description": {
+        "en": [
+          "Islander’s Summer Homework reframes the familiar idea of school holiday homework as an invitation to explore coastline. The project began with research into sands collected from different coastal areas, conducted in collaboration with National Taiwan University’s geology department.",
+          "Sand varies in colour and texture according to its geological composition and environmental conditions; for example, darker sands may contain materials associated with shale, mudstone or basalt, while oxidation and other external factors can further alter their appearance.",
+          "We translated this research into a swatch-based system and exploratory travel toolkit. A map, handbook, colour chips, glass tubes, postcards and a message-in-a-bottle component guide users to visit coastal locations, observe their environments and collect sand themselves.",
+          "Rather than presenting coastline only as information, the project turns travel, material collection and sand painting into a self-directed way of learning about the island’s geography and environment."
+        ],
+        "zh": [
+          "《島民的暑假作業》把大家熟悉的暑假作業，變成一份探索海岸線的邀請。計畫從研究各地海岸採集的沙開始，並與國立臺灣大學地質系合作。",
+          "沙的顏色與質地會隨地質組成與環境條件而不同：例如顏色較深的沙，可能含有頁岩、泥岩或玄武岩相關的成分；氧化等外在因素也會進一步改變它的樣貌。",
+          "我們把研究轉化為一套色票系統與探索旅行工具包。地圖、手冊、色卡、玻璃管、明信片與瓶中信，引導使用者親自走訪海岸、觀察環境、採集沙子。",
+          "海岸不只被當成資訊呈現；旅行、採集材料與沙畫，成為一種自主認識這座島嶼地理與環境的方法。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designers: Hao Wei Tu, Jia Rong Liu",
+          "zh": "設計：杜浩瑋、Jia Rong Liu"
+        },
+        {
+          "en": "Supervisor: Szu Wei Cheng",
+          "zh": "指導：Szu Wei Cheng"
+        },
+        {
+          "en": "Client: Taiwan Tech",
+          "zh": "客戶：國立臺灣科技大學"
+        }
+      ],
+      "recognition": [
+        {
+          "year": "2022",
+          "en": "Red Dot Design Award — Design Concept",
+          "zh": "德國紅點設計概念獎",
+          "href": "https://www.red-dot.org/project/islanders-summer-homework-60227"
+        },
+        {
+          "year": "2020",
+          "en": "Communication Arts Design Annual — Excellence Award",
+          "zh": "美國《Communication Arts》設計年鑑 — 優秀獎",
+          "href": "https://www.commarts.com/project/33229/islander-s-summer-homework"
+        },
+        {
+          "year": "2020",
+          "en": "Golden Pin Concept Design Award — Winner",
+          "zh": "金點概念設計獎",
+          "href": null
+        }
+      ],
+      "images": [
+        {
+          "file": "toolkit-clean",
+          "source": "Por/UserSelections/islanders-summer-homework/toolkit-clean.png",
+          "alt": "The Islander’s Summer Homework toolkit with its open box, sand samples, postcards and fieldwork objects",
+          "caption": {
+            "en": "The complete toolkit, ready for a summer by the coast",
+            "zh": "展開完整工具組，準備走訪夏日海岸"
+          }
+        },
+        {
+          "file": "pdf-02",
+          "alt": "Applying coloured sand to a postcard",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 6,
+            "bbox": [
+              788.032,
+              338.587,
+              1133.859,
+              559.69
+            ]
+          },
+          "caption": {
+            "en": "Making a sand-art postcard",
+            "zh": "以砂土製作明信片"
+          }
+        },
+        {
+          "file": "pdf-03",
+          "alt": "Coastline map with sand samples and paper landmarks",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 6,
+            "bbox": [
+              56.693,
+              575.433,
+              402.52,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "A coastline map with sand samples and paper landmarks",
+            "zh": "海岸地圖、沙樣與地標紙模型"
+          }
+        },
+        {
+          "file": "pdf-04",
+          "alt": "A grid of illustrated coastal postcards",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 6,
+            "bbox": [
+              422.362,
+              575.433,
+              768.189,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "Illustrated coastal postcards",
+            "zh": "描繪海岸風景的明信片"
+          }
+        },
+        {
+          "file": "pdf-05",
+          "alt": "A postcard held against the sea and sand",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 6,
+            "bbox": [
+              788.032,
+              575.433,
+              1133.858,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "A postcard against the sea and sand",
+            "zh": "以沙灘與海面襯托的明信片"
+          }
+        }
+      ],
+      "media": [
+        {
+          "kind": "film",
+          "name": "case-film",
+          "source": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
+          "watch_url": "https://youtu.be/kfifYRk4itg",
+          "poster_at": 89.4,
+          "title": {
+            "en": "Project film",
+            "zh": "作品影片"
+          }
+        },
+        {
+          "kind": "loop",
+          "name": "case-preview",
+          "source": "~/Documents/iislander Project folder/iislander Project_AME/islander's summer homework.mp4",
+          "start": 84,
+          "duration": 10,
+          "placement": "index",
+          "poster_at": 2.5,
+          "title": {
+            "en": "Project preview",
+            "zh": "作品動態預覽"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "02",
+          "source": "Por/_web/islanders-summer-homework/02.png",
+          "alt": "Hands peeling a sand-colour sticker from a postcard"
+        },
+        {
+          "file": "06",
+          "source": "Por/英文作品集2024檔案夾/Links/3O4A3477.png",
+          "alt": "Visitors exploring the Islander’s Summer Homework exhibition"
+        },
+        {
+          "file": "pdf-01",
+          "alt": "The Islander’s Summer Homework toolkit arranged with its open box",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 6,
+            "bbox": [
+              56.693,
+              56.694,
+              768.189,
+              559.69
+            ]
+          },
+          "caption": {
+            "en": "The toolkit and its open box",
+            "zh": "工具組與展開的盒裝"
+          }
+        }
+      ],
+      "selected_pdf": true,
+      "index_media": "case-preview",
+      "index_description": {
+        "en": "Coastal sand research becomes a summer homework kit for exploring Taiwan. Maps, sample tubes, colour swatches and postcards turn differences in sand colour and texture into things to collect, compare and make with, linking a journey along the coast to learning through observation.",
+        "zh": "從台灣各地海岸沙樣的研究出發，把暑假作業重新設計成一組旅行與觀察工具。地圖、採集管、色票與明信片，將沙的顏色與質地差異轉化為可採集、比較及製作沙畫的材料，讓海岸地理成為親手探索的內容。"
+      }
+    },
+    {
+      "id": "a-crack-in-everything",
+      "accent": "#a7adb4",
+      "title": {
+        "en": "A Crack in Everything",
+        "zh": "萬物之隙"
+      },
+      "discipline": {
+        "en": "Book cover",
+        "zh": "書籍封面"
+      },
+      "filters": [
+        "book"
+      ],
+      "client": {
+        "en": "Faces Publishing",
+        "zh": "Faces Publishing"
+      },
+      "year": null,
+      "cover": "pdf-01",
+      "summary": {
+        "en": "A black hole that pulls image and type towards its centre.",
+        "zh": "一個把圖像與文字都吸向中心的黑洞。"
+      },
+      "description": {
+        "en": [
+          "A Crack in Everything is a book cover design inspired by the paradox of the black hole: a boundary into which matter can fall but from which nothing can escape. Swirling linework visualises gravitational pull and the bending of space–time, while the composition appears to draw both image and typography towards a central void. The visual system turns an invisible astronomical force into a graphic experience of movement, distortion and depth.",
+          "The cover reflects the book’s theme, How Black Holes Came in from the Cold and Took Cosmic Centre Stage, by presenting the black hole not simply as an illustrated object but as a force that actively structures the page itself."
+        ],
+        "zh": [
+          "《萬物之隙》的封面設計，來自黑洞的悖論：一個物質可以落入、卻沒有任何東西能逃脫的邊界。旋轉的線條呈現引力的拉扯與時空的彎曲，整個構圖彷彿把圖像與文字一起吸向中央的空洞，讓一股看不見的天文力量，成為一種關於運動、扭曲與深度的視覺經驗。",
+          "封面呼應本書主題——黑洞如何從冷門題目走到宇宙舞台的中心——黑洞不只是被描繪的物件，而是一股主動決定版面結構的力量。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designer: Hao Wei Tu",
+          "zh": "設計：杜浩瑋"
+        },
+        {
+          "en": "Editor: Ka Hung Wong",
+          "zh": "編輯：Ka Hung Wong"
+        },
+        {
+          "en": "Client: Faces Publishing LTD.",
+          "zh": "客戶：Faces Publishing LTD."
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "pdf-01",
+          "alt": "A Crack in Everything standing open, with its dark-to-light photographic background",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 12,
+            "bbox": [
+              56.693,
+              56.693,
+              768.189,
+              785.197
+            ]
+          },
+          "caption": {
+            "en": "The open book against a dark-to-light background",
+            "zh": "展開的書籍與深淺漸層背景"
+          }
+        },
+        {
+          "file": "pdf-02",
+          "alt": "Close-up of the book’s black-hole linework and typography",
+          "source_pdf": {
+            "path": "Por/HTU Portfolio.pdf",
+            "page": 12,
+            "bbox": [
+              788.032,
+              56.693,
+              1133.858,
+              545.615
+            ]
+          },
+          "caption": {
+            "en": "Black-hole linework and typography in detail",
+            "zh": "黑洞線條與文字編排的細節"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "03",
+          "alt": "Angled detail of the black and silver cover"
+        }
+      ],
+      "selected_pdf": true,
+      "index_description": {
+        "en": "A book about black holes becomes a study in gravitational pull on the page. Fine, swirling lines draw the eye towards a central void, while stretched typography joins the same movement, giving an invisible astronomical force a visible role in the cover’s composition.",
+        "zh": "這本探討黑洞的書，把引力轉化為封面的構圖方式。細密的旋轉線條向中央空洞聚攏，延展的書名也被帶入同一股動勢；圖像與文字一起呈現拉扯、扭曲與深度，讓看不見的天文力量有了可以閱讀的形狀。"
+      }
+    },
+    {
+      "id": "under-alien-skies",
+      "accent": "#8e8aa6",
+      "title": {
+        "en": "Under Alien Skies",
+        "zh": "在異星的天空下"
+      },
+      "discipline": {
+        "en": "Book cover",
+        "zh": "書籍封面"
+      },
+      "filters": [
+        "book"
+      ],
+      "client": {
+        "en": "Faces Publishing",
+        "zh": "Faces Publishing"
+      },
+      "year": null,
+      "cover": "01",
+      "summary": {
+        "en": "A guidebook for space travel, seen from the traveller’s side of the sky.",
+        "zh": "一本太空旅行指南，從旅人的視角仰望異星的天空。"
+      },
+      "description": {
+        "en": [
+          "Under Alien Skies is a space-travel guidebook imagined through awe, scale and the poetry of cosmic phenomena. The cover visualises a traveller’s perspective; the design positions the book as both a guide and an invitation to the sublime."
+        ],
+        "zh": [
+          "《在異星的天空下》是一本以敬畏、尺度與宇宙現象的詩意所想像的太空旅行指南。封面呈現旅人的視角，讓這本書既是指南，也是一封通往崇高之美的邀請。"
+        ]
+      },
+      "credits": [
+        {
+          "en": "Designer: Hao Wei Tu",
+          "zh": "設計：杜浩瑋"
+        },
+        {
+          "en": "Editor: Ka Hung Wong",
+          "zh": "編輯：Ka Hung Wong"
+        },
+        {
+          "en": "Client: Faces Publishing LTD.",
+          "zh": "客戶：Faces Publishing LTD."
+        }
+      ],
+      "recognition": [],
+      "images": [
+        {
+          "file": "01",
+          "alt": "Front cover and spine with a star-filled sky above mountains",
+          "caption": {
+            "en": "The cover and spine with a star-filled mountain sky",
+            "zh": "封面與書脊上的群山星空"
+          }
+        },
+        {
+          "file": "03",
+          "alt": "Angled book showing cover, spine and silver page edges",
+          "caption": {
+            "en": "The cover, spine and silver page edges",
+            "zh": "書封、書脊與銀色書口"
+          }
+        }
+      ],
+      "archived_images": [
+        {
+          "file": "02",
+          "alt": "Close-up of the star field and Chinese cover typography"
+        }
+      ],
+      "selected_pdf": false,
+      "index_description": {
+        "en": "A space-travel guide seen from the traveller’s point of view. A mountain horizon places the reader beneath a star-filled sky, while the cover, spine and silver page edges bring that distant scene into the scale and reflective surfaces of a physical book.",
+        "zh": "這本太空旅行指南的封面，從旅人的視角呈現宇宙：群山的地平線讓讀者有了仰望星空的位置。封面與書脊承接遙遠的景象，銀色書口則在光線下形成反射，將星空的廣闊與一本書可以拿在手中的尺度連在一起。"
+      }
+    },
+    {
       "id": "with-the-wind",
       "accent": "#c3ae8f",
       "title": {
@@ -1700,175 +2970,102 @@
       }
     },
     {
-      "id": "taiwan-tech-design-week",
-      "accent": "#d4292b",
+      "id": "graduation-exhibition",
+      "accent": "#4fd1e8",
       "title": {
-        "en": "Taiwan Tech Design Week",
-        "zh": "臺科大設計週"
+        "en": "Taiwan Tech Design Graduation Exhibition",
+        "zh": "臺科大設計系畢業展"
       },
       "discipline": {
-        "en": "Event identity",
-        "zh": "活動識別"
+        "en": "Exhibition identity",
+        "zh": "展覽識別"
       },
       "filters": [
+        "exhibition",
         "identity"
       ],
       "client": {
-        "en": "Taiwan Tech Design Week",
-        "zh": "臺科大設計週"
+        "en": "Taiwan Tech",
+        "zh": "國立臺灣科技大學"
       },
-      "year": 2019,
-      "cover": "pdf-01",
+      "year": 2020,
+      "cover": "poster-main",
       "summary": {
-        "en": "Knock knock: a door, a strike, and the colour of the sound it makes.",
-        "zh": "叩叩：一扇門、一次敲擊，和那個聲音的顏色。"
+        "en": "Type, read like an X-ray: Ming characters as skeletons.",
+        "zh": "把字當 X 光片看：明體的骨架。"
       },
       "description": {
         "en": [
-          "Taiwan Tech Design Week is an inter-school design carnival encompassing exhibitions, workshops, performances, forums, talks and portfolio reviews. The identity uses the door as a metaphor for uncertainty, possibility and the desire to discover what exists on the other side. “Knock knock” becomes the central verbal and visual device: we try, touch and knock, then wait for a response.",
-          "A geometric door form establishes the basic structure of the system, while a white polygon marks the point at which the door is struck. Radiating shapes and bold fields of colour visualise the sound and energy produced by the knock.",
-          "Because Design Week encompasses many different activities, the identity was designed to be systematic yet flexible. The same core elements can be reorganised into varied compositions across invitations, badges, exhibition graphics, Behance Reviews and workshop materials while maintaining a consistent visual language."
+          "“Back to the start, in search of the future” was the theme of the exhibition. We drew seven different typefaces to talk about the comparisons designers constantly make, and used the look of X-ray film to suggest that design, like medicine, is about finding what lies beneath the surface.",
+          "Ming, the classic Chinese text typeface, became the base of the identity because its strokes resemble a skeleton. The system develops through three transformations, two characters and a single magnified detail, repeated and varied across posters, passes, badges and street banners."
         ],
         "zh": [
-          "臺科大設計週是一場跨校的設計嘉年華，包含展覽、工作坊、表演、論壇、講座與作品集評論。識別以「門」比喻未知、可能性，以及想知道門後有什麼的渴望。「叩叩」成為核心的語言與視覺手法：我們嘗試、觸碰、敲門，然後等待回應。",
-          "幾何化的門構成系統的基本結構，白色多邊形標示門被敲響的位置；放射狀的形體與大面積的色塊，則把敲門時發出的聲音與能量視覺化。",
-          "設計週的活動類型很多，因此識別必須有系統又有彈性。同一組核心元素可以重新組合，應用在邀請卡、識別證、展覽圖像、Behance Reviews 與工作坊物料上，並維持一致的視覺語言。"
+          "展覽的主題是「回到原點，尋找未來」。我們繪製七種不同的字體，談設計中不斷進行的比較；並借用 X 光片的質感，暗示設計就像醫生找出潛在的傷口，是在看見表面底下的東西。",
+          "識別以明體為基礎，因為它的筆畫很像骨骼。系統以三種變化、兩個字與一處局部放大延伸，在海報、識別證、徽章與街旗上反覆變化。"
         ]
       },
       "credits": [
         {
-          "en": "Art / Creative Director: Hao Wei Tu",
-          "zh": "藝術／創意總監：杜浩瑋"
+          "en": "Design team leader: Hao Wei Tu",
+          "zh": "設計組長：杜浩瑋"
         },
         {
-          "en": "Designers: Taiwan Tech Design Week Design Team",
-          "zh": "設計：臺科大設計週設計團隊"
-        },
-        {
-          "en": "Client: Taiwan Tech Design Week",
-          "zh": "客戶：臺科大設計週"
+          "en": "Designers: Chen Ruojie, Zhuang Xinru",
+          "zh": "設計：Chen Ruojie、Zhuang Xinru"
         }
       ],
       "recognition": [
         {
-          "year": "2021",
-          "en": "Taiwan International Graphic Design Awards — Distinction",
-          "zh": "台灣國際平面設計獎 — 優選",
-          "href": "https://www.tigda.org.tw/Post/180991"
+          "year": "2022",
+          "en": "Communication Arts Typography Annual — Excellence Award (Graduation Moment)",
+          "zh": "美國《Communication Arts》字體設計年鑑 — 優秀獎（Graduation Moment）",
+          "href": "https://www.commarts.com/project/33729/graduation-moment"
         }
       ],
       "images": [
         {
-          "file": "pdf-01",
-          "alt": "Taiwan Tech Design Week invitations, badges and printed matter in bright geometric colours",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 13,
-            "bbox": [
-              56.693,
-              56.694,
-              1133.858,
-              559.69
-            ]
-          },
+          "file": "poster-main",
+          "source": "Por/UserSelections/graduation-exhibition/poster-grid.png",
+          "alt": "Nine X-ray-inspired typographic posters for the Taiwan Tech Design Graduation Exhibition",
           "caption": {
-            "en": "Invitations, badges and printed matter in geometric colours",
-            "zh": "幾何色塊構成的邀請函、識別證與印刷品"
+            "en": "Nine typographic posters reveal the skeletal forms of Ming characters.",
+            "zh": "九張海報以 X 光片般的質感，呈現明體字的筆畫骨架。"
           }
         },
         {
-          "file": "pdf-02",
-          "alt": "Three hanging badges with faceted door-shaped designs",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 13,
-            "bbox": [
-              56.693,
-              575.433,
-              402.52,
-              785.197
-            ]
-          },
+          "file": "01",
+          "source": "Por/_web/graduation-exhibition/01.png",
+          "alt": "Posters and printed matter with X-ray-like Ming characters",
           "caption": {
-            "en": "Three hanging badges with faceted door forms",
-            "zh": "三張以幾何門形構成的吊掛識別證"
+            "en": "Posters and printed matter with X-ray-like Ming characters",
+            "zh": "呈現 X 光效果明體字的海報與印刷品"
           }
         },
         {
-          "file": "pdf-03",
-          "alt": "Behance Portfolio Reviews trophies",
-          "source_pdf": {
-            "path": "Por/HTU Portfolio.pdf",
-            "page": 13,
-            "bbox": [
-              422.362,
-              575.433,
-              768.189,
-              785.197
-            ]
-          },
+          "file": "02",
+          "source": "Por/_web/graduation-exhibition/02.png",
+          "alt": "Lanyards and passes with glowing character fragments",
           "caption": {
-            "en": "Behance Portfolio Reviews trophies",
-            "zh": "Behance 作品集評圖活動獎座"
-          }
-        }
-      ],
-      "media": [
-        {
-          "kind": "youtube",
-          "id": "_anuvW75kpk",
-          "title": {
-            "en": "Design Week film",
-            "zh": "設計週影片"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "knock-knock",
-          "source": "~/Documents/YG23/11.gif",
-          "title": {
-            "en": "Animated banner: Knock Knock",
-            "zh": "動態橫幅：敲敲"
-          }
-        },
-        {
-          "kind": "loop",
-          "name": "portfolio-reviews",
-          "source": "Por/YG23/12.gif",
-          "poster_at": 1,
-          "title": {
-            "en": "Animated banner: Portfolio Reviews",
-            "zh": "動態橫幅：作品集評閱"
+            "en": "Lanyards and passes with glowing character fragments",
+            "zh": "掛繩與識別證上的發光字形碎片"
           }
         }
       ],
       "archived_images": [
         {
           "file": "03",
-          "source": "Por/_web/taiwan-tech-design-week/03.png",
-          "alt": "Crystal Behance Reviews trophies on a black surface"
-        },
-        {
-          "file": "04",
-          "source": "~/Documents/YG23/7.jpg",
-          "alt": "Behance Portfolio Reviews cards in faceted colours"
-        },
-        {
-          "file": "06",
-          "source": "Por/英文作品集2024檔案夾/Links/DESIGN WEEK A3 -03.jpg",
-          "alt": "Design workshop poster in red, orange and blue"
-        },
-        {
-          "file": "07",
-          "source": "Por/英文作品集2024檔案夾/Links/DESIGN WEEK A3 -06.jpg",
-          "alt": "Design workshop poster in purple and green"
+          "source": "Por/_web/graduation-exhibition/03.png",
+          "alt": "Badges and a street banner with the X-ray characters",
+          "caption": {
+            "en": "Badges and a street banner with the X-ray characters",
+            "zh": "徽章與街道布旗上的 X 光效果字形"
+          }
         }
       ],
-      "selected_pdf": true,
-      "index_media": "knock-knock",
+      "selected_pdf": false,
       "index_description": {
-        "en": "A knock on a door becomes the identity for a design week of exhibitions, talks and workshops. Geometric door shapes, a white point of contact and radiating colour turn sound into graphics, recombined across invitations, badges, animations and portfolio review materials.",
-        "zh": "為結合展覽、講座與工作坊的臺科大設計週，把敲門的動作轉化為識別。幾何化的門、白色敲擊點與向外展開的色塊，將聲音畫成圖形，再重新組合於邀請卡、識別證、動畫與作品集評閱物件，串起不同活動。"
+        "en": "Ming characters are examined like skeletal structures for Taiwan Tech’s graduation exhibition. X-ray textures, enlarged strokes and shifting fragments turn the theme of returning to the beginning into a typographic system, moving between full poster compositions and details on passes and lanyards.",
+        "zh": "以明體字的筆畫骨架為核心，回應臺科大畢業展「回到原點，尋找未來」的主題。X 光片般的質感、局部放大與字形拆解，讓文字成為可被檢視的結構，從系列海報的完整構圖延伸到識別證與掛繩上的細節。"
       }
     },
     {
@@ -2039,321 +3236,6 @@
       "index_description": {
         "en": "Piano keys, dance and musical notation meet in a split-square graphic for the festival’s theme, Everlasting. Repeated across fabric and printed matter, the module changes scale and rhythm; photographed on moving bodies, its flat geometry takes on folds, depth and the gestures of performance.",
         "zh": "為藝術節「永恆」主題設計分割方塊模組，將琴鍵、舞姿與樂譜記號收進同一個圖形。黑白圖紋隨尺度與排列產生節奏，印上布料後又透過身體與攝影形成摺痕、深度及動勢，從平面印刷延伸到表演的姿態。"
-      }
-    },
-    {
-      "id": "downtown-grocer",
-      "accent": "#1f3bff",
-      "title": {
-        "en": "Downtown Grocer",
-        "zh": "好鄰居 Downtown Grocer"
-      },
-      "discipline": {
-        "en": "Brand identity",
-        "zh": "品牌識別"
-      },
-      "filters": [
-        "identity"
-      ],
-      "client": {
-        "en": "Downtown Grocer, with D&D Creative",
-        "zh": "Downtown Grocer，與 D&D Creative 合作"
-      },
-      "year": null,
-      "cover": "01",
-      "summary": {
-        "en": "A smiling square mascot, and a store drawn in isometric that redraws itself for every festival.",
-        "zh": "一個微笑的方形吉祥物，和一座會隨節慶重新畫過的等角商店。"
-      },
-      "description": {
-        "en": [
-          "Downtown Grocer is a vibrant Asian supermarket at the heart of Chinatown in Naarm (Melbourne, Australia), where bright market energy meets modern convenience. The client wanted a bold, friendly identity: a smiling, square-bodied mascot paired with a clean, geometric wordmark that echoes traditional East Asian shop signs.",
-          "An electric-blue palette with neon-green accents evokes fresh produce under market lights. Central to the system is a modular isometric illustration of the store interior — aisles of rice sacks, fruit carts and friendly staff — that can be redrawn for seasonal events and tiled together into a large panorama on walls, packaging or digital screens.",
-          "This flexible approach keeps every festive promotion, from Lunar New Year to the Mid-Autumn Festival, cohesive and engaging."
-        ],
-        "zh": [
-          "好鄰居 Downtown Grocer 是一家亞洲超市，位於 Naarm (Melbourne, Australia) 的唐人街中心，把市場的熱鬧和現代的便利放在一起。客戶想要一套大膽又親切的識別：一個微笑的方形吉祥物，搭配乾淨的幾何字標，呼應東亞傳統店招。",
-          "電光藍配上螢光綠，像市場燈光下的新鮮蔬果。系統的核心是一幅模組化的等角插畫，畫出店內的米袋、水果推車與熱情的店員；插畫可以隨活動重新繪製，也能拼成巨大的全景圖，用在牆面、包裝或數位螢幕上。",
-          "這種彈性讓從農曆新年到中秋節的每一檔促銷，都保持一致又吸睛。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Designers: Hao Wei Tu, Dawei Ding (D&D Creative)",
-          "zh": "設計：杜浩瑋、Dawei Ding（D&D Creative）"
-        },
-        {
-          "en": "Client: Downtown Grocer",
-          "zh": "客戶：Downtown Grocer"
-        }
-      ],
-      "recognition": [
-        {
-          "year": "2025",
-          "en": "Taiwan International Graphic Design Awards — Winner",
-          "zh": "台灣國際平面設計獎 — 得獎",
-          "href": "https://www.tigda.org.tw/Post/182676"
-        }
-      ],
-      "images": [
-        {
-          "file": "01",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-04.jpg",
-          "alt": "Checkout counter in front of a blue isometric mural of the store",
-          "caption": {
-            "en": "The checkout counter and blue isometric store mural",
-            "zh": "收銀台與描繪店面的藍色等角透視壁畫"
-          }
-        },
-        {
-          "file": "04",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-07.jpg",
-          "alt": "A staff member in a blue apron holding a branded shopping basket",
-          "caption": {
-            "en": "A staff apron and branded shopping basket",
-            "zh": "員工圍裙與品牌購物籃"
-          }
-        },
-        {
-          "file": "06",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-09.jpg",
-          "alt": "Blade sign with the smiling square mascot",
-          "caption": {
-            "en": "A blade sign with the smiling square mascot",
-            "zh": "側式招牌上的方形笑臉角色"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "05",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-05.jpg",
-          "alt": "Isometric mural wall beside the refrigerators"
-        },
-        {
-          "file": "07",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-10.jpg",
-          "alt": "Mascot enamel pins on a white bucket hat against neon green"
-        },
-        {
-          "file": "08",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-12.jpg",
-          "alt": "Trading hours on the glass door"
-        },
-        {
-          "file": "10",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-11.jpg",
-          "alt": "Branded tape across the store’s glass entrance"
-        },
-        {
-          "file": "11",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-08.jpg",
-          "alt": "Blue shopping trolley basket on the store floor"
-        },
-        {
-          "file": "12",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-02.jpg",
-          "alt": "The mascot logo on electric blue and neon green"
-        },
-        {
-          "file": "03",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-06.jpg",
-          "alt": "Illuminated round Downtown Grocer sign at night",
-          "caption": {
-            "en": "The illuminated round sign at night",
-            "zh": "夜晚發光的圓形招牌"
-          }
-        },
-        {
-          "file": "09",
-          "source": "~/Documents/TIGDA/DIGITAL/C-13838-Downtown Grocer-13.jpg",
-          "alt": "Gift box wrapped in the blue illustration",
-          "caption": {
-            "en": "A gift box wrapped in the blue illustration",
-            "zh": "包覆藍色插畫的禮盒"
-          }
-        }
-      ],
-      "selected_pdf": false,
-      "index_description": {
-        "en": "A smiling square mascot welcomes shoppers to an Asian supermarket in Chinatown, Naarm (Melbourne, Australia). Electric blue, neon green and an isometric drawing of the shop connect the sign, checkout and packaging, with modular illustrations that can be rearranged for seasonal celebrations and promotions.",
-        "zh": "為 Naarm (Melbourne, Australia) 唐人街的亞洲超市設計微笑的方形角色，以電光藍與螢光綠建立鮮明識別。店內的米袋、推車與店員被畫成模組化等角插畫，串連招牌、收銀台與包裝，也能隨節慶重新組合，讓日常商店延伸出不同場景。"
-      }
-    },
-    {
-      "id": "under-alien-skies",
-      "accent": "#8e8aa6",
-      "title": {
-        "en": "Under Alien Skies",
-        "zh": "在異星的天空下"
-      },
-      "discipline": {
-        "en": "Book cover",
-        "zh": "書籍封面"
-      },
-      "filters": [
-        "book"
-      ],
-      "client": {
-        "en": "Faces Publishing",
-        "zh": "Faces Publishing"
-      },
-      "year": null,
-      "cover": "01",
-      "summary": {
-        "en": "A guidebook for space travel, seen from the traveller’s side of the sky.",
-        "zh": "一本太空旅行指南，從旅人的視角仰望異星的天空。"
-      },
-      "description": {
-        "en": [
-          "Under Alien Skies is a space-travel guidebook imagined through awe, scale and the poetry of cosmic phenomena. The cover visualises a traveller’s perspective; the design positions the book as both a guide and an invitation to the sublime."
-        ],
-        "zh": [
-          "《在異星的天空下》是一本以敬畏、尺度與宇宙現象的詩意所想像的太空旅行指南。封面呈現旅人的視角，讓這本書既是指南，也是一封通往崇高之美的邀請。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Designer: Hao Wei Tu",
-          "zh": "設計：杜浩瑋"
-        },
-        {
-          "en": "Editor: Ka Hung Wong",
-          "zh": "編輯：Ka Hung Wong"
-        },
-        {
-          "en": "Client: Faces Publishing LTD.",
-          "zh": "客戶：Faces Publishing LTD."
-        }
-      ],
-      "recognition": [],
-      "images": [
-        {
-          "file": "01",
-          "alt": "Front cover and spine with a star-filled sky above mountains",
-          "caption": {
-            "en": "The cover and spine with a star-filled mountain sky",
-            "zh": "封面與書脊上的群山星空"
-          }
-        },
-        {
-          "file": "03",
-          "alt": "Angled book showing cover, spine and silver page edges",
-          "caption": {
-            "en": "The cover, spine and silver page edges",
-            "zh": "書封、書脊與銀色書口"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "02",
-          "alt": "Close-up of the star field and Chinese cover typography"
-        }
-      ],
-      "selected_pdf": false,
-      "index_description": {
-        "en": "A space-travel guide seen from the traveller’s point of view. A mountain horizon places the reader beneath a star-filled sky, while the cover, spine and silver page edges bring that distant scene into the scale and reflective surfaces of a physical book.",
-        "zh": "這本太空旅行指南的封面，從旅人的視角呈現宇宙：群山的地平線讓讀者有了仰望星空的位置。封面與書脊承接遙遠的景象，銀色書口則在光線下形成反射，將星空的廣闊與一本書可以拿在手中的尺度連在一起。"
-      }
-    },
-    {
-      "id": "graduation-exhibition",
-      "accent": "#4fd1e8",
-      "title": {
-        "en": "Taiwan Tech Design Graduation Exhibition",
-        "zh": "臺科大設計系畢業展"
-      },
-      "discipline": {
-        "en": "Exhibition identity",
-        "zh": "展覽識別"
-      },
-      "filters": [
-        "exhibition",
-        "identity"
-      ],
-      "client": {
-        "en": "Taiwan Tech",
-        "zh": "國立臺灣科技大學"
-      },
-      "year": 2020,
-      "cover": "poster-main",
-      "summary": {
-        "en": "Type, read like an X-ray: Ming characters as skeletons.",
-        "zh": "把字當 X 光片看：明體的骨架。"
-      },
-      "description": {
-        "en": [
-          "“Back to the start, in search of the future” was the theme of the exhibition. We drew seven different typefaces to talk about the comparisons designers constantly make, and used the look of X-ray film to suggest that design, like medicine, is about finding what lies beneath the surface.",
-          "Ming, the classic Chinese text typeface, became the base of the identity because its strokes resemble a skeleton. The system develops through three transformations, two characters and a single magnified detail, repeated and varied across posters, passes, badges and street banners."
-        ],
-        "zh": [
-          "展覽的主題是「回到原點，尋找未來」。我們繪製七種不同的字體，談設計中不斷進行的比較；並借用 X 光片的質感，暗示設計就像醫生找出潛在的傷口，是在看見表面底下的東西。",
-          "識別以明體為基礎，因為它的筆畫很像骨骼。系統以三種變化、兩個字與一處局部放大延伸，在海報、識別證、徽章與街旗上反覆變化。"
-        ]
-      },
-      "credits": [
-        {
-          "en": "Design team leader: Hao Wei Tu",
-          "zh": "設計組長：杜浩瑋"
-        },
-        {
-          "en": "Designers: Chen Ruojie, Zhuang Xinru",
-          "zh": "設計：Chen Ruojie、Zhuang Xinru"
-        }
-      ],
-      "recognition": [
-        {
-          "year": "2022",
-          "en": "Communication Arts Typography Annual — Excellence Award (Graduation Moment)",
-          "zh": "美國《Communication Arts》字體設計年鑑 — 優秀獎（Graduation Moment）",
-          "href": "https://www.commarts.com/project/33729/graduation-moment"
-        }
-      ],
-      "images": [
-        {
-          "file": "poster-main",
-          "source": "Por/UserSelections/graduation-exhibition/poster-grid.png",
-          "alt": "Nine X-ray-inspired typographic posters for the Taiwan Tech Design Graduation Exhibition",
-          "caption": {
-            "en": "Nine typographic posters reveal the skeletal forms of Ming characters.",
-            "zh": "九張海報以 X 光片般的質感，呈現明體字的筆畫骨架。"
-          }
-        },
-        {
-          "file": "01",
-          "source": "Por/_web/graduation-exhibition/01.png",
-          "alt": "Posters and printed matter with X-ray-like Ming characters",
-          "caption": {
-            "en": "Posters and printed matter with X-ray-like Ming characters",
-            "zh": "呈現 X 光效果明體字的海報與印刷品"
-          }
-        },
-        {
-          "file": "02",
-          "source": "Por/_web/graduation-exhibition/02.png",
-          "alt": "Lanyards and passes with glowing character fragments",
-          "caption": {
-            "en": "Lanyards and passes with glowing character fragments",
-            "zh": "掛繩與識別證上的發光字形碎片"
-          }
-        }
-      ],
-      "archived_images": [
-        {
-          "file": "03",
-          "source": "Por/_web/graduation-exhibition/03.png",
-          "alt": "Badges and a street banner with the X-ray characters",
-          "caption": {
-            "en": "Badges and a street banner with the X-ray characters",
-            "zh": "徽章與街道布旗上的 X 光效果字形"
-          }
-        }
-      ],
-      "selected_pdf": false,
-      "index_description": {
-        "en": "Ming characters are examined like skeletal structures for Taiwan Tech’s graduation exhibition. X-ray textures, enlarged strokes and shifting fragments turn the theme of returning to the beginning into a typographic system, moving between full poster compositions and details on passes and lanyards.",
-        "zh": "以明體字的筆畫骨架為核心，回應臺科大畢業展「回到原點，尋找未來」的主題。X 光片般的質感、局部放大與字形拆解，讓文字成為可被檢視的結構，從系列海報的完整構圖延伸到識別證與掛繩上的細節。"
       }
     }
   ]

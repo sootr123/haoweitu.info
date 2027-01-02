@@ -55,6 +55,13 @@
     "h": 881,
     "source_key": "9af5b132dbc370e38340"
   },
+  "gallery/communication-art/1.jpg": {
+    "preview": "/assets/about/abbfdcc232b2-480.webp",
+    "full": "/assets/about/abbfdcc232b2-1200.webp",
+    "w": 1200,
+    "h": 847,
+    "source_key": "97ecccdcdab8032d7628"
+  },
   "gallery/dad-exhibition/red-dot-team.jpg": {
     "preview": "/assets/about/2c79b5b8185c-480.webp",
     "full": "/assets/about/2c79b5b8185c-1200.webp",
@@ -68,6 +75,13 @@
     "w": 1200,
     "h": 1159,
     "source_key": "3043cc6c57850f4774e7"
+  },
+  "gallery/dia/2026.jpg": {
+    "preview": "/assets/about/b79bdd8e8944-480.webp",
+    "full": "/assets/about/b79bdd8e8944-1200.webp",
+    "w": 1200,
+    "h": 1128,
+    "source_key": "3e7e87df6d37cf315cfd"
   },
   "gallery/iasdr/presentation.jpg": {
     "preview": "/assets/about/ae23bfffc806-480.webp",
@@ -89,6 +103,20 @@
     "w": 960,
     "h": 1200,
     "source_key": "b894cab37a874ace9def"
+  },
+  "gallery/venture-cup/dandelion-stage.jpg": {
+    "preview": "/assets/about/251932aca8c0-480.webp",
+    "full": "/assets/about/251932aca8c0-1200.webp",
+    "w": 1200,
+    "h": 800,
+    "source_key": "3aa2fc3536fcc2d68bd4"
+  },
+  "gallery/venture-cup/finalists.jpg": {
+    "preview": "/assets/about/4d455978dd5c-480.webp",
+    "full": "/assets/about/4d455978dd5c-1200.webp",
+    "w": 1200,
+    "h": 800,
+    "source_key": "d35697744cfaf7f075a8"
   },
   "gallery/young-ones/portfolio-winner.jpg": {
     "preview": "/assets/about/fced348c8d3e-480.webp",
